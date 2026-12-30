@@ -356,12 +356,6 @@ int main(int argc, char** argv) {
     }
 
     if (!bench_out.empty()) {
-        // The headset-resolution benchmark (docs/XR_RELEASE_GOAL.md W4): the frame the headset is asked for, drawn here.
-        // PICO Space Pro's recommended eye buffer (2592 x 2400 an eye), both eyes in one multiview pass, 2x MSAA resolved in
-        // the pass, the shadow pass, the same shaders. What it can't have is the headset's GPU: the times are this
-        // machine's, so they rank the parts of the frame and show a change's size, and say nothing in milliseconds about
-        // an Adreno. Each figure is the median of bench_frames frames of GPU time (the frame's own timestamps), with the
-        // 10th and 90th percentiles; the baseline is measured again after the parts, which is the noise.
         constexpr uint32_t kW = 2592, kH = 2400;
         renderer.wait_family_pipelines();   // measured with the pipelines the game draws with once they are made
         const bool counting = !overdraw_out.empty();

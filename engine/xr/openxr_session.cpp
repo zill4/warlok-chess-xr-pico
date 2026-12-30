@@ -123,8 +123,6 @@ bool OpenXrSession::init_android(JavaVM* vm, jobject activity, render::VkContext
     // PICO's own controller profiles (PICO's agent vault, PICO4UltraControllerProfile.md: pico4s_controller). Without it the
     // PICO runtime may bind none of the profiles below (playtest 27: no hand or controller tracked all session).
     has_bd_controller_ = try_add("XR_BD_controller_interaction");
-    // PICO's newer headsets' own controller (the Swan lists it; the PICO 4 Ultra doesn't): bound beside the PICO 4 ones, so
-    // whichever the runtime presents for the controllers in the player's hands has our bindings.
     has_bd_ultra_controller_ = try_add("XR_BD_ultra_controller_interaction");
     has_refresh_rate_ = try_add(XR_FB_DISPLAY_REFRESH_RATE_EXTENSION_NAME);
     bool f1 = try_add(XR_FB_FOVEATION_EXTENSION_NAME);
