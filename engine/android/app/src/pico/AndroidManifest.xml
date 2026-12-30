@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- PICO 4 Ultra / PICO Store Flavor -->
+    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+    <uses-permission android:name="org.khronos.openxr.permission.OPENXR" />
+
+    <application>
+        <meta-data android:name="pvr.app.type" android:value="vr" />
+        <!-- Official PICO OpenXR SDK 6.0.0 metadata (from PICO-Unreal-Integration-SDK 6.0.0 & PICO-Unity-SDK) -->
+        <meta-data android:name="pvr.sdk.version" android:value="PICO_OpenXR_6.0.0" />
+        <meta-data android:name="pxr.sdk.generation" android:value="4" />
+        <meta-data android:name="pxr.sdk.version_code" android:value="6000" />
+        <meta-data android:name="use.pxr.sdk" android:value="2" />
+        <!-- Hands and controllers both, and hand tracking at its high rate: the keys PICO's own OpenXR plug-in writes, as
+             Heavenly Hollow's manifest has them (its hands are the known-good reference on this headset). Without the
+             last one the headset tracks hands at its low rate. -->
+        <meta-data android:name="handtracking" android:value="1" />
+        <meta-data android:name="controller" android:value="1" />
+        <meta-data android:name="Hand_Tracking_HighFrequency" android:value="1" />
+        <!-- The cameras' view of the room (video see-through), for the table placement step and IN ROOM: Heavenly Hollow's key. -->
+        <meta-data android:name="enable_vst" android:value="1" />
+    </application>
+</manifest>

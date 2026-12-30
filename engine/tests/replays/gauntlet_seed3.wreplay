@@ -1,0 +1,56 @@
+version=1
+ruleset=today
+seed=3
+map=gauntlet
+init_hash=0x50ec5dbd
+step 1 a=fuse:p0-4H+p0-4S@2,1 hash=0x4aabefab lp0=100 lp1=100 turn=1 winner=-1
+step 2 a=move:M1@2,4 hash=0xf622130f lp0=100 lp1=100 turn=1 winner=-1
+step 3 a=move:L0@3,1 hash=0xdc5eca6f lp0=100 lp1=100 turn=1 winner=-1
+step 4 a=end hash=0xab8dfc39 lp0=100 lp1=100 turn=2 winner=-1
+step 5 a=summon:p1-8S@2,5:set hash=0xc0d14bb3 lp0=100 lp1=100 turn=2 winner=-1
+step 6 a=move:M2@1,5 hash=0xcffcadc1 lp0=100 lp1=100 turn=2 winner=-1
+step 7 a=end hash=0xac0de704 lp0=100 lp1=100 turn=3 winner=-1
+step 8 a=fuse:p0-10C+p0-10H@2,1 hash=0x5230749c lp0=100 lp1=100 turn=3 winner=-1
+step 9 a=move:M3@2,3 hash=0x16a4bebf lp0=100 lp1=100 turn=3 winner=-1
+step 10 a=move:M1@1,4 hash=0x970176c9 lp0=100 lp1=100 turn=3 winner=-1
+step 11 a=move:L0@3,2 hash=0xed068c97 lp0=100 lp1=100 turn=3 winner=-1
+step 12 a=end hash=0xba2925c3 lp0=100 lp1=100 turn=4 winner=-1
+step 13 a=spell:p1-AD hash=0x35e638f0 lp0=100 lp1=100 turn=4 winner=-1
+step 14 a=move:L1@3,5 hash=0xf240500e lp0=100 lp1=100 turn=4 winner=-1
+step 15 a=end hash=0x54e9e61f lp0=100 lp1=100 turn=5 winner=-1
+step 16 a=fuse:p0-6S+p0-6H@2,1 hash=0x46ebaea1 lp0=100 lp1=100 turn=5 winner=-1
+step 17 a=move:M4@1,1 hash=0x69d8df53 lp0=100 lp1=100 turn=5 winner=-1
+step 18 a=move:M3@2,4 hash=0x10645115 lp0=100 lp1=100 turn=5 winner=-1
+step 19 a=end hash=0x4020ee41 lp0=100 lp1=100 turn=6 winner=-1
+step 20 a=summon:p1-9S@3,4 hash=0xe609f9db lp0=100 lp1=100 turn=6 winner=-1
+step 21 a=end hash=0xa044a113 lp0=100 lp1=100 turn=7 winner=-1
+step 22 a=fuse:p0-JD+p0-7S+p0-8S+p0-9H+p0-10D@2,1 hash=0x375f88fa lp0=100 lp1=92 turn=7 winner=-1
+step 23 a=move:M3@3,4 hash=0xbf3c9c29 lp0=100 lp1=82 turn=7 winner=-1
+step 24 a=move:M6@2,4 hash=0xb4c2648d lp0=100 lp1=82 turn=7 winner=-1
+step 25 a=move:M4@2,2 hash=0xc9acf198 lp0=100 lp1=82 turn=7 winner=-1
+step 26 a=end hash=0x0b656494 lp0=100 lp1=82 turn=8 winner=-1
+step 27 a=trap:p1-KD@4,4 hash=0x62528241 lp0=100 lp1=82 turn=8 winner=-1
+step 28 a=move:L1@3,6 hash=0xd951bdd3 lp0=100 lp1=82 turn=8 winner=-1
+step 29 a=end hash=0x656ae58e lp0=100 lp1=82 turn=9 winner=-1
+step 30 a=fuse:p0-AS+p0-AC+p0-2H+p0-2D+p0-AD@2,3 hash=0x7a654e6b lp0=100 lp1=82 turn=9 winner=-1
+step 31 a=move:M8@1,5 hash=0xd9d3658f lp0=100 lp1=48 turn=9 winner=-1
+step 32 a=move:M6@2,5 hash=0x3cb53e4f lp0=100 lp1=48 turn=9 winner=-1
+step 33 a=move:M3@3,5 hash=0xd6d0baaf lp0=100 lp1=48 turn=9 winner=-1
+step 34 a=move:M4@2,3 hash=0x9aadd24f lp0=100 lp1=48 turn=9 winner=-1
+step 35 a=end hash=0xdfa0c3e7 lp0=100 lp1=48 turn=10 winner=-1
+step 36 a=summon:p1-8H@4,5 hash=0x6bf456f6 lp0=100 lp1=48 turn=10 winner=-1
+step 37 a=move:L1@4,6 hash=0x3d632644 lp0=100 lp1=48 turn=10 winner=-1
+step 38 a=end hash=0xf49cfa7e lp0=100 lp1=48 turn=11 winner=-1
+step 39 a=fuse:p0-3H+p0-3C@2,1 hash=0xe58dd468 lp0=100 lp1=48 turn=11 winner=-1
+step 40 a=move:M3@4,5 hash=0x22c89262 lp0=100 lp1=30 turn=11 winner=-1
+step 41 a=move:M8@2,4 hash=0x02f6feef lp0=100 lp1=30 turn=11 winner=-1
+step 42 a=move:M10@1,3 hash=0xe4d043df lp0=100 lp1=30 turn=11 winner=-1
+step 43 a=move:M6@3,5 hash=0x9ff56ecf lp0=100 lp1=30 turn=11 winner=-1
+step 44 a=end hash=0x99188989 lp0=100 lp1=30 turn=12 winner=-1
+step 45 a=fuse:p1-JH+p1-JD@5,5 hash=0x40908699 lp0=100 lp1=30 turn=12 winner=-1
+step 46 a=move:M11@5,2 hash=0x664e005f lp0=100 lp1=30 turn=12 winner=-1
+step 47 a=move:L1@5,6 hash=0x33e67ccf lp0=100 lp1=30 turn=12 winner=-1
+step 48 a=end hash=0x28e0b41b lp0=100 lp1=30 turn=13 winner=-1
+step 49 a=spell:p0-QS hash=0x76e7969f lp0=100 lp1=30 turn=13 winner=-1
+step 50 a=move:M3@5,6 hash=0x177fcc19 lp0=100 lp1=0 turn=13 winner=0
+final steps=50 trace=0xdb227b2a winner=0 reason=1 lp0=100 lp1=0 turn=13

@@ -1,0 +1,7539 @@
+# Warlok Chess: Simplified Chinese (zh-Hans), the words on every screen.
+#
+# A DRAFT. Written by machine on 2026-11-10 and not yet read by a Chinese speaker: check it before it ships.
+#
+# The game reads this file as it starts (Source/WarlokChess/WarlokLoc.cpp); `python Tools/loc_po.py check`
+# checks it and `python Tools/loc_po.py try "<line>"` shows what a line comes out as. Changing words here needs
+# no compile: start the game again.
+#
+# For whoever checks or changes the words:
+#   - msgid is the English line as the game writes it: never change it. msgstr is what the screen shows.
+#   - %s, %d, %.1f and %c are holes the game fills (a name, a number). Keep each one; %1$s and %2$d put them in
+#     another order. What fills a %s is looked up here too, so leave its own words out of the msgstr.
+#   - ATK, DEF, LP, VS, the ranks J Q K A and WARLOK CHESS stay in Latin letters.
+#   - Quotes are 「」 and three dots are ... : the Chinese face has no curly quotes and no one-character ellipsis.
+#   - A line with no holes is shown as written, so write a single % in it.
+#   - An entry whose msgstr repeats its msgid is kept in English on purpose.
+#   - "#:" names the file the line comes from. A msgctxt entry is one meaning of a word that has two.
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+
+# ============================================================================
+# First in the file on purpose: among patterns with as few fixed letters, the first one written is tried first (2)
+# ============================================================================
+
+msgid "“%s”"
+msgstr "「%s」"
+
+msgid "“%s”\n“%s”"
+msgstr "「%s」\n「%s」"
+
+# ============================================================================
+# Cards, decks, plays and the tips (319)
+# ============================================================================
+
+#: WarlokTheme.h
+msgid "PAWN"
+msgstr "兵"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "KNIGHT"
+msgstr "骑士"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "BISHOP"
+msgstr "主教"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "ROOK"
+msgstr "战车"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "QUEEN"
+msgstr "皇后"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "CAPTAIN"
+msgstr "队长"
+
+#: WarlokCardCatalog.cpp
+msgid "Draw 2 cards."
+msgstr "抽 2 张牌。"
+
+#: LidScreenWidget.cpp MatchHUDWidget.cpp PauseMenuWidgetI.cpp
+msgid "LIGHT"
+msgstr "轻度"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp WarlokTips.cpp
+msgid "YOUR CHIPS"
+msgstr "你的筹码"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp WarlokTheme.h
+msgid "DARK"
+msgstr "黑暗"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "FIRE"
+msgstr "火"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "WIND"
+msgstr "风"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "EARTH"
+msgstr "地"
+
+#: MatchHUDWidget.cpp WarlokTheme.h
+msgid "WATER"
+msgstr "水"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp PauseMenuWidgetI.cpp
+msgid "FUSION"
+msgstr "融合"
+
+#: MatchHUDWidget.cpp WarlokPlays.cpp
+msgid "FUSE"
+msgstr "融合"
+
+#: MatchHUDWidget.cpp WarlokPlays.cpp WarlokXRCardHand.cpp
+msgid "FACE-DOWN"
+msgstr "背面"
+
+#: PauseMenuWidgetI.cpp WarlokTips.cpp
+msgid "BATTLE"
+msgstr "战斗"
+
+#: PauseMenuWidgetI.cpp WarlokTips.cpp
+msgid "TO WIN"
+msgstr "获胜条件"
+
+#: PauseMenuWidgetI.cpp RunWidgetI.cpp WarlokTheme.h
+msgid "NONE"
+msgstr "无"
+
+#: RunWidgetI.cpp WarlokHArt.cpp WarlokRun.cpp
+msgid "Mira of the Crossroads"
+msgstr "十字路口的米拉"
+
+#: RunWidgetI.cpp WarlokHArt.cpp WarlokRun.cpp
+msgid "Ottilie Vane"
+msgstr "奥蒂莉·维恩"
+
+#: RunWidgetI.cpp WarlokHArt.cpp WarlokArtMap.cpp
+msgid "The Red Count"
+msgstr "赤红伯爵"
+
+#: RunWidgetI.cpp WarlokHArt.cpp WarlokRun.cpp
+msgid "Silas Marrow"
+msgstr "塞拉斯·马罗"
+
+#: RunWidgetI.cpp WarlokHArt.cpp WarlokRun.cpp
+msgid "Celestine Ivory"
+msgstr "塞莱斯汀·艾芙丽"
+
+#: WarlokCardCatalog.cpp WarlokRulesCore.cpp
+msgid "Warrior"
+msgstr "战士"
+
+#: WarlokCardCatalog.cpp
+msgid "Footman. One square, any direction."
+msgstr "步兵。任意方向走一格。"
+
+#: WarlokCardCatalog.cpp
+msgid "Dust on the boots, iron in the spine."
+msgstr "靴上沾尘，脊梁如铁。"
+
+#: WarlokCardCatalog.cpp
+msgid "L-step. Ignores blocking pieces."
+msgstr "L 形移动。无视阻挡的棋子。"
+
+#: WarlokCardCatalog.cpp
+msgid "A promise kept at an angle."
+msgstr "一个拐着弯兑现的承诺。"
+
+#: WarlokCardCatalog.cpp
+msgid "Priestess"
+msgstr "女祭司"
+
+#: WarlokCardCatalog.cpp
+msgid "Diagonal striker. Unobstructed lanes only."
+msgstr "斜线攻击者。仅限无阻挡的路线。"
+
+#: WarlokCardCatalog.cpp
+msgid "She walks the light between stones."
+msgstr "她行走于石间的光里。"
+
+#: WarlokCardCatalog.cpp
+msgid "War Mech"
+msgstr "战争机甲"
+
+#: WarlokCardCatalog.cpp
+msgid "Rank and file. Unobstructed lanes only."
+msgstr "直线行进。仅限无阻挡的路线。"
+
+#: WarlokCardCatalog.cpp
+msgid "A furnace taught to march."
+msgstr "一座学会行军的熔炉。"
+
+#: WarlokCardCatalog.cpp
+msgid "Sorcerer"
+msgstr "术士"
+
+#: WarlokCardCatalog.cpp
+msgid "Any direction, any distance. The board's tyrant."
+msgstr "任意方向，任意距离。棋盘的暴君。"
+
+#: WarlokCardCatalog.cpp
+msgid "The last word in a long argument."
+msgstr "漫长争论中的最后一句话。"
+
+#: WarlokCardCatalog.cpp
+msgid "Deck leader. Statless moving base. Summons from adjacent tiles."
+msgstr "卡组领袖。无数值的移动据点。从相邻格召唤。"
+
+#: WarlokCardCatalog.cpp
+msgid "The banner is the body."
+msgstr "旗帜即身躯。"
+
+#: WarlokCardCatalog.cpp
+msgid "Ashen Striker"
+msgstr "灰烬突击手"
+
+#: WarlokCardCatalog.cpp
+msgid "Footman. Prefers the burn of volcanic ground."
+msgstr "步兵。偏爱灼热的火山地。"
+
+#: WarlokCardCatalog.cpp
+msgid "Cinders for a heartbeat."
+msgstr "以灰烬为心跳。"
+
+#: WarlokCardCatalog.cpp
+msgid "Gilded Vanguard"
+msgstr "镀金先锋"
+
+#: WarlokCardCatalog.cpp
+msgid "Footman. Holds the line better than it breaks one."
+msgstr "步兵。守阵胜过破阵。"
+
+#: WarlokCardCatalog.cpp
+msgid "Gold leaf over a dented plate."
+msgstr "凹陷的铠甲上贴着金箔。"
+
+#: WarlokCardCatalog.cpp
+msgid "Feral Outrider"
+msgstr "狂野斥候"
+
+#: WarlokCardCatalog.cpp
+msgid "L-step. A hunter that does not wait for roads."
+msgstr "L 形移动。不等道路的猎手。"
+
+#: WarlokCardCatalog.cpp
+msgid "Hooves first, questions never."
+msgstr "先踏蹄，从不发问。"
+
+#: WarlokCardCatalog.cpp
+msgid "Umbral Courser"
+msgstr "暗影骏马"
+
+#: WarlokCardCatalog.cpp
+msgid "L-step. Arrives from the side the lamp forgot."
+msgstr "L 形移动。从灯火遗忘的一侧现身。"
+
+#: WarlokCardCatalog.cpp
+msgid "A horse made of leftover night."
+msgstr "由残夜织成的马。"
+
+#: WarlokCardCatalog.cpp
+msgid "Blessed Cantor"
+msgstr "蒙福圣咏者"
+
+#: WarlokCardCatalog.cpp
+msgid "Diagonal striker. Sings the tide into a wall."
+msgstr "斜线攻击者。以歌声将潮水化为高墙。"
+
+#: WarlokCardCatalog.cpp
+msgid "Hymn first, steel if the hymn fails."
+msgstr "先唱圣歌，不成再动刀剑。"
+
+#: WarlokCardCatalog.cpp
+msgid "Vagrant Acolyte"
+msgstr "流浪侍僧"
+
+#: WarlokCardCatalog.cpp
+msgid "Diagonal striker. A pilgrim who never stays."
+msgstr "斜线攻击者。从不停留的朝圣者。"
+
+#: WarlokCardCatalog.cpp
+msgid "Every altar is a waystation."
+msgstr "每座祭坛都只是驿站。"
+
+#: WarlokCardCatalog.cpp
+msgid "Runed Bastion"
+msgstr "符文堡垒"
+
+#: WarlokCardCatalog.cpp
+msgid "Rank and file. Built to be walked into."
+msgstr "直线行进。生来就是让人撞上的。"
+
+#: WarlokCardCatalog.cpp
+msgid "The wall learned a few old words."
+msgstr "这堵墙学会了几句古语。"
+
+#: WarlokCardCatalog.cpp
+msgid "Hollow Furnace"
+msgstr "空心熔炉"
+
+#: WarlokCardCatalog.cpp
+msgid "Rank and file. Heat with nothing left to warm."
+msgstr "直线行进。余热已无物可暖。"
+
+#: WarlokCardCatalog.cpp
+msgid "The fire ate its keeper."
+msgstr "火焰吞噬了它的看守者。"
+
+#: WarlokCardCatalog.cpp
+msgid "Tide Oracle"
+msgstr "潮汐神谕者"
+
+#: WarlokCardCatalog.cpp
+msgid "Any direction. Reads the board a turn early."
+msgstr "任意方向。提前一回合看透棋盘。"
+
+#: WarlokCardCatalog.cpp
+msgid "She names the wave before it breaks."
+msgstr "浪未碎，她已道出其名。"
+
+#: WarlokCardCatalog.cpp
+msgid "Cinder Regent"
+msgstr "灰烬摄政"
+
+#: WarlokCardCatalog.cpp
+msgid "Any direction. A crown of cooling slag."
+msgstr "任意方向。一顶冷却熔渣铸成的王冠。"
+
+#: WarlokCardCatalog.cpp
+msgid "The throne is still warm."
+msgstr "王座余温尚存。"
+
+#: WarlokCardCatalog.cpp
+msgid "Ember Rite"
+msgstr "余烬仪式"
+
+#: WarlokCardCatalog.cpp
+msgid "Deal 500 LP to the opposing Captain."
+msgstr "对敌方队长造成 500 LP 伤害。"
+
+#: WarlokCardCatalog.cpp
+msgid "A match struck in a dry season."
+msgstr "旱季里划亮的一根火柴。"
+
+#: WarlokCardCatalog.cpp
+msgid "Sanguine Chalice"
+msgstr "鲜血圣杯"
+
+#: WarlokCardCatalog.cpp
+msgid "Restore 800 of your LP, capped at the duel's start."
+msgstr "回复 800 LP，不超过决斗开始时的数值。"
+
+#: WarlokCardCatalog.cpp
+msgid "The cup remembers whose blood it was."
+msgstr "杯子记得那是谁的血。"
+
+#: WarlokCardCatalog.cpp
+msgid "Sudden Gale"
+msgstr "突发疾风"
+
+#: WarlokCardCatalog.cpp
+msgid "The hand arrives before the thought."
+msgstr "手比念头先到。"
+
+#: WarlokCardCatalog.cpp
+msgid "Binding Sigil"
+msgstr "束缚印记"
+
+#: WarlokCardCatalog.cpp
+msgid "Spellbind the strongest enemy monster for 3 turns."
+msgstr "封印最强的敌方怪兽 3 回合。"
+
+#: WarlokCardCatalog.cpp
+msgid "A knot tied in someone else's name."
+msgstr "以他人之名打下的结。"
+
+#: WarlokCardCatalog.cpp
+msgid "Snare Rune"
+msgstr "罗网符文"
+
+#: WarlokCardCatalog.cpp
+msgid "Destroys ATK 1500+ movers on or adjacent to this tile."
+msgstr "破坏移动到此格或相邻格、ATK 1500 以上的单位。"
+
+#: WarlokCardCatalog.cpp
+msgid "The ground keeps a secret, then spends it."
+msgstr "大地守住秘密，然后把它花掉。"
+
+#: WarlokCardCatalog.cpp
+msgid "Warbrand"
+msgstr "战印"
+
+#: WarlokCardCatalog.cpp
+msgid "Equip a friendly monster: +500 ATK and +500 DEF."
+msgstr "装备给己方怪兽：ATK +500，DEF +500。"
+
+#: WarlokCardCatalog.cpp
+msgid "The name of the fight, stamped in iron."
+msgstr "战斗之名，烙于铁上。"
+
+#: WarlokHArt.cpp WarlokRulesCore.cpp
+msgid "Attack"
+msgstr "攻击"
+
+#: WarlokHArt.cpp WarlokRun.cpp
+msgid "Defeat"
+msgstr "败北"
+
+#: WarlokHArt.cpp
+msgid "Rival of the Crossroads"
+msgstr "十字路口的对手"
+
+#: WarlokHArt.cpp
+msgid "THE CROSSROADS"
+msgstr "十字路口"
+
+#: WarlokHArt.cpp
+msgid "A fresh deck and no scars? The odds say you fold by turn three."
+msgstr "新卡组，一道伤疤都没有？照赔率看，你第三回合就会弃牌。"
+
+#: WarlokHArt.cpp
+msgid "Cut the deck, newcomer. Let's see what the Crossroads makes of you."
+msgstr "切牌吧，新人。看看十字路口会把你磨成什么样。"
+
+#: WarlokHArt.cpp
+msgid "The Velvet Duchess"
+msgstr "天鹅绒女公爵"
+
+#: WarlokHArt.cpp
+msgid "THE VELVET SALON"
+msgstr "天鹅绒沙龙"
+
+#: WarlokHArt.cpp
+msgid "You tracked mud across my salon. How very... common."
+msgstr "你把泥巴踩进了我的沙龙。真是...粗俗。"
+
+#: WarlokHArt.cpp
+msgid "Sit, then. I shall teach you how a lady wins."
+msgstr "那就坐吧。我来教你淑女如何取胜。"
+
+#: WarlokHArt.cpp
+msgid "The Tower Regent"
+msgstr "高塔摄政"
+
+#: WarlokHArt.cpp
+msgid "THE TOWER"
+msgstr "高塔"
+
+#: WarlokHArt.cpp
+msgid "Every road on this board ends at my table. You were only ever the ante."
+msgstr "这棋盘上的每条路都通向我的牌桌。你从来只是一份底注。"
+
+#: WarlokHArt.cpp WarlokRun.cpp
+msgid "Kneel or deal. Either way, this is my coronation."
+msgstr "跪下，或者发牌。无论哪样，这都是我的加冕礼。"
+
+#: WarlokHArt.cpp
+msgid "The house always takes the last hand. Tonight it was yours."
+msgstr "最后一手牌总归庄家。今晚却归了你。"
+
+#: WarlokHArt.cpp
+msgid "Take your chips. Crimson Vera never forgets a face."
+msgstr "拿走你的筹码。绯红薇拉从不忘记任何一张脸。"
+
+#: WarlokHArt.cpp WarlokRun.cpp
+msgid "Hana"
+msgstr "花"
+
+#: WarlokHArt.cpp
+msgid "Rook of the Keep"
+msgstr "要塞之车"
+
+#: WarlokHArt.cpp
+msgid "THE KEEP GATE"
+msgstr "要塞之门"
+
+#: WarlokHArt.cpp
+msgid "No one sees Mira without passing the Rook. Draw."
+msgstr "不过要塞之车这关，谁也见不到米拉。抽牌吧。"
+
+#: WarlokHArt.cpp
+msgid "Hold the line, newcomer. I always do."
+msgstr "守住阵线，新人。我向来如此。"
+
+#: WarlokHArt.cpp
+msgid "Salon Croupier"
+msgstr "沙龙荷官"
+
+#: WarlokHArt.cpp
+msgid "THE CARD ROOM"
+msgstr "牌室"
+
+#: WarlokHArt.cpp
+msgid "The Duchess isn't receiving. Unless you can beat the house."
+msgstr "女公爵不见客。除非你能赢过庄家。"
+
+#: WarlokHArt.cpp
+msgid "Black cards only at my table. Cut."
+msgstr "我的牌桌只用黑牌。切牌。"
+
+#: WarlokHArt.cpp WarlokRun.cpp
+msgid "Vesper"
+msgstr "薇丝珀"
+
+#: WarlokHArt.cpp
+msgid "Stair Warden"
+msgstr "阶梯守卫"
+
+#: WarlokHArt.cpp
+msgid "THE IVORY STAIR"
+msgstr "象牙阶梯"
+
+#: WarlokHArt.cpp
+msgid "The Tower's stair is long, darling. Let me make it longer."
+msgstr "高塔的阶梯很长，亲爱的。让我把它变得更长。"
+
+#: WarlokHArt.cpp
+msgid "High stakes only. Celestine insists."
+msgstr "只玩高额赌注。塞莱斯汀坚持如此。"
+
+#: WarlokHArt.cpp
+msgid "Lord of the House"
+msgstr "庄家之主"
+
+#: WarlokHArt.cpp
+msgid "THE HOUSE"
+msgstr "庄家"
+
+#: WarlokHArt.cpp
+msgid "Every road on this board ends at my table."
+msgstr "这棋盘上的每条路都通向我的牌桌。"
+
+#: WarlokHArt.cpp
+msgid "Sit. Deal. The house always takes the last hand."
+msgstr "坐下。发牌。最后一手牌总归庄家。"
+
+#: WarlokHArt.cpp WarlokArtMap.cpp
+msgid "The Ronin"
+msgstr "浪人"
+
+#: WarlokHArt.cpp
+msgid "Wandering Duelist"
+msgstr "流浪决斗者"
+
+#: WarlokPoker.cpp
+msgid "HIGH CARD"
+msgstr "高牌"
+
+#: WarlokPoker.cpp
+msgid "PAIR"
+msgstr "对子"
+
+#: WarlokPoker.cpp
+msgid "TWO PAIR"
+msgstr "两对"
+
+#: WarlokPoker.cpp
+msgid "THREE OF A KIND"
+msgstr "三条"
+
+#: WarlokPoker.cpp
+msgid "STRAIGHT"
+msgstr "顺子"
+
+#: WarlokPoker.cpp
+msgid "FLUSH"
+msgstr "同花"
+
+#: WarlokPoker.cpp
+msgid "FULL HOUSE"
+msgstr "葫芦"
+
+#: WarlokPoker.cpp
+msgid "FOUR OF A KIND"
+msgstr "四条"
+
+#: WarlokPoker.cpp
+msgid "STRAIGHT FLUSH"
+msgstr "同花顺"
+
+#: WarlokPoker.cpp
+msgid "ROYAL FLUSH"
+msgstr "皇家同花顺"
+
+#: WarlokTips.cpp
+msgid "THE RUN"
+msgstr "征程"
+
+#: WarlokTips.cpp
+msgid "SIX TABLES STAND BETWEEN YOU AND THE BOSS, AND ONE LOST DUEL ENDS THE RUN. THE DECK YOU PICKED IS YOURS FOR ALL SIX."
+msgstr "六张牌桌挡在你与首领之间，输掉一场决斗征程即告终。所选卡组六桌通用。"
+
+#: WarlokTips.cpp
+msgid "CHIPS ARE YOUR LIFE IN A DUEL AND YOUR MONEY AT THE CASHIER. YOU START WITH %d, AND WHAT YOU WIN CARRIES TO THE NEXT TABLE."
+msgstr "筹码在决斗中是生命，在收银台是钱。起始 %d，赢得的筹码带到下一桌。"
+
+#: WarlokTips.cpp
+msgid "THE CASHIER"
+msgstr "收银台"
+
+#: WarlokTips.cpp
+msgid "A WIN PAYS YOUR CHIPS LEFT PLUS A BOUNTY. SPEND THEM ON CARDS, SEALED PACKS OR A TALISMAN, BUT YOU DUEL ON WHAT YOU KEEP."
+msgstr "获胜得剩余筹码加赏金。可买卡牌、未拆封的卡包或护符，但留下的筹码才是下场决斗的本钱。"
+
+#: WarlokTips.cpp
+msgid "RUN THE RIVAL OUT OF CHIPS, OR HOLD EVERY SQUARE AROUND THEIR LEADER. AFTER %d TURNS, MORE CHIPS WINS. YOUR LEADER NEVER ATTACKS: KEEP IT SAFE."
+msgstr "耗光对手筹码，或占满其领袖四周的格子。%d 回合后筹码多者胜。你的领袖从不攻击，护好它。"
+
+#: WarlokTips.cpp
+msgid "YOUR HAND"
+msgstr "你的手牌"
+
+#: WarlokTips.cpp
+msgid "2 TO 10 ARE MONSTERS: SUMMON ONE NEXT TO YOUR LEADER. ALONE IT'S ONLY A HIGH CARD, AND THE WEAKEST PAIR BEATS ANY OF THEM."
+msgstr "2 到 10 是怪兽：在领袖旁召唤一只。单张只是高牌，最弱的对子也胜过它。"
+
+#: WarlokTips.cpp
+msgid "ONE CARD A TURN"
+msgstr "每回合一张牌"
+
+#: WarlokTips.cpp
+msgid "A SUMMON, A FUSION, A SPELL OR A TRAP: ONE A TURN. THEN MOVE YOUR MONSTERS, AND TURN THE HOURGLASS OVER TO END THE TURN."
+msgstr "召唤、融合、魔法或陷阱，每回合一次。然后移动你的怪兽，翻转沙漏结束回合。"
+
+#: WarlokTips.cpp
+msgid "A SUMMON, A FUSION, A SPELL OR A TRAP: ONE A TURN. THEN MOVE YOUR MONSTERS, AND END THE TURN [SPACE]."
+msgstr "召唤、融合、魔法或陷阱，每回合一次。然后移动你的怪兽，按 [SPACE] 结束回合。"
+
+#: WarlokTips.cpp
+msgid "MOVE AND ATTACK"
+msgstr "移动与攻击"
+
+#: WarlokTips.cpp
+msgid "EACH MONSTER STEPS ONE SQUARE A TURN, EVEN ONE YOU JUST PLAYED. STEP ONTO A RIVAL TO ATTACK IT: BOTH CARDS TURN FACE-UP."
+msgstr "每只怪兽每回合走一格，刚打出的也行。走到对手身上即攻击：双方翻为正面。"
+
+#: WarlokTips.cpp
+msgid "THE LOWER ATK FALLS; ITS OWNER LOSES THE DIFFERENCE IN CHIPS. AGAINST DEF, FALLING SHORT COSTS THE ATTACKER THE DIFFERENCE. A HIT ON A LEADER COSTS ITS OWNER THE ATTACKER'S ATK."
+msgstr "ATK 低者被破坏，其主人损失差值筹码。打 DEF 时攻击不足，攻击方损失差值。击中领袖，其主人损失等同攻击方 ATK 的筹码。"
+
+#: WarlokTips.cpp
+msgid "CARDS THAT MAKE A POKER HAND, LIKE A PAIR, FUSE INTO ONE MONSTER. EVERY CARD YOU PICK MUST BE PART OF THE HAND: GOLD MARKS SHOW WHICH CARDS FUSE."
+msgstr "组成牌型（如对子）的牌融合为一只怪兽。所选的牌都须属于该牌型：金色标记显示可融合的牌。"
+
+#: WarlokTips.cpp
+msgid "SPELLS"
+msgstr "魔法"
+
+#: WarlokTips.cpp
+msgid "J POWERS UP A MONSTER. Q RECOVERS CHIPS. A STRIKES THE RIVAL. PLAY ONE FROM YOUR HAND, OR SET IT FACE-DOWN AND FLIP IT LATER."
+msgstr "J 强化怪兽。Q 回复筹码。A 打击对手。从手牌打出，或背面盖放稍后翻开。"
+
+#: WarlokTips.cpp
+msgid "TRAPS"
+msgstr "陷阱"
+
+#: WarlokTips.cpp
+msgid "KINGS ARE TRAPS: SET ONE FACE-DOWN NEXT TO YOUR LEADER. A SPADE OR DIAMOND KING CATCHES A RIVAL THAT STEPS ON IT; A HEART OR CLUB KING STOPS AN ATTACK BESIDE IT."
+msgstr "K 是陷阱：在领袖旁背面盖放一张。黑桃或方块 K 捕捉踩上来的对手；红桃或梅花 K 挡下身旁的攻击。"
+
+#: WarlokTips.cpp
+msgid "FACE-DOWN CARDS"
+msgstr "背面卡牌"
+
+#: WarlokTips.cpp
+msgid "A CARD SET FACE-DOWN HIDES WHAT IT IS UNTIL IT MOVES, BATTLES OR FLIPS. THE RIVAL SETS THEM TOO: A HIDDEN CARD CAN BE STRONGER THAN IT LOOKS."
+msgstr "背面盖放的牌在移动、战斗或翻开前不会暴露。对手也会盖牌：暗牌可能比看上去更强。"
+
+#: WarlokTips.cpp
+msgid "TERRAIN"
+msgstr "地形"
+
+#: WarlokTips.cpp
+msgid "ON ITS HOME TERRAIN A MONSTER GAINS %d ATK AND DEF; FACE-UP, IT STEPS UP TO %d SQUARES. ON ITS RIVAL TERRAIN IT LOSES %d: MOUNTAIN AND WASTELAND ARE RIVALS, AS ARE SEA AND VOLCANO."
+msgstr "怪兽在主场地形上 ATK 和 DEF +%d，正面时最多走 %d 格。在相克地形上则 -%d：山地与荒地相克，海洋与火山相克。"
+
+#: WarlokTypes.h
+msgid "NCO"
+msgstr "NCO"
+
+#: WarlokTypes.h
+msgid "2LT"
+msgstr "2LT"
+
+#: WarlokTypes.h
+msgid "1LT"
+msgstr "1LT"
+
+#: WarlokTypes.h
+msgid "CPT"
+msgstr "CPT"
+
+#: WarlokTypes.h
+msgid "MAJ"
+msgstr "MAJ"
+
+#: WarlokTypes.h
+msgid "LTC"
+msgstr "LTC"
+
+#: WarlokTypes.h
+msgid "COL"
+msgstr "COL"
+
+#: WarlokTypes.h
+msgid "BG"
+msgstr "BG"
+
+#: WarlokTypes.h
+msgid "RADM"
+msgstr "RADM"
+
+#: WarlokTypes.h
+msgid "VADM"
+msgstr "VADM"
+
+#: WarlokTypes.h
+msgid "ADM"
+msgstr "ADM"
+
+#: WarlokTypes.h
+msgid "SADM"
+msgstr "SADM"
+
+#: WarlokTypes.h
+msgid "SD"
+msgstr "SD"
+
+#: WarlokArtMap.cpp
+msgid "Field"
+msgstr "平原"
+
+#: WarlokArtMap.cpp WarlokRulesCore.cpp
+msgid "Mountain"
+msgstr "山地"
+
+#: WarlokArtMap.cpp WarlokRulesCore.cpp
+msgid "Sea"
+msgstr "海洋"
+
+#: WarlokArtMap.cpp WarlokRulesCore.cpp
+msgid "Volcano"
+msgstr "火山"
+
+#: WarlokArtMap.cpp WarlokRulesCore.cpp
+msgid "Crush"
+msgstr "粉碎地"
+
+#: WarlokArtMap.cpp
+msgid "Church"
+msgstr "教堂"
+
+#: WarlokRulesCore.cpp
+msgid "Wasteland"
+msgstr "荒地"
+
+#: WarlokRulesCore.cpp
+msgid "Labyrinth"
+msgstr "迷宫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ashigaru Recruit"
+msgstr "足轻新兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Kunoichi Scout"
+msgstr "女忍斥候"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tengu Lookout"
+msgstr "天狗哨兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ronin Duelist"
+msgstr "浪人决斗者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Naginata Maiden"
+msgstr "薙刀少女"
+
+#: WarlokMonsterDecks.cpp
+msgid "Shadow Ninja"
+msgstr "暗影忍者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sohei Archer"
+msgstr "僧兵弓手"
+
+#: WarlokMonsterDecks.cpp
+msgid "Oni Brute"
+msgstr "恶鬼蛮兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Taiko War-Drummer"
+msgstr "太鼓战鼓手"
+
+#: WarlokMonsterDecks.cpp
+msgid "Flame Samurai"
+msgstr "烈焰武士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Stone Samurai"
+msgstr "岩石武士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tide Samurai"
+msgstr "潮汐武士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Storm Samurai"
+msgstr "风暴武士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Oni Captain"
+msgstr "恶鬼队长"
+
+#: WarlokMonsterDecks.cpp
+msgid "Komainu Guardian"
+msgstr "狛犬守护者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Kappa Warlord"
+msgstr "河童军阀"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tengu General"
+msgstr "天狗将军"
+
+#: WarlokMonsterDecks.cpp
+msgid "Crimson Warlord"
+msgstr "绯红军阀"
+
+#: WarlokMonsterDecks.cpp
+msgid "Mountain Shogun"
+msgstr "山岳将军"
+
+#: WarlokMonsterDecks.cpp
+msgid "Dragon-Mask Admiral"
+msgstr "龙面提督"
+
+#: WarlokMonsterDecks.cpp
+msgid "Thunder Daimyo"
+msgstr "雷霆大名"
+
+#: WarlokMonsterDecks.cpp
+msgid "Dragon Hatchling"
+msgstr "破壳幼龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Kobold Whelp-Tamer"
+msgstr "狗头人驯龙师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Drake Squire"
+msgstr "飞龙侍从"
+
+#: WarlokMonsterDecks.cpp
+msgid "Obsidian Dragonkin"
+msgstr "黑曜龙人"
+
+#: WarlokMonsterDecks.cpp
+msgid "Coral Dragonkin"
+msgstr "珊瑚龙人"
+
+#: WarlokMonsterDecks.cpp
+msgid "Storm Wyvern Knight"
+msgstr "风暴翼龙骑士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ruby Wyvern Knight"
+msgstr "红玉翼龙骑士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Gale Drake"
+msgstr "疾风飞龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Magma Drake"
+msgstr "熔岩飞龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Inferno Dragon"
+msgstr "炼狱龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Jade Dragon"
+msgstr "翡翠龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Abyss Dragon"
+msgstr "深渊龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Thunder Dragon"
+msgstr "雷霆龙"
+
+#: WarlokMonsterDecks.cpp
+msgid "Volcano Dragon Lord"
+msgstr "火山龙王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Granite Dragon Lord"
+msgstr "花岗岩龙王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Leviathan Lord"
+msgstr "利维坦之王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sky Dragon Lord"
+msgstr "天空龙王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Solar Wyrm Emperor"
+msgstr "烈日龙帝"
+
+#: WarlokMonsterDecks.cpp
+msgid "Earthquake Wyrm Emperor"
+msgstr "地震龙帝"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tidal Wyrm Emperor"
+msgstr "潮汐龙帝"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tempest Wyrm Emperor"
+msgstr "暴风龙帝"
+
+#: WarlokMonsterDecks.cpp
+msgid "Apprentice Mage"
+msgstr "见习法师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Candle Acolyte"
+msgstr "烛火侍僧"
+
+#: WarlokMonsterDecks.cpp
+msgid "Rune Scribe"
+msgstr "符文书记"
+
+#: WarlokMonsterDecks.cpp
+msgid "Hex Witch"
+msgstr "咒术女巫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Bubble Sorceress"
+msgstr "泡泡女术士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Shadow Warlock"
+msgstr "暗影术士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Crystal Oracle"
+msgstr "水晶神谕者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Storm Conjurer"
+msgstr "风暴召唤师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Flame Enchantress"
+msgstr "烈焰魅术师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Fire Magus"
+msgstr "火焰魔导士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Earth Shaman"
+msgstr "大地萨满"
+
+#: WarlokMonsterDecks.cpp
+msgid "Tide Priestess"
+msgstr "潮汐女祭司"
+
+#: WarlokMonsterDecks.cpp
+msgid "Wind Sage"
+msgstr "风之贤者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Phoenix Mage"
+msgstr "凤凰法师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Gem Sorcerer"
+msgstr "宝石术士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sea Witch Queen"
+msgstr "海巫女王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sky Archmage"
+msgstr "天空大法师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Inferno Arch-Wizard"
+msgstr "炼狱大巫师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Golem-Maker Wizard"
+msgstr "造像巫师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Moon Sorceress"
+msgstr "月之女术士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Astral Magician"
+msgstr "星界魔术师"
+
+#: WarlokMonsterDecks.cpp
+msgid "Bone Sprite"
+msgstr "白骨精灵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Shambling Zombie"
+msgstr "蹒跚僵尸"
+
+#: WarlokMonsterDecks.cpp
+msgid "Skeleton Soldier"
+msgstr "骷髅士兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ghoul Stalker"
+msgstr "食尸鬼猎手"
+
+#: WarlokMonsterDecks.cpp
+msgid "Drowned Sailor"
+msgstr "溺亡水手"
+
+#: WarlokMonsterDecks.cpp WarlokRulesCore.cpp
+msgid "Wraith Archer"
+msgstr "怨灵弓手"
+
+#: WarlokMonsterDecks.cpp
+msgid "Mummy Guard"
+msgstr "木乃伊守卫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Banshee"
+msgstr "报丧女妖"
+
+#: WarlokMonsterDecks.cpp
+msgid "Vampire Lady"
+msgstr "吸血鬼夫人"
+
+#: WarlokMonsterDecks.cpp
+msgid "Cinder Lich"
+msgstr "灰烬巫妖"
+
+#: WarlokMonsterDecks.cpp
+msgid "Bone Golem"
+msgstr "白骨魔像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ghost Captain"
+msgstr "幽灵船长"
+
+#: WarlokMonsterDecks.cpp
+msgid "Spectral Knight"
+msgstr "幽魂骑士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Hellfire Revenant"
+msgstr "狱火亡魂"
+
+#: WarlokMonsterDecks.cpp
+msgid "Crypt Warlord"
+msgstr "墓穴军阀"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sea Hag Lich"
+msgstr "海妖巫妖"
+
+#: WarlokMonsterDecks.cpp
+msgid "Grim Reaper"
+msgstr "夺魂死神"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ember Lich Lord"
+msgstr "余烬巫妖王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Grave Titan"
+msgstr "坟墓泰坦"
+
+#: WarlokMonsterDecks.cpp
+msgid "Drowned King"
+msgstr "溺亡之王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Lich King of Storms"
+msgstr "风暴巫妖王"
+
+#: WarlokMonsterDecks.cpp
+msgid "Pebble Sprite"
+msgstr "卵石精灵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Brick Soldier"
+msgstr "砖石士兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Clay Guardian"
+msgstr "黏土守卫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Basalt Sentinel"
+msgstr "玄武岩哨兵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Coral Golem"
+msgstr "珊瑚魔像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Iron Bulwark"
+msgstr "钢铁壁垒"
+
+#: WarlokMonsterDecks.cpp
+msgid "Brass Shieldbearer"
+msgstr "黄铜盾卫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Granite Knight"
+msgstr "花岗岩骑士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sandstone Sphinx Guard"
+msgstr "砂岩狮身卫"
+
+#: WarlokMonsterDecks.cpp
+msgid "Magma Golem"
+msgstr "熔岩魔像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Jade Colossus"
+msgstr "翡翠巨像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Pearl Golem"
+msgstr "珍珠魔像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Storm Monolith"
+msgstr "风暴石碑"
+
+#: WarlokMonsterDecks.cpp
+msgid "Forge Titan"
+msgstr "熔炉泰坦"
+
+#: WarlokMonsterDecks.cpp
+msgid "Mountain Guardian"
+msgstr "山岳守护者"
+
+#: WarlokMonsterDecks.cpp
+msgid "Reef Titan"
+msgstr "礁石泰坦"
+
+#: WarlokMonsterDecks.cpp
+msgid "Sky Fortress Golem"
+msgstr "天空要塞魔像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Volcano Colossus"
+msgstr "火山巨像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Ancient Stone Giant"
+msgstr "远古石巨人"
+
+#: WarlokMonsterDecks.cpp
+msgid "Glacier Colossus"
+msgstr "冰川巨像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Thunder Colossus"
+msgstr "雷霆巨像"
+
+#: WarlokMonsterDecks.cpp
+msgid "Samurai"
+msgstr "武士"
+
+#: WarlokMonsterDecks.cpp
+msgid "Dragons"
+msgstr "龙族"
+
+#: WarlokMonsterDecks.cpp
+msgid "Arcane"
+msgstr "奥术"
+
+#: WarlokMonsterDecks.cpp
+msgid "Undead"
+msgstr "亡灵"
+
+#: WarlokMonsterDecks.cpp
+msgid "Golems"
+msgstr "魔像"
+
+msgid "NO HAND -> %s"
+msgstr "无牌型 -> %s"
+
+#: WarlokPlays.cpp WarlokXRDuelControls.cpp
+msgid "DEFENSE"
+msgstr "防守"
+
+#: WarlokPlays.cpp
+msgid "%+d ON %s"
+msgstr "%2$s %1$+d"
+
+#: WarlokPlays.cpp
+msgid "%s  %s -> %s\nATK %d · DEF %d · %s%s"
+msgstr "%s  %s -> %s\nATK %d · DEF %d · %s%s"
+
+#: WarlokPlays.cpp
+msgid "FUSE INTO"
+msgstr "融入"
+
+#: WarlokPlays.cpp
+msgid "SET TRAP  %s"
+msgstr "盖放陷阱  %s"
+
+#: WarlokPlays.cpp
+msgid "SET FACE-DOWN  %s\nFLIP IT ON THE BOARD TO CAST IT"
+msgstr "背面盖放  %s\n在棋盘上翻开即可发动"
+
+#: WarlokPlays.cpp
+msgid "SUMMON  %s\nATK %d · DEF %d · %s%s"
+msgstr "召唤  %s\nATK %d · DEF %d · %s%s"
+
+#: WarlokPlays.cpp
+msgid "NO EFFECT NOW"
+msgstr "当前无效果"
+
+#: WarlokPlays.cpp WarlokXRDuelControls.cpp
+msgid "RIVAL'S TURN"
+msgstr "对手回合"
+
+#: WarlokPlays.cpp
+msgid "WAIT A MOMENT"
+msgstr "请稍候"
+
+#: WarlokPlays.cpp
+msgid "A power-up goes on one of your monsters."
+msgstr "强化只能用于你的怪兽。"
+
+#: WarlokPlays.cpp
+msgid "CAST"
+msgstr "发动"
+
+msgid "CAST  %s"
+msgstr "发动  %s"
+
+#: WarlokPlays.cpp
+msgid "ONE CARD, A HIGH CARD"
+msgstr "单张牌，仅为高牌"
+
+#: WarlokPlays.cpp
+msgid "ATK %d · DEF %d"
+msgstr "ATK %d · DEF %d"
+
+#: WarlokPlays.cpp
+msgid "A TRAP, SET FACE-DOWN"
+msgstr "陷阱，背面盖放"
+
+#: WarlokPlays.cpp
+msgid "NO HAND"
+msgstr "无牌型"
+
+msgid "%s IS PLAYED, %s GOES TO THE GRAVE"
+msgstr "打出 %s，%s 送入墓地"
+
+msgid "%s IS PLAYED, %s GO TO THE GRAVE"
+msgstr "打出 %s，%s 送入墓地"
+
+msgid "DROP %s AND IT'S A %s"
+msgstr "去掉 %s 即成%s"
+
+msgid "DROP %s AND IT'S %s"
+msgstr "去掉 %s 即成%s"
+
+#: WarlokPlays.cpp
+msgid "PLAY ONE CARD"
+msgstr "出一张牌"
+
+#: WarlokPlays.cpp
+msgid "MOVE OR ATTACK"
+msgstr "移动或攻击"
+
+#: WarlokPlays.cpp
+msgid "END YOUR TURN"
+msgstr "结束回合"
+
+#: WarlokPlays.cpp
+msgid "NEXT TO YOUR LEADER"
+msgstr "领袖旁边"
+
+#: WarlokPlays.cpp
+msgid "3 OF A KIND"
+msgstr "三条"
+
+#: WarlokPlays.cpp
+msgid "4 OF A KIND"
+msgstr "四条"
+
+#: WarlokPlays.h
+msgid "%d CAN MOVE"
+msgstr "%d 个可移动"
+
+#: WarlokPlays.h
+msgid "MOVES DONE"
+msgstr "移动完毕"
+
+#: WarlokPlays.h
+msgid "NO MONSTERS"
+msgstr "无怪兽"
+
+# ============================================================================
+# The rules: the duel's lines, effects and results (318)
+# ============================================================================
+
+#: DuelOverlayWidget.cpp MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "TRAP"
+msgstr "陷阱"
+
+#: DuelOverlayWidgetI.cpp MatchHUDWidgetI.cpp PauseMenuWidgetI.cpp
+msgid "ATK"
+msgstr "ATK"
+
+#: DuelOverlayWidgetI.cpp MatchHUDWidgetI.cpp WarlokDS.cpp
+msgid "DEF"
+msgstr "DEF"
+
+#: DuelOverlayWidget.cpp DuelOverlayWidgetI.cpp MatchHUDWidget.cpp
+msgid "LEADER"
+msgstr "领袖"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp MatchHUDWidget.cpp
+msgid "RIVAL"
+msgstr "对手"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp RunWidgetI.cpp
+msgid "CHIPS"
+msgstr "筹码"
+
+#: WarlokRulesCore.cpp
+msgid "CHIP"
+msgstr "筹码"
+
+#: MatchHUDWidgetI.cpp WarlokDuelGameMode.cpp
+msgid "CARD"
+msgstr "卡牌"
+
+#: MatchHUDWidgetI.cpp WarlokDuelGameMode.cpp WarlokXRCardHand.cpp
+msgid "MONSTER"
+msgstr "怪兽"
+
+#: PauseMenuWidgetI.cpp WarlokDuelGameMode.cpp
+msgid "FORFEIT"
+msgstr "认输"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU"
+msgstr "你"
+
+#: WarlokDuelGameMode.cpp
+msgid "DRAW"
+msgstr "平局"
+
+#: WarlokDuelGameMode.cpp
+msgid "OUT OF CHIPS"
+msgstr "筹码耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "DECK-OUT"
+msgstr "卡组耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "CHECKMATE"
+msgstr "将死"
+
+#: WarlokDuelGameMode.cpp
+msgid "TURN LIMIT"
+msgstr "回合上限"
+
+#: WarlokDuelGameMode.cpp
+msgid "POWER UP!"
+msgstr "强化！"
+
+#: WarlokDuelGameMode.cpp
+msgid "POWER DOWN"
+msgstr "削弱"
+
+#: WarlokDuelGameMode.cpp
+msgid "HOME TERRAIN"
+msgstr "主场地形"
+
+#: WarlokDuelGameMode.cpp
+msgid "OPPOSITE TERRAIN"
+msgstr "相克地形"
+
+#: WarlokDuelGameMode.cpp
+msgid "OFF HOME TERRAIN"
+msgstr "离开主场地形"
+
+#: WarlokDuelGameMode.cpp
+msgid "OFF OPPOSITE TERRAIN"
+msgstr "离开相克地形"
+
+#: MatchHUDWidget.cpp (the rival's turn, by name, Nov 19 2026)
+msgid "%s IS PLAYING"
+msgstr "%s行动中"
+
+#: WarlokXRDuelControls.cpp (the rival's turn on the turn sign, by name, Nov 19 2026)
+msgid "%s'S TURN  ·  TURN %d OF %d"
+msgstr "%s的回合  ·  第 %d / %d 回合"
+
+#: WarlokXRCardHand.cpp (the rival's turn while you hold a card, by name, Nov 19 2026)
+msgid "%s'S TURN: WAIT FOR YOURS"
+msgstr "%s的回合：请等待"
+
+#: MatchHUDWidgetI.cpp (how a picked card will land, after [T], Nov 19 2026)
+msgid "FACE-UP ATTACK"
+msgstr "正面攻击"
+
+msgid "FACE-DOWN ATTACK"
+msgstr "背面攻击"
+
+msgid "FACE-DOWN DEFENSE"
+msgstr "背面防守"
+
+#: WarlokDuelGameMode.cpp (the rival ends its turn having done nothing, Nov 19 2026)
+msgid "%s PASSES"
+msgstr "%s 跳过回合"
+
+#: WarlokDuelGameMode.cpp (a monster's terrain callout, Nov 19 2026)
+msgid "ON %s, ITS HOME"
+msgstr "在%s：它的主场"
+
+#: WarlokDuelGameMode.cpp
+msgid "ON %s, WHICH WEAKENS IT"
+msgstr "在%s：地形削弱它"
+
+#: WarlokDuelGameMode.cpp
+msgid "OFF ITS HOME TERRAIN"
+msgstr "离开主场地形"
+
+#: WarlokDuelGameMode.cpp
+msgid "OFF THE TERRAIN THAT WEAKENED IT"
+msgstr "离开削弱它的地形"
+
+#: WarlokDuelGameMode.cpp
+msgid "King while face-down (%s face-up)"
+msgstr "背面时按国王移动（正面时：%s）"
+
+#: WarlokDuelGameMode.cpp
+msgid "King while face-down"
+msgstr "背面时按国王移动"
+
+msgid "1 step while face-down"
+msgstr "背面时走 1 格"
+
+msgid "1 step, %d on home terrain"
+msgstr "走 1 格，主场地形上 %d 格"
+
+#: WarlokDuelGameMode.cpp
+msgid "FUSION FAILED  —  THE FIRST CARD IS PLAYED"
+msgstr "融合失败  —  打出第一张牌"
+
+#: WarlokDuelGameMode.cpp
+msgid "%s SET A %s FACE-DOWN"
+msgstr "%s盖放了一张%s"
+
+msgid "YOU SET A CARD FACE-DOWN"
+msgstr "你盖放了一张牌"
+
+msgid "YOU SET A MONSTER FACE-DOWN"
+msgstr "你盖放了一只怪兽"
+
+msgid "RIVAL SET A CARD FACE-DOWN"
+msgstr "对手盖放了一张牌"
+
+msgid "RIVAL SET A MONSTER FACE-DOWN"
+msgstr "对手盖放了一只怪兽"
+
+#: WarlokDuelGameMode.cpp
+msgid "%s STEPPED ON — DESTROYED"
+msgstr "%s 被踩中 — 已破坏"
+
+#: WarlokDuelGameMode.cpp
+msgid "%s STEPPED ON — NO EFFECT"
+msgstr "%s 被踩中 — 无效果"
+
+#: WarlokDuelGameMode.cpp
+msgid "TRAP!  %s"
+msgstr "陷阱！  %s"
+
+#: WarlokDuelGameMode.cpp
+msgid "FLIP!  %s"
+msgstr "翻开！  %s"
+
+msgid "%s FUSION"
+msgstr "%s融合"
+
+#: WarlokDuelGameMode.cpp
+msgid "A FACE-DOWN MONSTER"
+msgstr "背面怪兽"
+
+#: WarlokDuelGameMode.cpp
+msgid "%s\nATK %d  DEF %d"
+msgstr "%s\nATK %d  DEF %d"
+
+#: WarlokDuelGameMode.cpp
+msgid "DESTROYED"
+msgstr "被破坏"
+
+#: WarlokDuelGameMode.cpp
+msgid "SPELLBOUND %d TURN%s"
+msgstr "束缚 %1$d 回合"
+
+#: WarlokDuelGameMode.cpp
+msgid "FREED"
+msgstr "解除束缚"
+
+#: WarlokDuelGameMode.cpp
+msgid "%+d ATK/DEF"
+msgstr "%+d ATK/DEF"
+
+#: WarlokDuelGameMode.cpp
+msgid "%+d DEF"
+msgstr "%+d DEF"
+
+#: WarlokDuelGameMode.cpp
+msgid "REVEALED"
+msgstr "已翻开"
+
+msgid "NO EFFECT"
+msgstr "无效果"
+
+#: WarlokDuelGameMode.cpp
+msgid "LUCKY THREAD HOLDS: 1 CHIP LEFT"
+msgstr "幸运丝线生效：剩余 1 筹码"
+
+#: WarlokDuelGameMode.cpp
+msgid "No open square next to your leader."
+msgstr "领袖旁没有空格。"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE RIVAL IS OUT OF CHIPS"
+msgstr "对手筹码耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU'RE OUT OF CHIPS"
+msgstr "你的筹码耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "LEADER SURROUNDED"
+msgstr "领袖被围"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE RIVAL'S LEADER IS SURROUNDED"
+msgstr "对手的领袖被围"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOUR LEADER IS SURROUNDED"
+msgstr "你的领袖被围"
+
+#: WarlokDuelGameMode.cpp
+msgid "DECK RAN OUT"
+msgstr "卡组耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE RIVAL'S DECK RAN OUT"
+msgstr "对手的卡组耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOUR DECK RAN OUT"
+msgstr "你的卡组耗尽"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE TURN LIMIT"
+msgstr "达到回合上限"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE RIVAL FORFEITED"
+msgstr "对手认输"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU FORFEITED"
+msgstr "你认输了"
+
+#: WarlokDuelGameMode.cpp
+msgid "NO HAND: FAILS, %s IS PLAYED"
+msgstr "不成牌型：融合失败，打出 %s"
+
+#: WarlokDuelGameMode.cpp
+msgid "NEEDS A PAIR OR BETTER, NO KICKERS"
+msgstr "需对子或更大牌型，不能带散牌"
+
+#: ChessGameMode.cpp WarlokDuelGameMode.cpp
+msgid "FUSE %d — %s"
+msgstr "融合 %d 张 — %s"
+
+msgid "-> %s"
+msgstr "-> %s"
+
+msgid "%s  ->  %s"
+msgstr "%s  ->  %s"
+
+#: WarlokDuelGameMode.cpp
+msgid "%s  ·  TURN %d  ·  CHIPS %d / %d  ·  %d FUSION%s"
+msgstr "%1$s  ·  第 %2$d 回合  ·  筹码 %3$d / %4$d  ·  %5$d 次融合"
+
+#: WarlokDuelGameMode.cpp
+msgid "DIRECT HIT"
+msgstr "直接攻击"
+
+#: WarlokDuelGameMode.cpp
+msgid "BOTH DESTROYED"
+msgstr "双方被破坏"
+
+#: WarlokDuelGameMode.cpp
+msgid "DEFENDER DESTROYED"
+msgstr "防守方被破坏"
+
+#: WarlokDuelGameMode.cpp
+msgid "ATTACKER DESTROYED"
+msgstr "攻击方被破坏"
+
+#: WarlokDuelGameMode.cpp
+msgid "NO MONSTER LOST"
+msgstr "无怪兽损失"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU -%s"
+msgstr "你 -%s"
+
+#: WarlokDuelGameMode.cpp
+msgid "RIVAL -%s"
+msgstr "对手 -%s"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU  -%s"
+msgstr "你  -%s"
+
+#: WarlokDuelGameMode.cpp
+msgid "RIVAL  -%s"
+msgstr "对手  -%s"
+
+#: LidScreenWidget.cpp
+msgid "%d chips"
+msgstr "%d 筹码"
+
+msgid "%d chip"
+msgstr "%d 筹码"
+
+msgid "%+d chips"
+msgstr "%+d 筹码"
+
+msgid "%+d chip"
+msgstr "%+d 筹码"
+
+#: WarlokDuelGameMode.cpp
+msgid "BATTLE SCENES ON  [B]"
+msgstr "战斗演出：开  [B]"
+
+#: WarlokDuelGameMode.cpp
+msgid "BATTLE SCENES OFF  [B]"
+msgstr "战斗演出：关  [B]"
+
+#: WarlokDuelGameMode.cpp
+msgid "THE RUN IS YOURS"
+msgstr "征程由你制霸"
+
+msgid "%s LEFT + %d BOUNTY = %s"
+msgstr "剩余 %1$s + 赏金 %2$d = %3$s"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU WIN"
+msgstr "你赢了"
+
+#: WarlokDuelGameMode.cpp
+msgid "YOU LOSE"
+msgstr "你输了"
+
+msgid "%s %+d"
+msgstr "%s %+d"
+
+msgid "%s: %s"
+msgstr "%s：%s"
+
+msgid "%s♠ %s"
+msgstr "%s♠ %s"
+
+msgid "%s♠ %s: %s"
+msgstr "%s♠ %s：%s"
+
+msgid "%s♠ %s:  %s"
+msgstr "%s♠ %s：  %s"
+
+msgid "%s♥ %s"
+msgstr "%s♥ %s"
+
+msgid "%s♥ %s: %s"
+msgstr "%s♥ %s：%s"
+
+msgid "%s♥ %s:  %s"
+msgstr "%s♥ %s：  %s"
+
+msgid "%s♦ %s"
+msgstr "%s♦ %s"
+
+msgid "%s♦ %s: %s"
+msgstr "%s♦ %s：%s"
+
+msgid "%s♦ %s:  %s"
+msgstr "%s♦ %s：  %s"
+
+msgid "%s♣ %s"
+msgstr "%s♣ %s"
+
+msgid "%s♣ %s: %s"
+msgstr "%s♣ %s：%s"
+
+msgid "%s♣ %s:  %s"
+msgstr "%s♣ %s：  %s"
+
+#: ChessGameMode.cpp
+msgid "Life Potion"
+msgstr "生命药水"
+
+#: ChessGameMode.cpp
+msgid "Insight Draw"
+msgstr "洞察抽牌"
+
+#: ChessGameMode.cpp
+msgid "Attack Tonic"
+msgstr "攻击药剂"
+
+#: ChessGameMode.cpp
+msgid "Guard Charm"
+msgstr "守护符咒"
+
+#: ChessGameMode.cpp
+msgid "Fused Knight"
+msgstr "融合骑士"
+
+#: ChessGameMode.cpp
+msgid "Fused Cleric"
+msgstr "融合牧师"
+
+#: ChessGameMode.cpp
+msgid "Fused Golem"
+msgstr "融合魔像"
+
+#: ChessGameMode.cpp
+msgid "Fused Lancer"
+msgstr "融合枪骑兵"
+
+#: ChessGameMode.cpp
+msgid "Fused Sorcerer"
+msgstr "融合术士"
+
+#: ChessGameMode.cpp
+msgid "Fused Warlord"
+msgstr "融合军阀"
+
+#: ChessGameMode.cpp
+msgid "Fused Titan"
+msgstr "融合泰坦"
+
+#: ChessGameMode.cpp
+msgid "Fused Leviathan"
+msgstr "融合利维坦"
+
+#: ChessGameMode.cpp WarlokRulesCore.cpp
+msgid "Warlok"
+msgstr "Warlok"
+
+#: ChessGameMode.cpp
+msgid "FUSION FAILED"
+msgstr "融合失败"
+
+#: ChessGameMode.cpp
+msgid "Fateweaver"
+msgstr "命运编织者"
+
+#: ChessGameMode.cpp
+msgid "DESTINY DRAW"
+msgstr "命运抽牌"
+
+#: ChessGameMode.cpp
+msgid "WILL FAIL (KEEPS FIRST CARD)"
+msgstr "将失败（保留第一张牌）"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Gale"
+msgstr "疾风"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Tide"
+msgstr "潮汐"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Stone"
+msgstr "岩石"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Ember"
+msgstr "余烬"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Power-Up"
+msgstr "强化"
+
+#: WarlokDS.cpp WarlokRulesCore.cpp
+msgid "Spell"
+msgstr "魔法"
+
+#: WarlokRulesCore.cpp
+msgid "Heal"
+msgstr "回复"
+
+#: WarlokRulesCore.cpp
+msgid "Squire"
+msgstr "侍从"
+
+#: WarlokRulesCore.cpp
+msgid "Templar"
+msgstr "圣殿骑士"
+
+#: WarlokRulesCore.cpp
+msgid "Golem"
+msgstr "魔像"
+
+#: WarlokRulesCore.cpp
+msgid "Lancer"
+msgstr "枪骑兵"
+
+#: WarlokRulesCore.cpp
+msgid "Archmage"
+msgstr "大法师"
+
+#: WarlokRulesCore.cpp
+msgid "Warlord"
+msgstr "军阀"
+
+#: WarlokRulesCore.cpp
+msgid "Titan"
+msgstr "泰坦"
+
+#: WarlokRulesCore.cpp
+msgid "Leviathan"
+msgstr "利维坦"
+
+#: WarlokRulesCore.cpp
+msgid "King"
+msgstr "国王"
+
+#: WarlokRulesCore.cpp
+msgid "Spirit"
+msgstr "精灵"
+
+#: WarlokRulesCore.cpp
+msgid "Fiend"
+msgstr "恶魔"
+
+#: WarlokRulesCore.cpp
+msgid "Insect"
+msgstr "昆虫"
+
+#: WarlokRulesCore.cpp
+msgid "Reptile"
+msgstr "爬虫"
+
+#: WarlokRulesCore.cpp
+msgid "Dragon"
+msgstr "龙"
+
+#: WarlokRulesCore.cpp
+msgid "Bird"
+msgstr "鸟"
+
+#: WarlokRulesCore.cpp
+msgid "Aqua"
+msgstr "水族"
+
+#: WarlokRulesCore.cpp
+msgid "Spellcaster"
+msgstr "魔法师"
+
+#: WarlokRulesCore.cpp
+msgid "Plant"
+msgstr "植物"
+
+#: WarlokRulesCore.cpp
+msgid "Beast"
+msgstr "野兽"
+
+#: WarlokRulesCore.cpp
+msgid "Squall Pixie"
+msgstr "狂风妖精"
+
+#: WarlokRulesCore.cpp
+msgid "Gale Gargoyle"
+msgstr "疾风石像鬼"
+
+#: WarlokRulesCore.cpp
+msgid "Storm Hornet"
+msgstr "风暴黄蜂"
+
+#: WarlokRulesCore.cpp
+msgid "Gale Cutthroat"
+msgstr "疾风割喉者"
+
+#: WarlokRulesCore.cpp
+msgid "Squall Raptor"
+msgstr "狂风迅猛龙"
+
+#: WarlokRulesCore.cpp
+msgid "Thunder Brute"
+msgstr "雷霆蛮魔"
+
+#: WarlokRulesCore.cpp
+msgid "Tempest Valkyrie"
+msgstr "暴风女武神"
+
+#: WarlokRulesCore.cpp
+msgid "Cyclone Wyrm"
+msgstr "旋风魔龙"
+
+#: WarlokRulesCore.cpp
+msgid "Mist Owlet"
+msgstr "迷雾小鸮"
+
+#: WarlokRulesCore.cpp
+msgid "Reef Toad"
+msgstr "礁石蟾蜍"
+
+#: WarlokRulesCore.cpp
+msgid "Lagoon Crab"
+msgstr "潟湖蟹"
+
+#: WarlokRulesCore.cpp
+msgid "Marsh Newt"
+msgstr "沼泽蝾螈"
+
+#: WarlokRulesCore.cpp
+msgid "Bog Phantom"
+msgstr "泥沼幽灵"
+
+#: WarlokRulesCore.cpp
+msgid "Spine Tortoise"
+msgstr "棘刺龟"
+
+#: WarlokRulesCore.cpp
+msgid "Tide Witch"
+msgstr "潮汐女巫"
+
+#: WarlokRulesCore.cpp
+msgid "Abyss Gator"
+msgstr "深渊鳄"
+
+#: WarlokRulesCore.cpp
+msgid "Tide Colossus"
+msgstr "潮汐巨像"
+
+#: WarlokRulesCore.cpp
+msgid "Hollow Stump"
+msgstr "空心树桩"
+
+#: WarlokRulesCore.cpp
+msgid "Moss Bruin"
+msgstr "苔藓熊"
+
+#: WarlokRulesCore.cpp
+msgid "Thorn Maw"
+msgstr "荆棘巨口"
+
+#: WarlokRulesCore.cpp
+msgid "Quartz Snail"
+msgstr "石英蜗牛"
+
+#: WarlokRulesCore.cpp
+msgid "Quarry Knight"
+msgstr "采石骑士"
+
+#: WarlokRulesCore.cpp
+msgid "Rust Viper"
+msgstr "锈蚀蝰蛇"
+
+#: WarlokRulesCore.cpp
+msgid "Mire Ooze"
+msgstr "泥潭黏怪"
+
+#: WarlokRulesCore.cpp
+msgid "Elder Treant"
+msgstr "远古树人"
+
+#: WarlokRulesCore.cpp
+msgid "Ace Kunoichi"
+msgstr "王牌女忍"
+
+#: WarlokRulesCore.cpp
+msgid "Cauldron Imp"
+msgstr "坩埚小鬼"
+
+#: WarlokRulesCore.cpp
+msgid "Ash Sabertooth"
+msgstr "灰烬剑齿虎"
+
+#: WarlokRulesCore.cpp
+msgid "Flame Priestess"
+msgstr "火焰女祭司"
+
+#: WarlokRulesCore.cpp
+msgid "Cinder Succubus"
+msgstr "炭火魅魔"
+
+#: WarlokRulesCore.cpp
+msgid "Ember Wolf"
+msgstr "余烬狼"
+
+#: WarlokRulesCore.cpp
+msgid "Brimstone Ogre"
+msgstr "硫磺食人魔"
+
+#: WarlokRulesCore.cpp
+msgid "Magma Minotaur"
+msgstr "熔岩牛头怪"
+
+#: WarlokRulesCore.cpp
+msgid "Inferno Duchess"
+msgstr "炼狱女公爵"
+
+#: WarlokRulesCore.cpp
+msgid "Inferno Archfiend"
+msgstr "炼狱大恶魔"
+
+msgid "%s Soldier %s"
+msgstr "%1$s士兵 %2$s"
+
+#: WarlokRulesCore.cpp
+msgid "Gale Edge"
+msgstr "疾风之刃"
+
+#: WarlokRulesCore.cpp
+msgid "Tide Charm"
+msgstr "潮汐符咒"
+
+#: WarlokRulesCore.cpp
+msgid "Stone Sigil"
+msgstr "岩石印记"
+
+#: WarlokRulesCore.cpp
+msgid "Ember Brand"
+msgstr "余烬烙印"
+
+#: WarlokRulesCore.cpp
+msgid "House Lights"
+msgstr "庄家灯火"
+
+#: WarlokRulesCore.cpp
+msgid "Velvet Tonic"
+msgstr "天鹅绒药剂"
+
+#: WarlokRulesCore.cpp
+msgid "Gilded Reserve"
+msgstr "镀金储备"
+
+#: WarlokRulesCore.cpp
+msgid "Second Wind"
+msgstr "重整旗鼓"
+
+#: WarlokRulesCore.cpp
+msgid "Tripwire"
+msgstr "绊索"
+
+#: WarlokRulesCore.cpp
+msgid "Velvet Rope"
+msgstr "天鹅绒围绳"
+
+#: WarlokRulesCore.cpp
+msgid "Gravity Well"
+msgstr "重力井"
+
+#: WarlokRulesCore.cpp
+msgid "Mirror Ante"
+msgstr "镜像赌注"
+
+#: WarlokRulesCore.cpp
+msgid "Sharp Wind"
+msgstr "锐风"
+
+#: WarlokRulesCore.cpp
+msgid "Last Call"
+msgstr "最后一轮"
+
+#: WarlokRulesCore.cpp
+msgid "Fault Line"
+msgstr "断层线"
+
+#: WarlokRulesCore.cpp
+msgid "Ember Rain"
+msgstr "余烬之雨"
+
+#: WarlokRulesCore.cpp
+msgid "Normal"
+msgstr "标准"
+
+#: WarlokRulesCore.cpp
+msgid "Forest"
+msgstr "森林"
+
+#: WarlokRulesCore.cpp
+msgid "Meadow"
+msgstr "草原"
+
+#: WarlokRulesCore.cpp
+msgid "Toon"
+msgstr "卡通"
+
+#: WarlokRulesCore.cpp
+msgid "Crossroads"
+msgstr "十字路口"
+
+#: WarlokRulesCore.cpp
+msgid "Twin Peaks"
+msgstr "双子峰"
+
+#: WarlokRulesCore.cpp
+msgid "The Gauntlet"
+msgstr "夹道"
+
+#: WarlokRulesCore.cpp
+msgid "Four Winds"
+msgstr "四方之风"
+
+#: WarlokRulesCore.cpp
+msgid "Velvet Lagoon"
+msgstr "天鹅绒潟湖"
+
+#: WarlokRulesCore.cpp
+msgid "Ivory Spiral"
+msgstr "象牙螺旋"
+
+#: WarlokRulesCore.cpp
+msgid "Keep Gate"
+msgstr "要塞之门"
+
+#: WarlokRulesCore.cpp
+msgid "Ivory Stair"
+msgstr "象牙阶梯"
+
+#: WarlokRulesCore.cpp
+msgid "Terrain Trial"
+msgstr "地形试炼"
+
+#: WarlokRulesCore.cpp
+msgid "A central wall with four elemental corners."
+msgstr "中央一道墙，四角各是一种元素地形。"
+
+#: WarlokRulesCore.cpp
+msgid "Mountain flanks for spades, a sea valley for hearts."
+msgstr "两翼山地利于黑桃，中间海谷利于红桃。"
+
+#: WarlokRulesCore.cpp
+msgid "Walled shoulders, a volcano corridor for clubs."
+msgstr "两肩筑墙，火山走廊利于梅花。"
+
+#: WarlokRulesCore.cpp
+msgid "One of each element on the diagonals, a pillar in the middle."
+msgstr "对角线上各有一种元素，中央立一根柱子。"
+
+#: WarlokRulesCore.cpp
+msgid "A sea ring around the centre, wasteland corners: red-suit country."
+msgstr "海洋环绕中央，四角荒地：红色花色的地盘。"
+
+#: WarlokRulesCore.cpp
+msgid "Walls turn like a pinwheel; a mountain and a volcano guard each side."
+msgstr "墙如风车般旋转；每边有山地和火山把守。"
+
+#: WarlokRulesCore.cpp
+msgid "Two gatehouse walls with a three-square gate between them."
+msgstr "两道门楼墙，中间是三格宽的城门。"
+
+#: WarlokRulesCore.cpp
+msgid "Four pillars around the felt; one square of each element on every side."
+msgstr "牌桌四周立着四根柱子；每边每种元素各一格。"
+
+#: WarlokRulesCore.cpp
+msgid "Wall steps climb the diagonal; twin volcanoes on the landing."
+msgstr "墙阶沿对角线攀升；平台上有两座火山。"
+
+#: WarlokRulesCore.cpp
+msgid "Test map: all ten terrain kinds on one board."
+msgstr "测试地图：十种地形同在一张棋盘上。"
+
+#: WarlokRulesCore.cpp
+msgid "Your Leader"
+msgstr "你的领袖"
+
+#: WarlokRulesCore.cpp
+msgid "Rival Leader"
+msgstr "对手领袖"
+
+#: WarlokRulesCore.cpp
+msgid "You win!"
+msgstr "你赢了！"
+
+#: WarlokRulesCore.cpp
+msgid "Rival wins."
+msgstr "对手获胜。"
+
+#: WarlokRulesCore.cpp
+msgid "Your"
+msgstr "你的"
+
+#: WarlokRulesCore.cpp
+msgid "The rival's"
+msgstr "对手的"
+
+#: WarlokRulesCore.cpp
+msgid "Rival's"
+msgstr "对手的"
+
+msgid "the rival"
+msgstr "对手"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Adjacent enemies -%d ATK/DEF."
+msgstr "翻开：相邻敌人 -%d ATK/DEF。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Your rival loses %d chips."
+msgstr "翻开：对手失去 %d 筹码。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Reveal hidden enemy monsters."
+msgstr "翻开：揭示敌方背面怪兽。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Stun the strongest enemy 1 turn."
+msgstr "翻开：最强的敌人眩晕 1 回合。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: You gain %d chips."
+msgstr "翻开：你获得 %d 筹码。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: This card gains %d ATK/DEF."
+msgstr "翻开：此卡 +%d ATK/DEF。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Your others gain %d ATK/DEF."
+msgstr "翻开：你的其他怪兽 +%d ATK/DEF。"
+
+#: WarlokRulesCore.cpp
+msgid "FLIP: Draw 1 card."
+msgstr "翻开：抽 1 张牌。"
+
+#: WarlokRulesCore.cpp
+msgid "Power up one of your monsters"
+msgstr "强化你的一只怪兽"
+
+#: WarlokRulesCore.cpp
+msgid "Recover chips"
+msgstr "回复筹码"
+
+#: WarlokRulesCore.cpp
+msgid "Set face-down next to your leader"
+msgstr "盖放在领袖旁"
+
+#: WarlokRulesCore.cpp
+msgid "Strike the rival"
+msgstr "直击对手"
+
+#: WarlokRulesCore.cpp
+msgid "Your monster +%d ATK/DEF (+%d if %s)"
+msgstr "你的怪兽 +%1$d ATK/DEF（%3$s属性 +%2$d）"
+
+#: WarlokRulesCore.cpp
+msgid "Recover %d chips"
+msgstr "回复 %d 筹码"
+
+#: WarlokRulesCore.cpp
+msgid "Recover %d chips, your monsters +%d DEF"
+msgstr "回复 %d 筹码，你的怪兽 +%d DEF"
+
+#: WarlokRulesCore.cpp
+msgid "Recover %d chips, reveal enemy face-down monsters"
+msgstr "回复 %d 筹码，揭示敌方背面怪兽"
+
+#: WarlokRulesCore.cpp
+msgid "Recover %d chips, free your spellbound monsters"
+msgstr "回复 %d 筹码，解除你怪兽的束缚"
+
+msgid "TRAP: intruder destroyed if ATK <= %d, else bound 1 turn"
+msgstr "陷阱：入侵者 ATK <= %d 则被破坏，否则束缚 1 回合"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP: intruder -%d ATK/DEF, bound 2 turns"
+msgstr "陷阱：入侵者 -%d ATK/DEF，束缚 2 回合"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP: an attack next to it is cancelled, attacker bound 2 turns"
+msgstr "陷阱：取消其相邻处的攻击，攻击者束缚 2 回合"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP: an attack next to it destroys the attacker"
+msgstr "陷阱：在其相邻处攻击的怪兽被破坏"
+
+#: WarlokRulesCore.cpp
+msgid "Rival loses %d chips"
+msgstr "对手失去 %d 筹码"
+
+#: WarlokRulesCore.cpp
+msgid "Strongest enemy monster bound 2 turns"
+msgstr "最强的敌方怪兽束缚 2 回合"
+
+#: WarlokRulesCore.cpp
+msgid "Destroy the weakest enemy monster"
+msgstr "破坏最弱的敌方怪兽"
+
+#: WarlokRulesCore.cpp
+msgid "Rival loses %d chips per enemy monster"
+msgstr "每只敌方怪兽使对手失去 %d 筹码"
+
+#: WarlokRulesCore.cpp
+msgid "Already moved this turn."
+msgstr "本回合已移动过。"
+
+msgid "Spellbound."
+msgstr "被束缚中。"
+
+#: WarlokRulesCore.cpp
+msgid "Face-up cards come into play in attack: switch to defense on the board (that uses its move)."
+msgstr "正面出场的牌为攻击姿态：上场后再切换为防守（会用掉它的移动）。"
+
+#: WarlokRulesCore.cpp
+msgid "Pick cards from your hand."
+msgstr "从手牌中选牌。"
+
+#: WarlokRulesCore.cpp
+msgid "Nothing to fuse into."
+msgstr "没有可融合的对象。"
+
+#: WarlokRulesCore.cpp
+msgid "Pick one of your monsters for the power-up."
+msgstr "选择你的一只怪兽来强化。"
+
+#: WarlokRulesCore.cpp
+msgid "A power-up needs one of your monsters as the target."
+msgstr "强化需以你的一只怪兽为目标。"
+
+#: WarlokRulesCore.cpp
+msgid "%s +%d ATK/DEF"
+msgstr "%s +%d ATK/DEF"
+
+#: WarlokRulesCore.cpp
+msgid "+%d ATK/DEF"
+msgstr "+%d ATK/DEF"
+
+msgid "no monster to power up: no effect"
+msgstr "没有可强化的怪兽：无效果"
+
+msgid "recovered %s"
+msgstr "回复 %s"
+
+#: WarlokRulesCore.cpp
+msgid "recovered %s, %d monsters +%d DEF"
+msgstr "回复 %s，%d 只怪兽 +%d DEF"
+
+msgid "recovered %s, revealed %d face-down monsters"
+msgstr "回复 %s，揭示 %d 只背面怪兽"
+
+msgid "recovered %s, freed %d monsters"
+msgstr "回复 %s，解除 %d 只怪兽的束缚"
+
+msgid "deals %d damage"
+msgstr "造成 %d 伤害"
+
+msgid "deals %d damage (%d monsters)"
+msgstr "造成 %d 伤害（%d 只怪兽）"
+
+msgid "no enemy monster: no effect"
+msgstr "没有敌方怪兽：无效果"
+
+msgid "%s is spellbound for 2 turns"
+msgstr "%s被束缚 2 回合"
+
+msgid "%s destroyed"
+msgstr "%s被破坏"
+
+#: WarlokRulesCore.cpp
+msgid "%d enemy monster%s -%d ATK/DEF"
+msgstr "%1$d 只敌方怪兽 -%3$d ATK/DEF"
+
+msgid "no enemy next to it"
+msgstr "旁边没有敌人"
+
+msgid "%d damage to %s"
+msgstr "对%2$s造成 %1$d 伤害"
+
+msgid "%d face-down monster%s revealed"
+msgstr "揭示了 %1$d 只背面怪兽"
+
+msgid "nothing hidden"
+msgstr "没有隐藏的怪兽"
+
+msgid "%s stunned for 1 turn"
+msgstr "%s眩晕 1 回合"
+
+msgid "no enemy monster"
+msgstr "没有敌方怪兽"
+
+msgid "it was destroyed"
+msgstr "它已被破坏"
+
+#: WarlokRulesCore.cpp
+msgid "%d monster%s +%d ATK/DEF"
+msgstr "%1$d 只怪兽 +%3$d ATK/DEF"
+
+msgid "no other monster"
+msgstr "没有其他怪兽"
+
+msgid "drew 1 card"
+msgstr "抽了 1 张牌"
+
+msgid "the deck is empty"
+msgstr "卡组已空"
+
+#: WarlokRulesCore.cpp
+msgid "The duel is over."
+msgstr "决斗已结束。"
+
+#: WarlokRulesCore.cpp
+msgid "You already played a card this turn."
+msgstr "本回合你已出过牌。"
+
+#: WarlokRulesCore.cpp
+msgid "That card is not in your hand."
+msgstr "这张牌不在你的手牌中。"
+
+#: WarlokRulesCore.cpp
+msgid "Only 2-10 can be summoned. Royals are spells."
+msgstr "只有 2-10 能召唤，花牌是魔法。"
+
+#: WarlokRulesCore.cpp
+msgid "You already have 5 monsters."
+msgstr "你已有 5 只怪兽。"
+
+#: WarlokRulesCore.cpp
+msgid "Summon next to your leader on an empty square."
+msgstr "召唤到领袖旁的空格上。"
+
+#: WarlokRulesCore.cpp
+msgid "Only J, Q, K and A are spells."
+msgstr "只有 J、Q、K、A 是魔法。"
+
+#: WarlokRulesCore.cpp
+msgid "Kings are traps: set one face-down next to your leader."
+msgstr "K 是陷阱：把它盖放在领袖旁。"
+
+#: WarlokRulesCore.cpp
+msgid "Only J, Q and A are spells."
+msgstr "只有 J、Q、A 是魔法。"
+
+#: WarlokRulesCore.cpp
+msgid "Set a card next to your leader on an empty square."
+msgstr "把牌盖放在领袖旁的空格上。"
+
+#: WarlokRulesCore.cpp
+msgid "Only Kings are traps."
+msgstr "只有 K 是陷阱。"
+
+#: WarlokRulesCore.cpp
+msgid "You already have %d traps set."
+msgstr "你已盖放了 %d 张陷阱。"
+
+#: WarlokRulesCore.cpp
+msgid "Set a trap next to your leader on an empty square."
+msgstr "把陷阱盖放在领袖旁的空格上。"
+
+#: WarlokRulesCore.cpp
+msgid "That card isn't yours."
+msgstr "这张牌不是你的。"
+
+#: WarlokRulesCore.cpp
+msgid "A trap stays set until a rival springs it."
+msgstr "陷阱会一直盖放，直到被对手触发。"
+
+#: WarlokRulesCore.cpp
+msgid "Pick one of your monsters."
+msgstr "选择你的一只怪兽。"
+
+#: WarlokRulesCore.cpp
+msgid "That card is already face-up."
+msgstr "这张牌已是正面。"
+
+#: WarlokRulesCore.cpp
+msgid "It already moved this turn."
+msgstr "它本回合已移动过。"
+
+#: WarlokRulesCore.cpp
+msgid "It already moved: switch to DEF before it moves."
+msgstr "它已移动过：要在移动前切换为防守。"
+
+#: WarlokRulesCore.cpp
+msgid "No such piece."
+msgstr "没有这个棋子。"
+
+#: WarlokRulesCore.cpp
+msgid "Not your piece."
+msgstr "不是你的棋子。"
+
+#: WarlokRulesCore.cpp
+msgid "Traps don't move."
+msgstr "陷阱不能移动。"
+
+#: WarlokRulesCore.cpp
+msgid "Set cards don't move: flip it to cast it."
+msgstr "盖放的牌不能移动：翻开即可发动。"
+
+#: WarlokRulesCore.cpp
+msgid "In defense it holds its square: switch it to attack (that uses its move)."
+msgstr "防守姿态时原地不动：切换为攻击（会用掉它的移动）。"
+
+#: WarlokRulesCore.cpp
+msgid "Illegal move."
+msgstr "无法这样移动。"
+
+msgid "Your %s stepped on %s: no effect"
+msgstr "你的%s踩中%s：无效果"
+
+msgid "Rival's %s stepped on %s: no effect"
+msgstr "对手的%s踩中%s：无效果"
+
+msgid "Your %s stepped on %s: destroyed"
+msgstr "你的%s踩中%s：已破坏"
+
+msgid "Rival's %s stepped on %s: destroyed"
+msgstr "对手的%s踩中%s：已破坏"
+
+msgid "Your leader stepped onto %s: destroyed"
+msgstr "你的领袖踩上%s：已破坏"
+
+msgid "The rival's leader stepped onto %s: destroyed"
+msgstr "对手的领袖踩上%s：已破坏"
+
+msgid "a set monster"
+msgstr "盖放的怪兽"
+
+msgid "a set card"
+msgstr "盖放的牌"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP! Tripwire destroys %s"
+msgstr "陷阱！绊索破坏了%s"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP! Tripwire binds %s for 1 turn"
+msgstr "陷阱！绊索束缚%s 1 回合"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP! Gravity Well: %s -%d ATK/DEF, bound 2 turns"
+msgstr "陷阱！重力井：%s -%d ATK/DEF，束缚 2 回合"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP! Mirror Ante: the attack fails and %s is destroyed"
+msgstr "陷阱！镜像赌注：攻击失败，%s被破坏"
+
+#: WarlokRulesCore.cpp
+msgid "TRAP! Velvet Rope: the attack is cancelled, %s bound 2 turns"
+msgstr "陷阱！天鹅绒围绳：攻击被取消，%s束缚 2 回合"
+
+# ============================================================================
+# The lid's screens, the settings and the credits (300)
+# ============================================================================
+
+#: BriefcaseMenu.cpp
+msgid "%s · %d CARDS"
+msgstr "%s · %d 张牌"
+
+#: BriefcaseMenu.cpp
+msgid "YOUR DECK · PICK ONE ON THE LID"
+msgstr "你的卡组 · 在箱盖上挑选"
+
+#: BriefcaseMenu.cpp
+msgid "YOUR LEADER · %s"
+msgstr "你的领袖 · %s"
+
+#: BriefcaseMenu.cpp
+msgid "THE MAP · SIX TABLES TO THE HOUSE"
+msgstr "地图 · 六桌直抵庄家"
+
+#: BriefcaseMenu.cpp
+msgid "CONTINUE: TABLE %d OF %d"
+msgstr "继续：第 %d / %d 桌"
+
+#: BriefcaseMenu.cpp
+msgid "OPEN THE CASE"
+msgstr "打开手提箱"
+
+msgid "CLICK START TO %s"
+msgstr "点击开始键%s"
+
+msgid "POKE START TO %s"
+msgstr "点按开始键%s"
+
+msgid "PULL THE TRIGGER ON START TO %s"
+msgstr "指向开始键扣动扳机%s"
+
+#: BriefcaseMenu.cpp
+msgid "AIM AT START AND PULL THE TRIGGER"
+msgstr "指向开始键并扣动扳机"
+
+#: DuelOverlayWidget.cpp LidScreenWidget.cpp
+msgid "TIP"
+msgstr "提示"
+
+#: DuelOverlayWidget.cpp LidScreenWidget.cpp
+msgid "NO MORE TIPS"
+msgstr "不再提示"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "TURNS"
+msgstr "回合数"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp RunWidgetI.cpp
+msgid "CHIPS LEFT"
+msgstr "剩余筹码"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp RunWidgetI.cpp
+msgid "BEST HAND"
+msgstr "最佳牌型"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "%d LEFT + %d BOUNTY ="
+msgstr "剩余 %d + 赏金 %d ="
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "RIVAL CHIPS"
+msgstr "对手筹码"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "RESULT"
+msgstr "结果"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "NO REWARD"
+msgstr "无奖励"
+
+#: DuelOverlayWidgetI.cpp GameOverWidgetI.cpp
+msgid "HOW"
+msgstr "原因"
+
+#: GameOverWidgetI.cpp RunWidgetI.cpp
+msgid "BOUNTY"
+msgstr "赏金"
+
+#: GameOverWidgetI.cpp
+msgid "SEE RUN SUMMARY"
+msgstr "查看征程总结"
+
+#: GameOverWidgetI.cpp
+msgid "TO THE CASHIER"
+msgstr "前往收银台"
+
+#: GameOverWidgetI.cpp
+msgid "REMATCH"
+msgstr "再战"
+
+#: GameOverWidgetI.cpp RunWidgetCase.cpp RunWidgetI.cpp
+msgid "QUIT"
+msgstr "退出"
+
+#: GameOverWidgetI.cpp
+msgid "The House Wins"
+msgstr "庄家胜"
+
+#: GameOverWidgetI.cpp
+msgid "TABLE %d OF %d · DEFEATED BY %s"
+msgstr "第 %d / %d 桌 · 败给%s"
+
+#: GameOverWidgetI.cpp
+msgid "DUELS WON %d · FUSIONS %d · CARDS BOUGHT %d · TALISMANS %d / %d · TURNS %d"
+msgstr "决斗胜场 %d · 融合 %d · 购牌 %d · 护符 %d / %d · 回合 %d"
+
+#: GameOverWidgetI.cpp RunWidgetI.cpp
+msgid "NEW RUN"
+msgstr "新征程"
+
+#: GameOverWidgetI.cpp
+msgid "MAIN MENU"
+msgstr "主菜单"
+
+#: LidScreenWidget.cpp
+msgid "CROSSROADS KEEP"
+msgstr "十字路口要塞"
+
+#: LidScreenWidget.cpp
+msgid "VELVET CHÂTEAU"
+msgstr "天鹅绒城堡"
+
+#: LidScreenWidget.cpp
+msgid "THE IVORY TOWER"
+msgstr "象牙塔"
+
+#: LidScreenWidget.cpp
+msgid "A FACE-UP MONSTER ON ITS HOME TERRAIN MOVES UP TO %d STEPS."
+msgstr "正面怪兽在主场地形上最多可移动 %d 格。"
+
+#: LidScreenWidget.cpp
+msgid "KINGS ARE TRAPS. SET THEM NEXT TO YOUR LEADER."
+msgstr "K 是陷阱。把它们盖放在你的领袖旁边。"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "ONE PLAY A TURN: A SUMMON, A FUSION, A SPELL OR A TRAP."
+msgstr "每回合出牌一次：召唤、融合、魔法或陷阱。"
+
+#: LidScreenWidget.cpp
+msgid "FUSE CARDS INTO POKER HANDS. EVERY HAND MAKES ITS OWN CARD."
+msgstr "将卡牌融合成牌型。每种牌型都会生成专属卡牌。"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "ON ITS SUIT'S HOME TERRAIN A MONSTER GAINS %d ATK AND DEF; ON ITS RIVAL TERRAIN IT LOSES %d."
+msgstr "怪兽在其花色的主场地形上获得 %d ATK 和 DEF；在相克地形上则失去 %d。"
+
+#: LidScreenWidget.cpp
+msgid "HOLD EVERY SQUARE AROUND THE RIVAL'S LEADER AND YOU WIN."
+msgstr "占据对手领袖周围的每一格，你就赢了。"
+
+#: LidScreenWidget.cpp
+msgid "SPADES"
+msgstr "黑桃"
+
+#: LidScreenWidget.cpp
+msgid "HEARTS"
+msgstr "红桃"
+
+#: LidScreenWidget.cpp
+msgid "DIAMONDS"
+msgstr "方块"
+
+#: LidScreenWidget.cpp
+msgid "CLUBS"
+msgstr "梅花"
+
+#: LidScreenWidget.cpp WarlokRun.cpp
+msgid "TWO"
+msgstr "两张"
+
+#: LidScreenWidget.cpp WarlokRun.cpp
+msgid "THREE"
+msgstr "三张"
+
+#: LidScreenWidget.cpp WarlokRun.cpp
+msgid "SOME"
+msgstr "数张"
+
+#: LidScreenWidget.cpp
+msgid "%s %ss · A PAIR"
+msgstr "%1$s %2$s · 对子"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp WarlokRun.cpp
+msgid "%d CARDS"
+msgstr "%d 张牌"
+
+#: LidScreenWidget.cpp
+msgid "%d CHIPS · %d CARDS · %d %s"
+msgstr "%1$d 筹码 · %2$d 张牌 · %3$d 胜"
+
+#: LidScreenWidget.cpp
+msgid "WIN"
+msgstr "胜"
+
+#: LidScreenWidget.cpp
+msgid "WINS"
+msgstr "胜"
+
+#: LidScreenWidget.cpp
+msgid "NEXT TABLE > %d OF %d"
+msgstr "下一桌 > %d / %d"
+
+#: LidScreenWidget.cpp
+msgid "WIN THE RUN"
+msgstr "赢下征程"
+
+#: LidScreenWidget.cpp
+msgid "YOUR CHIPS LEFT + %d BOUNTY"
+msgstr "剩余筹码 + 赏金 %d"
+
+#: LidScreenWidget.cpp
+msgid "%d CHIPS VS %d · %d TURNS"
+msgstr "%d 筹码 VS %d · %d 回合"
+
+#: LidScreenWidget.cpp
+msgid "%s LEFT + %d BOUNTY"
+msgstr "剩余 %s + 赏金 %d"
+
+#: LidScreenWidget.cpp
+msgid "WELCOME TO CRIMSON VERA ACADEMY · %d WINGS · %d TABLES · LOSE ONCE AND THE HOUSE WINS"
+msgstr "欢迎来到绯红薇拉学院 · %d 座翼楼 · %d 张牌桌 · 输一场，庄家即胜"
+
+#: LidScreenWidget.cpp
+msgid "LAST TABLE · %s · WON · %s"
+msgstr "上一桌 · %s · 胜 · %s"
+
+msgid "LAST TABLE · %s · WON · %s · %s TAKEN"
+msgstr "上一桌 · %1$s · 胜 · %2$s · 已攻占%3$s"
+
+msgid "%s TAKEN"
+msgstr "已攻占%s"
+
+msgid "TAKEN"
+msgstr "已攻占"
+
+#: LidScreenWidget.cpp
+msgid "CRIMSON VERA ACADEMY"
+msgstr "绯红薇拉学院"
+
+msgid "LOSE ONCE AND THE HOUSE WINS"
+msgstr "输一场，庄家即胜"
+
+#: LidScreenWidget.cpp
+msgid "[1]-[5] OR CLICK A DECK · [ESC] CLOSE THE CASE · LOSE ONCE AND THE HOUSE WINS"
+msgstr "[1]-[5] 或点击卡组 · [ESC] 合上手提箱 · 输一场，庄家即胜"
+
+#: LidScreenWidget.cpp
+msgid "POKE A DECK TO SEE ITS CARDS · LOSE ONCE AND THE HOUSE WINS"
+msgstr "点按卡组查看其卡牌 · 输一场，庄家即胜"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT A DECK AND PULL THE TRIGGER · LOSE ONCE AND THE HOUSE WINS"
+msgstr "指向卡组并扣动扳机 · 输一场，庄家即胜"
+
+msgid "SETTINGS ARE KEPT FOR NEXT TIME"
+msgstr "设置会保留到下次"
+
+#: LidScreenWidget.cpp
+msgid "PICK THIS DECK, OR GO BACK TO THE OTHERS  ·  [<-] [->] MORE CARDS"
+msgstr "选择此卡组，或返回其他卡组  ·  [<-] [->] 更多卡牌"
+
+#: LidScreenWidget.cpp
+msgid "PICK THIS DECK, OR GO BACK  ·  PINCH A CARD TO READ IT UP CLOSE"
+msgstr "选择此卡组，或返回  ·  捏合卡牌近看"
+
+#: LidScreenWidget.cpp
+msgid "PICK THIS DECK, OR GO BACK  ·  TRIGGER A CARD TO READ IT UP CLOSE"
+msgstr "选择此卡组，或返回  ·  对卡牌扣扳机近看"
+
+#: LidScreenWidget.cpp
+msgid "PRESS A CARD TO BURN IT FOR THE REST OF THE RUN  ·  [<-] [->] MORE CARDS  ·  [ESC] BACK"
+msgstr "按下卡牌，焚毁至征程结束  ·  [<-] [->] 更多卡牌  ·  [ESC] 返回"
+
+#: LidScreenWidget.cpp
+msgid "POKE A CARD, THEN BURN  ·  PINCH ONE TO READ IT"
+msgstr "点按卡牌，再焚毁  ·  捏合一张查看"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT A CARD, THEN BURN  ·  GRAB ONE TO READ IT"
+msgstr "指向卡牌，再焚毁  ·  抓取一张查看"
+
+#: LidScreenWidget.cpp
+msgid "YOUR RUN DECK  ·  [<-] [->] MORE CARDS  ·  [ESC] BACK"
+msgstr "你的征程卡组  ·  [<-] [->] 更多卡牌  ·  [ESC] 返回"
+
+#: LidScreenWidget.cpp
+msgid "YOUR RUN DECK  ·  PINCH A CARD TO READ IT UP CLOSE"
+msgstr "你的征程卡组  ·  捏合卡牌近看"
+
+#: LidScreenWidget.cpp
+msgid "YOUR RUN DECK  ·  TRIGGER A CARD TO READ IT UP CLOSE"
+msgstr "你的征程卡组  ·  对卡牌扣扳机近看"
+
+#: LidScreenWidget.cpp
+msgid "[1]-[6] PICK · [ENTER] BUY · [R] REROLL · [B] BURN A CARD · [N] NEXT TABLE · YOU DUEL ON THE CHIPS YOU KEEP: AT LEAST 1"
+msgstr "[1]-[6] 选择 · [ENTER] 购买 · [R] 刷新 · [B] 焚毁一张牌 · [N] 下一桌 · 剩下的筹码用于决斗：至少 1"
+
+#: LidScreenWidget.cpp
+msgid "POKE AN OFFER, THEN BUY · PINCH A CARD TO READ IT · YOU DUEL ON THE CHIPS YOU KEEP: AT LEAST 1"
+msgstr "点按商品，再购买 · 捏合卡牌查看 · 剩下的筹码用于决斗：至少 1"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT AN OFFER, THEN BUY · GRAB A CARD TO READ IT · YOU DUEL ON THE CHIPS YOU KEEP: AT LEAST 1"
+msgstr "指向商品，再购买 · 抓取卡牌查看 · 剩下的筹码用于决斗：至少 1"
+
+#: LidScreenWidget.cpp
+msgid "WARLOK CHESS %s  ·  %s  ·  WARLOK.NET"
+msgstr "WARLOK CHESS %s  ·  %s  ·  WARLOK.NET"
+
+#: LidScreenWidget.cpp
+msgid "[ENTER] BACK TO THE CASHIER  ·  THE PACK'S CARDS ARE IN YOUR DECK"
+msgstr "[ENTER] 返回收银台  ·  卡包里的牌已加入你的卡组"
+
+#: LidScreenWidget.cpp
+msgid "POKE BACK TO THE CASHIER  ·  PINCH A CARD TO READ IT UP CLOSE"
+msgstr "点按返回收银台  ·  捏合卡牌近看"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT BACK TO THE CASHIER  ·  GRAB A CARD TO READ IT UP CLOSE"
+msgstr "指向返回收银台  ·  抓取卡牌近看"
+
+#: LidScreenWidget.cpp
+msgid "> GOT IT  [ENTER]"
+msgstr "> 知道了  [ENTER]"
+
+#: LidScreenWidget.cpp
+msgid "> GOT IT"
+msgstr "> 知道了"
+
+#: LidScreenWidget.cpp
+msgid "PICK YOUR DECK"
+msgstr "选择你的卡组"
+
+#: LidScreenWidget.cpp
+msgid "ALL FIVE PLAY THE SAME 52 CARDS. PICK THE MONSTERS YOU LIKE; YOU PLAY THEM ALL RUN."
+msgstr "五副卡组都用同样的 52 张牌。挑你喜欢的怪兽，整个征程都用它们。"
+
+#: LidScreenWidget.cpp
+msgid "FIRST RUN: START HERE"
+msgstr "首次征程：从这里开始"
+
+msgid "> PLAY %s"
+msgstr "> 以%s出战"
+
+#: LidScreenWidget.cpp
+msgid "[ENTER]"
+msgstr "[ENTER]"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetCase.cpp
+msgid "SETTINGS"
+msgstr "设置"
+
+#: LidScreenWidget.cpp
+msgid "GAME SPEED, TEXT SIZE, SOUND, YOUR SEAT, HELP, QUIT"
+msgstr "游戏速度、文字大小、声音、座位、帮助、退出"
+
+#: LidScreenWidget.cpp
+msgid "GAME SPEED, TEXT SIZE, SOUND, DISPLAY, HELP, QUIT"
+msgstr "游戏速度、文字大小、声音、显示、帮助、退出"
+
+#: LidScreenWidget.cpp
+msgid "RIVAL DECK"
+msgstr "对手卡组"
+
+#: BriefcaseMenu.cpp
+msgid "DECK"
+msgstr "卡组"
+
+#: LidScreenWidget.cpp
+msgid "BOARD"
+msgstr "棋盘"
+
+#: LidScreenWidget.cpp
+msgid "STAKES"
+msgstr "赌注"
+
+#: LidScreenWidget.cpp
+msgid "RULES"
+msgstr "规则"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "DUEL"
+msgstr "决斗"
+
+#: LidScreenWidget.cpp
+msgid "WAITING · TURN %d · %d VS %d CHIPS"
+msgstr "未完 · 第 %d 回合 · %d VS %d 筹码"
+
+#: LidScreenWidget.cpp
+msgid "> BACK TO THE DUEL"
+msgstr "> 回到决斗"
+
+#: LidScreenWidget.cpp
+msgid "> DEAL ME IN"
+msgstr "> 发牌入局"
+
+#: LidScreenWidget.cpp
+msgid "VIEW MY CARDS"
+msgstr "查看我的牌"
+
+#: LidScreenWidget.cpp
+msgid "LEAVE THE HOUSE"
+msgstr "暂时离开"
+
+#: LidScreenWidget.cpp
+msgid "KEEPS YOUR RUN FOR LATER"
+msgstr "保留征程，稍后继续"
+
+#: LidScreenWidget.cpp
+msgid "FOLD"
+msgstr "弃局"
+
+#: LidScreenWidget.cpp
+msgid "ENDS THE RUN"
+msgstr "结束征程"
+
+#: LidScreenWidget.cpp
+msgid "II"
+msgstr "II"
+
+#: LidScreenWidget.cpp
+msgid "III"
+msgstr "III"
+
+#: LidScreenWidget.cpp
+msgid "WON"
+msgstr "已胜"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "KEPT FOR NEXT TIME"
+msgstr "下次仍保留"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "GAME"
+msgstr "游戏"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "SOUND"
+msgstr "音效"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "SEAT"
+msgstr "座位"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "DISPLAY"
+msgstr "显示"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "HELP"
+msgstr "帮助"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "FAST"
+msgstr "快"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "FASTER"
+msgstr "更快"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "GAME SPEED"
+msgstr "游戏速度"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE WHOLE DUEL PLAYS OUT QUICKER"
+msgstr "整场决斗进行得更快"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "BATTLE SCENES"
+msgstr "战斗演出"
+
+#: LidScreenWidget.cpp MatchHUDWidget.cpp PauseMenuWidgetI.cpp
+msgid "ON"
+msgstr "开"
+
+#: LidScreenWidget.cpp MatchHUDWidget.cpp PauseMenuWidgetI.cpp
+msgid "OFF"
+msgstr "关"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "REDUCED MOTION"
+msgstr "减弱动效"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "TEXT SIZE"
+msgstr "文字大小"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "LARGE"
+msgstr "大"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "BATTLE SCENES  [B]"
+msgstr "战斗演出  [B]"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "FIGHTS AND HITS PLAY OUT ON THE BOARD"
+msgstr "战斗与攻击在棋盘上演出"
+
+#: LidScreenWidget.cpp
+msgid "TEXT SIZE  [T]"
+msgstr "文字大小  [T]"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "SMALL TYPE ON EVERY SCREEN, 20% LARGER"
+msgstr "各界面的小字放大 20%"
+
+#: LidScreenWidget.cpp
+msgid "REDUCED MOTION  [M]"
+msgstr "减弱动效  [M]"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "CARDS AND SQUARES GO STRAIGHT TO THEIR PLACES"
+msgstr "卡牌与格子直接就位"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE WORDS ON EVERY SCREEN"
+msgstr "所有界面的文字"
+
+#: WarlokLoc.cpp
+msgid "ENGLISH"
+msgstr "ENGLISH"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "TIPS"
+msgstr "提示"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "A WORD THE FIRST TIME YOU MEET EACH THING"
+msgstr "初次遇到新事物时给出提示"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "MUSIC"
+msgstr "音乐"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "VOICE"
+msgstr "语音"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE TRACKS UNDER EVERY SCREEN"
+msgstr "各界面的背景音乐"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "CARDS, BATTLES AND THE MENUS"
+msgstr "卡牌、战斗与菜单"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE NARRATOR, ONCE ONE IS RECORDED"
+msgstr "旁白（录制后启用）"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "WINDOWED"
+msgstr "窗口化"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "BORDERLESS"
+msgstr "无边框"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "FULLSCREEN"
+msgstr "全屏"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "WINDOW"
+msgstr "窗口"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "HOW THE GAME FILLS THE SCREEN"
+msgstr "游戏画面的显示方式"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE EDITOR KEEPS ITS OWN WINDOW"
+msgstr "编辑器保持自己的窗口"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "RESOLUTION"
+msgstr "分辨率"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "BORDERLESS TAKES THE DESKTOP'S"
+msgstr "无边框沿用桌面分辨率"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE WINDOW'S SIZE IN PIXELS"
+msgstr "窗口的像素尺寸"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "LOW"
+msgstr "低"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "MEDIUM"
+msgstr "中"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "HIGH"
+msgstr "高"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp WarlokSettings.cpp
+msgid "EPIC"
+msgstr "极高"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "QUALITY"
+msgstr "画质"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "LOWER RUNS FASTER"
+msgstr "越低越流畅"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "VSYNC"
+msgstr "垂直同步"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "NO LIMIT"
+msgstr "不限"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "FRAME RATE"
+msgstr "帧率"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "VSYNC: NO TEARING"
+msgstr "垂直同步：无画面撕裂"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "FULL"
+msgstr "完全"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "SOFT LOOK"
+msgstr "柔和画面"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE BOARD AS A MINIATURE. THE CARDS STAY SHARP"
+msgstr "棋盘如微缩模型。卡牌保持清晰"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "LEFT"
+msgstr "左"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "RIGHT"
+msgstr "右"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "CARD HAND"
+msgstr "持牌手"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE HAND THAT HOLDS YOUR FAN OF CARDS"
+msgstr "握住牌扇的那只手"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "%d CM"
+msgstr "%d 厘米"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "EYE HEIGHT"
+msgstr "视线高度"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "SEATED, ABOVE THE FLOOR"
+msgstr "坐姿，离地高度"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "RECENTER VIEW"
+msgstr "重置视角"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "THE TABLE IN FRONT OF YOU AGAIN"
+msgstr "让牌桌回到你面前"
+
+#: LidScreenWidget.cpp
+msgid "< BACK"
+msgstr "< 返回"
+
+#: LidScreenWidget.cpp
+msgid "CREDITS"
+msgstr "制作人员"
+
+#: LidScreenWidget.cpp PauseMenuWidgetI.cpp
+msgid "RESET"
+msgstr "重置"
+
+#: LidScreenWidget.cpp
+msgid "QUIT THE GAME"
+msgstr "退出游戏"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "BURN"
+msgstr "焚毁"
+
+#: LidScreenWidget.cpp
+msgid "CARDS %d-%d OF %d"
+msgstr "第 %d-%d 张，共 %d 张"
+
+#: LidScreenWidget.cpp MatchHUDWidgetI.cpp WarlokXRDuelControls.cpp
+msgid "NO CARDS"
+msgstr "没有卡牌"
+
+#: LidScreenWidget.cpp
+msgid "> PICK THIS DECK"
+msgstr "> 选择此卡组"
+
+#: LidScreenWidget.cpp
+msgid "> BURN %s"
+msgstr "> 焚毁%s"
+
+#: LidScreenWidget.cpp
+msgid "PICK A CARD TO BURN"
+msgstr "选一张牌焚毁"
+
+#: LidScreenWidget.cpp
+msgid "GONE FOR THE REST OF THE RUN  [ENTER]"
+msgstr "本次征程中移除  [ENTER]"
+
+#: LidScreenWidget.cpp
+msgid "GONE FOR THE REST OF THE RUN"
+msgstr "本次征程中移除"
+
+#: LidScreenWidget.cpp
+msgid "PRESS A CARD ON THE LEFT"
+msgstr "按下左侧的卡牌"
+
+#: LidScreenWidget.cpp
+msgid "< PREV"
+msgstr "< 上一页"
+
+#: LidScreenWidget.cpp
+msgid "NEXT >"
+msgstr "下一页 >"
+
+#: LidScreenWidget.cpp
+msgid "< OTHER DECKS"
+msgstr "< 其他卡组"
+
+#: LidScreenWidget.cpp
+msgid "< THE CASHIER"
+msgstr "< 收银台"
+
+#: LidScreenWidget.cpp
+msgid "[ESC]"
+msgstr "[ESC]"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "SOLD"
+msgstr "已售出"
+
+#: WarlokArtMap.cpp
+msgid "CARDS"
+msgstr "卡牌"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "PACKS"
+msgstr "卡包"
+
+#: LidScreenWidget.cpp
+msgid "SEALED"
+msgstr "未拆封"
+
+#: LidScreenWidget.cpp
+msgid "TALISMAN · LASTS THE RUN"
+msgstr "护符 · 持续整个征程"
+
+#: LidScreenWidget.cpp
+msgid "You hold five, the most. None on offer."
+msgstr "你已持有五个，达到上限。暂无出售。"
+
+#: LidScreenWidget.cpp
+msgid "None on offer."
+msgstr "暂无出售。"
+
+#: LidScreenWidget.cpp
+msgid "YOUR TALISMANS %d / %d"
+msgstr "你的护符 %d / %d"
+
+#: LidScreenWidget.cpp
+msgid "NEXT TABLE >"
+msgstr "下一桌 >"
+
+#: LidScreenWidget.cpp
+msgid "WON %d CHIPS LEFT + %d · SPENT %d"
+msgstr "赢得 剩余 %d + %d · 花费 %d"
+
+#: LidScreenWidget.cpp
+msgid "%s · %d ATK / %d DEF"
+msgstr "%s · %d ATK / %d DEF"
+
+#: LidScreenWidget.cpp
+msgid "A %s, into your deck for the rest of the run."
+msgstr "一张%s卡，加入你的卡组直至征程结束。"
+
+#: LidScreenWidget.cpp
+msgid "Sealed until you buy it. Ranks 2 to 10, into your deck for the run. %s"
+msgstr "购买前不拆封。点数 2 到 10，加入你的卡组直至征程结束。%s"
+
+#: LidScreenWidget.cpp
+msgid "Flush fuel."
+msgstr "可凑同花。"
+
+#: LidScreenWidget.cpp
+msgid "A pair to fuse."
+msgstr "可融合的对子。"
+
+#: LidScreenWidget.cpp
+msgid "Pick a card, a pack or the talisman, then buy it. Whatever you spend comes off the chips you duel on; you keep at least 1."
+msgstr "选择卡牌、卡包或护符，然后购买。花费从你决斗用的筹码中扣除，至少保留 1。"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "BUY"
+msgstr "购买"
+
+#: LidScreenWidget.cpp
+msgid "> BUY · %d"
+msgstr "> 购买 · %d"
+
+#: LidScreenWidget.cpp
+msgid "[1]-[6] PICK, THEN [ENTER]"
+msgstr "[1]-[6] 选择，再按 [ENTER]"
+
+#: LidScreenWidget.cpp
+msgid "POKE AN OFFER FIRST"
+msgstr "先点按一件商品"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT AN OFFER FIRST"
+msgstr "先指向一件商品"
+
+#: LidScreenWidget.cpp
+msgid "[ENTER] · %s LEFT"
+msgstr "[ENTER] · 剩 %s"
+
+#: LidScreenWidget.cpp
+msgid "%s LEFT AFTER"
+msgstr "购买后剩 %s"
+
+#: LidScreenWidget.cpp
+msgid "NOT ENOUGH: YOU KEEP 1 CHIP"
+msgstr "不够：须保留 1 筹码"
+
+#: LidScreenWidget.cpp
+msgid "REROLL"
+msgstr "刷新"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp
+msgid "BURNED"
+msgstr "已焚毁"
+
+#: LidScreenWidget.cpp RunWidgetCase.cpp RunWidgetI.cpp
+msgid "BURN A CARD"
+msgstr "焚毁一张牌"
+
+#: LidScreenWidget.cpp
+msgid "ONE A CASHIER"
+msgstr "每个收银台限一次"
+
+#: LidScreenWidget.cpp RunWidgetI.cpp WarlokCredits.cpp
+msgid "WARLOK CHESS"
+msgstr "WARLOK CHESS"
+
+#: RunWidgetCase.cpp
+msgid "OPENED"
+msgstr "已拆开"
+
+#: LidScreenWidget.cpp
+msgid "ITS CARDS ARE IN YOUR DECK FOR THE REST OF THE RUN."
+msgstr "其中的牌已加入你的卡组，直至征程结束。"
+
+#: LidScreenWidget.cpp
+msgid "YOUR DECK NOW"
+msgstr "你现在的卡组"
+
+#: LidScreenWidget.cpp
+msgid "%s TO DUEL ON"
+msgstr "决斗筹码 %s"
+
+#: LidScreenWidget.cpp
+msgid "> BACK TO THE CASHIER"
+msgstr "> 返回收银台"
+
+#: LidScreenWidget.cpp WarlokRun.cpp
+msgid "PAIR PACK"
+msgstr "对子卡包"
+
+#: WarlokCredits.cpp
+msgid "A WARLOK ENTERTAINMENT GAME"
+msgstr "A WARLOK ENTERTAINMENT GAME"
+
+#: WarlokCredits.cpp
+msgid "WORLDS WORTH PLAYING. STORIES WORTH WATCHING."
+msgstr "WORLDS WORTH PLAYING. STORIES WORTH WATCHING."
+
+#: WarlokCredits.cpp
+msgid "WARLOK.NET  ·  justin@warlok.net"
+msgstr "WARLOK.NET  ·  justin@warlok.net"
+
+#: WarlokCredits.cpp
+msgid "TOOLS"
+msgstr "工具"
+
+#: WarlokCredits.cpp
+msgid "UNREAL ENGINE 5  ·  BLENDER"
+msgstr "UNREAL ENGINE 5  ·  BLENDER"
+
+#: WarlokCredits.cpp
+msgid "MIDJOURNEY: CARD ART AND CHARACTER CONCEPTS"
+msgstr "MIDJOURNEY: CARD ART AND CHARACTER CONCEPTS"
+
+#: WarlokCredits.cpp
+msgid "TRIPO: 3D FIGURES AND MONSTERS"
+msgstr "TRIPO: 3D FIGURES AND MONSTERS"
+
+#: WarlokCredits.cpp
+msgid "SUNO: THE MUSIC"
+msgstr "SUNO: THE MUSIC"
+
+#: WarlokCredits.cpp
+msgid "CODEX IMAGE GENERATION: THE HALL'S TEXTURES AND PAINTINGS"
+msgstr "CODEX IMAGE GENERATION: THE HALL'S TEXTURES AND PAINTINGS"
+
+#: WarlokCredits.cpp
+msgid "ASSETS"
+msgstr "素材"
+
+#: WarlokCredits.cpp
+msgid "STYLIZED ENEMY NPC  ·  POLYART  ·  STYLIZED FANTASY GIRLS  ·  MEDIEVAL VILLAGE  ·  WOODEN PROPS  ·  WOODEN FURNITURE  ·  STYLIZED LANDSCAPE"
+msgstr "STYLIZED ENEMY NPC  ·  POLYART  ·  STYLIZED FANTASY GIRLS  ·  MEDIEVAL VILLAGE  ·  WOODEN PROPS  ·  WOODEN FURNITURE  ·  STYLIZED LANDSCAPE"
+
+#: WarlokCredits.cpp
+msgid "UNDER THE FAB STANDARD LICENSE"
+msgstr "UNDER THE FAB STANDARD LICENSE"
+
+#: WarlokCredits.cpp
+msgid "SOUND EFFECTS (CC0): KENNEY  ·  RUBBERDUCK"
+msgstr "SOUND EFFECTS (CC0): KENNEY  ·  RUBBERDUCK"
+
+#: WarlokCredits.cpp
+msgid "FONTS"
+msgstr "字体"
+
+#: WarlokCredits.cpp
+msgid "SILKSCREEN  ·  SPACE MONO  ·  POPPINS  ·  BEBAS NEUE  ·  PLAYFAIR DISPLAY  ·  BODONI MODA"
+msgstr "SILKSCREEN  ·  SPACE MONO  ·  POPPINS  ·  BEBAS NEUE  ·  PLAYFAIR DISPLAY  ·  BODONI MODA"
+
+#: WarlokCredits.cpp
+msgid "UNDER THE SIL OPEN FONT LICENSE 1.1; THEIR LICENCES SHIP WITH THE GAME IN WARLOKCHESS/ART/FONTS"
+msgstr "UNDER THE SIL OPEN FONT LICENSE 1.1; THEIR LICENCES SHIP WITH THE GAME IN WARLOKCHESS/ART/FONTS"
+
+#: WarlokCredits.cpp
+msgid "UNREAL ENGINE"
+msgstr "UNREAL ENGINE"
+
+#: WarlokCredits.cpp
+msgid "Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved."
+msgstr "Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved."
+
+#: WarlokCredits.cpp
+msgid "Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere."
+msgstr "Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere."
+
+#: WarlokCredits.cpp
+msgid "© 2026 WARLOK ENTERTAINMENT. ALL RIGHTS RESERVED."
+msgstr "© 2026 WARLOK ENTERTAINMENT. ALL RIGHTS RESERVED."
+
+#: WarlokSettings.cpp
+msgid "IN A DUEL"
+msgstr "决斗中"
+
+#: WarlokSettings.cpp
+msgid "CLICK A CARD, THEN A LIT SQUARE: PLAY IT"
+msgstr "点击卡牌，再点亮起的格子：出牌"
+
+#: WarlokSettings.cpp
+msgid "CLICK A PAIR OR BETTER, THEN A SQUARE: FUSE"
+msgstr "点击对子或更大的牌型，再点格子：融合"
+
+#: WarlokSettings.cpp
+msgid "CLICK A UNIT, THEN A SQUARE: MOVE OR ATTACK"
+msgstr "点击单位，再点格子：移动或攻击"
+
+msgid "REST ON A CARD: READ IT"
+msgstr "悬停在卡牌上：查看"
+
+msgid "RIGHT-CLICK OR [X]: DROP THE CARDS YOU PICKED"
+msgstr "右键点击或 [X]：放下已选的牌"
+
+msgid "[1]-[8] PICK A CARD"
+msgstr "[1]-[8] 选一张牌"
+
+msgid "STANCE, FACE-DOWN OR FLIP"
+msgstr "姿态、背面或翻开"
+
+msgid "CAST, OR THE NEXT LIT SQUARE"
+msgstr "发动，或下一个亮起的格子"
+
+msgid "NEXT LIT SQUARE OR NEXT UNIT"
+msgstr "下一个亮起的格子或下一个单位"
+
+msgid "CONFIRM"
+msgstr "确认"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "END TURN"
+msgstr "结束回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "YOUR CARDS"
+msgstr "你的卡牌"
+
+msgid "PAUSE"
+msgstr "暂停"
+
+#: WarlokSettings.cpp
+msgid "THE CAMERA"
+msgstr "镜头"
+
+msgid "WASD PAN"
+msgstr "WASD 平移"
+
+msgid "Q / E TURN"
+msgstr "Q / E 旋转"
+
+msgid "WHEEL ZOOM"
+msgstr "滚轮缩放"
+
+msgid "RIGHT-DRAG ORBIT"
+msgstr "右键拖动环绕"
+
+msgid "CLOSE OR WIDE"
+msgstr "近景或远景"
+
+msgid "BACK TO THE START"
+msgstr "回到初始视角"
+
+#: WarlokSettings.cpp
+msgid "ON THE CASE"
+msgstr "手提箱上"
+
+msgid "CLICK, OR [ENTER] FOR THE LIT CHOICE"
+msgstr "点击，或按 [ENTER] 选亮起的选项"
+
+msgid "BACK OR LEAVE"
+msgstr "返回或离开"
+
+msgid "FOLD THE RUN"
+msgstr "弃局"
+
+msgid "THE CASHIER: [1]-[6] PICK"
+msgstr "收银台：[1]-[6] 选择"
+
+#: RunWidgetI.cpp
+msgid "NEXT TABLE"
+msgstr "下一桌"
+
+#: WarlokSettings.cpp
+msgid "WITH YOUR HANDS"
+msgstr "用双手"
+
+#: WarlokSettings.cpp
+msgid "PINCH A CARD IN YOUR FAN, HOLD IT OVER A SQUARE AND LET GO: SUMMON, SET OR CAST"
+msgstr "从牌扇捏起一张牌，移到格子上方松开：召唤、盖放或发动"
+
+#: WarlokSettings.cpp
+msgid "HOLDING A CARD, TURN YOUR HAND OVER TO SET IT FACE-DOWN; PINCH WITH THE OTHER HAND FOR SIDEWAYS"
+msgstr "拿着牌时翻转手掌即背面盖放；用另一只手捏合可横置"
+
+#: WarlokSettings.cpp
+msgid "TO FUSE, PULL THE DRAWER UNDER THE TURNTABLE, LAY THE CARDS IN IT AND PUSH IT SHUT"
+msgstr "融合：拉开转盘下的抽屉，放入卡牌再推上"
+
+#: WarlokSettings.cpp
+msgid "A FIST ON YOUR UNIT CARRIES IT: OPEN ON A SQUARE TO MOVE OR ATTACK"
+msgstr "对你的单位握拳即可拿起：在格子上张开手以移动或攻击"
+
+#: WarlokSettings.cpp
+msgid "PINCH YOUR SELECTED UNIT AGAIN: ATK OR DEF, OR FLIP IT"
+msgstr "再次捏合选中的单位：切换 ATK 或 DEF，或翻开"
+
+#: WarlokSettings.cpp
+msgid "LOWER YOUR CARD HAND ONTO THE FELT PAD TO SET YOUR CARDS DOWN; PINCH THERE TO TAKE THEM BACK"
+msgstr "将持牌手放低到绒垫上即可放下手牌；在那里捏合即可拿回"
+
+#: WarlokSettings.cpp
+msgid "AROUND THE TABLE"
+msgstr "牌桌周围"
+
+#: WarlokSettings.cpp
+msgid "POKE THE LID AND THE TABLETS WITH A FINGERTIP"
+msgstr "用指尖点按箱盖和面板"
+
+#: WarlokSettings.cpp
+msgid "THE HOURGLASS ENDS YOUR TURN; THE BRASS MENU PLAQUE PAUSES"
+msgstr "沙漏结束回合；黄铜菜单铭牌暂停游戏"
+
+#: WarlokSettings.cpp
+msgid "WITH CONTROLLERS"
+msgstr "用手柄"
+
+msgid "POINT AND PULL THE TRIGGER TO SELECT"
+msgstr "指向并扣动扳机以选择"
+
+msgid "SQUEEZE THE GRIP TO HOLD"
+msgstr "按住握键以抓取"
+
+msgid "A / X ENDS THE TURN"
+msgstr "A / X 结束回合"
+
+msgid "B / Y TURNS A HELD CARD'S WAY"
+msgstr "B / Y 转动手中卡牌的方向"
+
+#: WarlokSettings.cpp
+msgid "THE LEFT MENU BUTTON PAUSES"
+msgstr "左手柄菜单键暂停"
+
+msgid "TWO SPADES"
+msgstr "两张黑桃"
+
+msgid "TWO HEARTS"
+msgstr "两张红桃"
+
+msgid "TWO DIAMONDS"
+msgstr "两张方块"
+
+msgid "TWO CLUBS"
+msgstr "两张梅花"
+
+msgid "THREE SPADES"
+msgstr "三张黑桃"
+
+msgid "THREE HEARTS"
+msgstr "三张红桃"
+
+msgid "THREE DIAMONDS"
+msgstr "三张方块"
+
+msgid "THREE CLUBS"
+msgstr "三张梅花"
+
+msgid "SOME SPADES"
+msgstr "数张黑桃"
+
+msgid "SOME HEARTS"
+msgstr "数张红桃"
+
+msgid "SOME DIAMONDS"
+msgstr "数张方块"
+
+msgid "SOME CLUBS"
+msgstr "数张梅花"
+
+# ============================================================================
+# The run: the map, the cashier, the packs (237)
+# ============================================================================
+
+#: RunWidgetI.cpp
+msgid "SELL"
+msgstr "出售"
+
+#: DuelOverlayWidget.cpp DuelOverlayWidgetI.cpp RunWidgetI.cpp
+msgid "VS"
+msgstr "VS"
+
+#: PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "BACK"
+msgstr "返回"
+
+#: PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "PREV"
+msgstr "上一页"
+
+#: PauseMenuWidgetI.cpp RunWidgetI.cpp
+msgid "NEXT"
+msgstr "下一页"
+
+#: RunWidget.cpp RunWidgetCase.cpp
+msgid "BOUGHT"
+msgstr "已购买"
+
+#: RunWidget.cpp
+msgid "BOUGHT  ·  ADDED TO YOUR RUN DECK"
+msgstr "已购买  ·  已加入征程卡组"
+
+msgid "ADDED TO YOUR RUN DECK"
+msgstr "已加入征程卡组"
+
+#: RunWidget.cpp
+msgid "%s OPENED  ·%s  ·  INTO YOUR DECK"
+msgstr "%s 已拆开  ·%s  ·  加入你的卡组"
+
+#: RunWidget.cpp
+msgid "CAN'T BUY THAT"
+msgstr "无法购买"
+
+#: RunWidget.cpp
+msgid "POKE QUIT AGAIN TO CLOSE THE GAME"
+msgstr "再点按一次退出以关闭游戏"
+
+#: RunWidget.cpp
+msgid "NOT ENOUGH CHIPS: KEEP 1"
+msgstr "筹码不足：须留 1 枚"
+
+#: RunWidget.cpp
+msgid "PRESS B AGAIN TO LEAVE THE RUN"
+msgstr "再按一次 B 离开征程"
+
+#: RunWidgetCase.cpp
+msgid "%d chips, once a visit. A thinner deck draws its best cards more often; a burned card is gone for the rest of the run."
+msgstr "%d 筹码，每次光顾限一次。卡组越精简，越常抽到最强的牌；焚毁的卡牌在本次征程中不再出现。"
+
+#: RunWidgetCase.cpp
+msgid "YOUR DECK"
+msgstr "你的卡组"
+
+#: RunWidgetCase.cpp
+msgid "%s. You play it the whole run."
+msgstr "%s：整个征程都用这副卡组。"
+
+#: RunWidgetCase.cpp RunWidgetI.cpp
+msgid "CONTINUE"
+msgstr "继续"
+
+#: RunWidgetCase.cpp
+msgid "YOUR RUN: %s   ·   START CONTINUES IT   [ENTER]"
+msgstr "你的征程：%s   ·   按开始键继续   [ENTER]"
+
+#: RunWidgetCase.cpp
+msgid "CLICK THE GREEN START TO OPEN THE CASE   [ENTER]"
+msgstr "点击绿色开始键打开手提箱   [ENTER]"
+
+#: RunWidgetCase.cpp
+msgid "[ENTER] GOT IT    OR CLICK NO MORE TIPS"
+msgstr "[ENTER] 知道了    或点击 不再提示"
+
+#: RunWidgetCase.cpp
+msgid "[1]-[5] OR CLICK A DECK    [<-] [->] [ENTER] PICK    [O] SETTINGS    [ESC] CLOSE"
+msgstr "[1]-[5] 或点击卡组    [<-] [->] [ENTER] 选择    [O] 设置    [ESC] 关闭"
+
+#: RunWidgetCase.cpp
+msgid "[1]-[4] TABS    [B] BATTLE SCENES    [T] TEXT SIZE    [M] REDUCED MOTION    [C] CREDITS    [R] RESET    [Q] QUIT    [O] BACK"
+msgstr "[1]-[4] 标签页    [B] 战斗演出    [T] 文字大小    [M] 减弱动效    [C] 制作人员    [R] 重置    [Q] 退出    [O] 返回"
+
+#: RunWidgetCase.cpp
+msgid "[ESC] BACK TO SETTINGS"
+msgstr "[ESC] 返回设置"
+
+#: RunWidgetCase.cpp
+msgid "CLICK OR [1]-[6] PICK    [ENTER] BUY    [R] REROLL    [B] BURN A CARD    [N] NEXT TABLE"
+msgstr "点击或 [1]-[6] 选择    [ENTER] 购买    [R] 刷新    [B] 焚毁一张牌    [N] 下一桌"
+
+#: RunWidgetCase.cpp
+msgid "[ENTER] BACK TO THE CASHIER"
+msgstr "[ENTER] 返回收银台"
+
+#: RunWidgetCase.cpp
+msgid "CLICK A CARD, THEN [ENTER] BURN IT    [<-] [->] MORE CARDS    [ESC] THE CASHIER"
+msgstr "点击一张牌，再按 [ENTER] 焚毁    [<-] [->] 更多卡牌    [ESC] 收银台"
+
+#: RunWidgetCase.cpp
+msgid "[ENTER] PICK THIS DECK    [<-] [->] MORE CARDS    [ESC] OTHER DECKS"
+msgstr "[ENTER] 选这副卡组    [<-] [->] 更多卡牌    [ESC] 其他卡组"
+
+#: RunWidgetCase.cpp
+msgid "[<-] [->] MORE CARDS    [ESC] BACK"
+msgstr "[<-] [->] 更多卡牌    [ESC] 返回"
+
+#: RunWidgetCase.cpp
+msgid "[ENTER] BACK TO THE DUEL    [C] CARDS    [O] SETTINGS    [ESC] LEAVE    [F] FOLD"
+msgstr "[ENTER] 回到决斗    [C] 卡牌    [O] 设置    [ESC] 离开    [F] 弃局"
+
+#: RunWidgetCase.cpp
+msgid "[ENTER] DEAL ME IN    [C] CARDS    [O] SETTINGS    [ESC] LEAVE    [F] FOLD"
+msgstr "[ENTER] 发牌入局    [C] 卡牌    [O] 设置    [ESC] 离开    [F] 弃局"
+
+#: RunWidgetCase.cpp
+msgid "WELCOME BACK · YOUR DUEL WAITS, TURN %d"
+msgstr "欢迎回来 · 你的决斗在等你，第 %d 回合"
+
+#: RunWidgetCase.cpp
+msgid "WELCOME BACK"
+msgstr "欢迎回来"
+
+#: RunWidgetCase.cpp
+msgid "FOLD AGAIN TO END THIS RUN"
+msgstr "再按一次弃局，结束本次征程"
+
+#: RunWidgetCase.cpp
+msgid "PRESS RESET AGAIN TO PUT THIS TAB BACK"
+msgstr "再按一次重置，恢复此页默认"
+
+#: RunWidgetCase.cpp
+msgid "THIS TAB IS BACK TO ITS DEFAULTS"
+msgstr "此页已恢复默认"
+
+#: RunWidgetCase.cpp
+msgid "VIEW RECENTERED"
+msgstr "视角已重置"
+
+#: RunWidgetCase.cpp
+msgid "PRESS QUIT AGAIN TO CLOSE THE GAME"
+msgstr "再按一次退出以关闭游戏"
+
+#: RunWidgetCase.cpp
+msgid "NEW CARDS · %s LEFT"
+msgstr "新卡牌 · 剩余 %s"
+
+#: RunWidgetCase.cpp
+msgid "NOT ENOUGH CHIPS: YOU KEEP 1"
+msgstr "筹码不足：你须留 1 枚"
+
+#: RunWidgetCase.cpp
+msgid "ONE BURN A CASHIER"
+msgstr "每个收银台只能焚毁一次"
+
+#: RunWidgetCase.cpp
+msgid "YOUR DECK KEEPS MORE THAN 20 CARDS"
+msgstr "卡组必须多于 20 张"
+
+#: RunWidgetCase.cpp
+msgid "PRESS A CARD TO BURN FIRST"
+msgstr "先按下要焚毁的牌"
+
+#: RunWidgetCase.cpp
+msgid "BURNED %s · %d CARDS · %s LEFT"
+msgstr "已焚毁 %s · %d 张牌 · 剩余 %s"
+
+#: RunWidgetCase.cpp RunWidgetI.cpp
+msgid "CAN'T BURN NOW"
+msgstr "现在无法焚毁"
+
+msgid "OPENED %s · %s LEFT"
+msgstr "已拆开 %s · 剩余 %s"
+
+msgid "BOUGHT %s · %s LEFT"
+msgstr "已购买 %s · 剩余 %s"
+
+#: RunWidgetCase.cpp
+msgid "PICK A CARD, A PACK OR THE TALISMAN FIRST"
+msgstr "先选一张牌、一个卡包或护符"
+
+#: RunWidgetCase.cpp
+msgid "SOLD ALREADY"
+msgstr "已售出"
+
+#: RunWidgetCase.cpp
+msgid "NEXT TABLE [N] WHEN YOU ARE DONE"
+msgstr "选好后按 [N] 前往下一桌"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 1 · RIVAL"
+msgstr "第 1 层 · 对手"
+
+#: RunWidgetI.cpp
+msgid "Ledger Bastion"
+msgstr "账簿堡垒"
+
+#: RunWidgetI.cpp
+msgid "Bram the Ledger"
+msgstr "账簿布拉姆"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 1 · ELITE"
+msgstr "第 1 层 · 精英"
+
+#: RunWidgetI.cpp
+msgid "Velvet Château"
+msgstr "天鹅绒城堡"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 2 · RIVAL"
+msgstr "第 2 层 · 对手"
+
+#: RunWidgetI.cpp
+msgid "Ember Exchange"
+msgstr "余烬交易所"
+
+#: RunWidgetI.cpp
+msgid "Kaz Ember"
+msgstr "卡兹·余烬"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 2 · ELITE"
+msgstr "第 2 层 · 精英"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 2 · BOSS"
+msgstr "第 2 层 · 首领"
+
+#: RunWidgetI.cpp
+msgid "Croupier Citadel"
+msgstr "荷官城寨"
+
+#: RunWidgetI.cpp
+msgid "FLOOR 3 · RIVAL"
+msgstr "第 3 层 · 对手"
+
+#: RunWidgetI.cpp
+msgid "FINAL BOSS"
+msgstr "最终首领"
+
+#: RunWidgetI.cpp
+msgid "HOLDER"
+msgstr "城主"
+
+#: RunWidgetI.cpp
+msgid "COURT"
+msgstr "宫廷"
+
+msgid "ELITE"
+msgstr "精英"
+
+#: RunWidgetI.cpp
+msgid "TABLE %d OF %d · %s"
+msgstr "第 %d / %d 桌 · %s"
+
+#: RunWidgetI.cpp
+msgid "Chess"
+msgstr "Chess"
+
+#: RunWidgetI.cpp
+msgid "ウォーロック · A DUEL OF PIECES AND HANDS"
+msgstr "ウォーロック · 棋子与牌型的决斗"
+
+#: RunWidgetI.cpp
+msgid "PRESS ANY BUTTON"
+msgstr "按任意键"
+
+#: RunWidgetI.cpp
+msgid "DEMO BUILD"
+msgstr "试玩版"
+
+#: RunWidgetI.cpp
+msgid "© WARLOK — ORIGINAL IP"
+msgstr "© WARLOK — 原创 IP"
+
+#: RunWidgetI.cpp
+msgid "CHOOSE YOUR DECK"
+msgstr "选择你的卡组"
+
+#: RunWidgetI.cpp
+msgid "YOU PLAY IT THE WHOLE RUN · EVERY RIVAL PLAYS A MONSTER DECK TOO"
+msgstr "整个征程都用它 · 每个对手也用怪兽卡组"
+
+#: RunWidgetI.cpp
+msgid "[1-5] PICK   [ESC] BACK"
+msgstr "[1-5] 选择   [ESC] 返回"
+
+#: RunWidgetI.cpp
+msgid "CONTINUE RUN"
+msgstr "继续征程"
+
+#: RunWidgetI.cpp
+msgid "DECK EDITOR"
+msgstr "卡组编辑"
+
+#: RunWidgetI.cpp
+msgid "COLLECTION"
+msgstr "收藏"
+
+#: RunWidgetI.cpp
+msgid "NO SAVED RUN"
+msgstr "没有保存的征程"
+
+#: RunWidgetI.cpp
+msgid "Continue is disabled until a run is started."
+msgstr "开始一段征程后才能继续。"
+
+#: RunWidgetI.cpp
+msgid "[ENTER] SELECT   [↑↓] MOVE   [ESC] QUIT"
+msgstr "[ENTER] 选择   [↑↓] 移动   [ESC] 退出"
+
+#: RunWidgetI.cpp
+msgid "FIRST DECKS"
+msgstr "前面的卡组"
+
+#: RunWidgetI.cpp
+msgid "MORE DECKS"
+msgstr "更多卡组"
+
+#: RunWidgetI.cpp
+msgid "A DUEL OF PIECES AND HANDS"
+msgstr "棋子与牌型的决斗"
+
+#: RunWidgetI.cpp
+msgid "PLAY"
+msgstr "开始"
+
+#: RunWidgetI.cpp
+msgid "SOON"
+msgstr "敬请期待"
+
+#: RunWidgetI.cpp
+msgid "POKE WITH A FINGERTIP  SELECT"
+msgstr "用指尖点按  选择"
+
+#: RunWidgetI.cpp
+msgid "PINCH / TRIGGER  SELECT"
+msgstr "捏合 / 扳机  选择"
+
+#: RunWidgetI.cpp
+msgid "THE SIXTY-FOUR · REALM MAP · SURVEY 64-A"
+msgstr "六十四格 · 王国地图 · 勘测 64-A"
+
+#: RunWidgetI.cpp
+msgid "TALISMANS"
+msgstr "护符"
+
+#: RunWidgetI.cpp
+msgid "Castle taken"
+msgstr "城堡已夺"
+
+#: RunWidgetI.cpp
+msgid "Table won"
+msgstr "赢下此桌"
+
+#: RunWidgetI.cpp
+msgid "CONQUERED"
+msgstr "已攻陷"
+
+#: RunWidgetI.cpp
+msgid "COURT BEATEN"
+msgstr "宫廷已破"
+
+#: RunWidgetI.cpp
+msgid "%s FALLS"
+msgstr "%s 败北"
+
+#: RunWidgetI.cpp
+msgid "TABLES"
+msgstr "牌桌"
+
+#: RunWidgetI.cpp
+msgid "NEW ROADS"
+msgstr "新路线"
+
+#: RunWidgetI.cpp
+msgid "Walked roads turn solid gold. The road to %s opens in phosphor."
+msgstr "走过的路化为纯金。通往%s的路亮起磷光。"
+
+#: RunWidgetI.cpp
+msgid "BANNER RAISED  ·  [ENTER] CONTINUE"
+msgstr "旗帜已升起  ·  [ENTER] 继续"
+
+msgid "BANNER RAISED"
+msgstr "旗帜已升起"
+
+msgid "HELD BY %s"
+msgstr "镇守：%s"
+
+#: RunWidgetI.cpp
+msgid "TRAVEL ORDER"
+msgstr "出行令"
+
+#: RunWidgetI.cpp
+msgid "THE CROSSROADS GATE"
+msgstr "十字路口之门"
+
+#: RunWidgetI.cpp
+msgid "ROAD"
+msgstr "路程"
+
+#: RunWidgetI.cpp
+msgid "LEG"
+msgstr "段"
+
+#: RunWidgetI.cpp
+msgid "LEGS"
+msgstr "段"
+
+#: RunWidgetI.cpp
+msgid "DECK [D]"
+msgstr "卡组 [D]"
+
+#: RunWidgetI.cpp
+msgid "TRAVEL"
+msgstr "出发"
+
+#: RunWidgetI.cpp
+msgid "The final table."
+msgstr "最后一桌。"
+
+#: RunWidgetI.cpp
+msgid "The House deals you in."
+msgstr "庄家发牌，你已入局。"
+
+#: RunWidgetI.cpp
+msgid "The court is beaten. Now the holder."
+msgstr "宫廷已破。现在轮到城主。"
+
+#: RunWidgetI.cpp
+msgid "One castle down. The road goes on."
+msgstr "一座城堡已陷落。征程继续。"
+
+#: RunWidgetI.cpp
+msgid "The table is yours."
+msgstr "这一桌归你了。"
+
+#: RunWidgetI.cpp
+msgid "Your hand for the road."
+msgstr "随你上路的牌。"
+
+#: RunWidgetI.cpp
+msgid "CLOSE"
+msgstr "关闭"
+
+#: RunWidgetI.cpp
+msgid "Walked roads turn solid gold. The next table lights up."
+msgstr "走过的路化为纯金。下一桌已点亮。"
+
+#: RunWidgetI.cpp
+msgid "The holder waits inside. Same castle, next table."
+msgstr "城主在里面等着。同一座城堡，下一桌。"
+
+#: RunWidgetI.cpp
+msgid "ONWARD"
+msgstr "前进"
+
+#: RunWidgetI.cpp
+msgid "CHIPS %d   DECK %d   TALISMANS %d"
+msgstr "筹码 %d   卡组 %d   护符 %d"
+
+#: RunWidgetI.cpp
+msgid "RIVAL DECK  %s"
+msgstr "对手卡组  %s"
+
+#: RunWidgetI.cpp
+msgid "BOARD  %s"
+msgstr "棋盘  %s"
+
+#: RunWidgetI.cpp
+msgid "TOUCH THE CASTLE OR POKE TRAVEL"
+msgstr "触碰城堡或点按 出发"
+
+#: RunWidgetI.cpp
+msgid "MENU PLAQUE  PAUSE"
+msgstr "菜单铭牌  暂停"
+
+#: RunWidgetI.cpp
+msgid "A / POINT AT THE CASTLE  TRAVEL"
+msgstr "A / 指向城堡  出发"
+
+#: RunWidgetI.cpp
+msgid "B  BACK"
+msgstr "B  返回"
+
+#: RunWidgetI.cpp
+msgid "YOUR DECK · %d"
+msgstr "你的卡组 · %d"
+
+#: RunWidgetI.cpp
+msgid "MONSTERS %d · SPELLS & TRAPS %d"
+msgstr "怪兽 %d · 魔法与陷阱 %d"
+
+#: RunWidgetI.cpp
+msgid "[D] CLOSE"
+msgstr "[D] 关闭"
+
+#: RunWidgetI.cpp
+msgid "ON THE ROAD"
+msgstr "在路上"
+
+#: RunWidgetI.cpp
+msgid "%s · DUEL %d OF %d"
+msgstr "%s · 决斗 %d / %d"
+
+#: RunWidgetI.cpp
+msgid "BOSS"
+msgstr "首领"
+
+#: RunWidgetI.cpp
+msgid "YOU · %d CHIPS"
+msgstr "你 · %d 筹码"
+
+#: RunWidgetI.cpp
+msgid "RIVAL · %d CHIPS"
+msgstr "对手 · %d 筹码"
+
+#: RunWidgetI.cpp
+msgid "%s · DUEL %d OF %d · %s"
+msgstr "%s · 决斗 %d / %d · %s"
+
+#: RunWidgetI.cpp
+msgid "YOU · %s · %d CHIPS"
+msgstr "你 · %s · %d 筹码"
+
+#: RunWidgetI.cpp
+msgid "%s · %d CHIPS"
+msgstr "%s · %d 筹码"
+
+#: RunWidgetI.cpp
+msgid "POKE THE PLATE  NEXT   %d / 2"
+msgstr "点按台词板  下一句   %d / 2"
+
+#: RunWidgetI.cpp
+msgid "PINCH / TRIGGER  NEXT   %d / 2"
+msgstr "捏合 / 扳机  下一句   %d / 2"
+
+#: RunWidgetI.cpp
+msgid "[ENTER] NEXT   %d / 2"
+msgstr "[ENTER] 下一句   %d / 2"
+
+#: RunWidgetI.cpp
+msgid "THE CAGE"
+msgstr "兑换处"
+
+#: RunWidgetI.cpp
+msgid "CASHIER · TABLE %d"
+msgstr "收银台 · 第 %d 桌"
+
+#: RunWidgetI.cpp
+msgid "TOO RICH"
+msgstr "太贵"
+
+msgid "SEALED · TWO OF ONE RANK · A PAIR"
+msgstr "未拆封 · 两张同点数 · 对子"
+
+msgid "SEALED · TWO OF ONE SUIT"
+msgstr "未拆封 · 两张同花色"
+
+msgid "SEALED · THREE OF ONE SUIT"
+msgstr "未拆封 · 三张同花色"
+
+msgid "SEALED · %d CARDS"
+msgstr "未拆封 · %d 张牌"
+
+#: RunWidgetI.cpp
+msgid "DUEL %d / %d"
+msgstr "决斗 %d / %d"
+
+#: RunWidgetI.cpp
+msgid "DECK %d"
+msgstr "卡组 %d"
+
+#: RunWidgetI.cpp
+msgid "REROLL %d"
+msgstr "刷新 %d"
+
+#: RunWidgetI.cpp
+msgid "BURN %d"
+msgstr "焚毁 %d"
+
+#: RunWidgetI.cpp
+msgid "LEAVE THE CAGE"
+msgstr "离开兑换处"
+
+#: RunWidgetI.cpp
+msgid "POKE  BUY"
+msgstr "点按  购买"
+
+#: RunWidgetI.cpp
+msgid "POINT + PINCH  BUY"
+msgstr "指向 + 捏合  购买"
+
+#: RunWidgetI.cpp
+msgid "BUY [%d]"
+msgstr "购买 [%d]"
+
+#: RunWidgetI.cpp
+msgid "DECK %d · DUEL %d / %d"
+msgstr "卡组 %d · 决斗 %d / %d"
+
+#: RunWidgetI.cpp
+msgid "REROLL %d [R]"
+msgstr "刷新 %d [R]"
+
+#: RunWidgetI.cpp
+msgid "CONTINUE [ENTER]"
+msgstr "继续 [ENTER]"
+
+#: RunWidgetI.cpp
+msgid "TITLE"
+msgstr "标题画面"
+
+#: RunWidgetI.cpp
+msgid "TITLE [T]"
+msgstr "标题画面 [T]"
+
+#: RunWidgetI.cpp
+msgid "You Broke the House"
+msgstr "你击垮了庄家"
+
+#: RunWidgetI.cpp
+msgid "DUELS WON"
+msgstr "决斗胜场"
+
+#: RunWidgetI.cpp
+msgid "FUSIONS"
+msgstr "融合次数"
+
+#: RunWidgetI.cpp
+msgid "FINAL DECK"
+msgstr "最终卡组"
+
+#: RunWidgetI.cpp
+msgid "DEFEATED"
+msgstr "已击败"
+
+#: RunWidgetI.cpp
+msgid "RUN SUMMARY"
+msgstr "征程总结"
+
+#: RunWidgetI.cpp
+msgid "%s DECK · SEED %u"
+msgstr "%s卡组 · 种子 %u"
+
+#: RunWidgetI.cpp
+msgid "TABLES CLEARED"
+msgstr "通过牌桌"
+
+#: RunWidgetI.cpp
+msgid "TOTAL TURNS"
+msgstr "总回合数"
+
+#: RunWidgetI.cpp
+msgid "CARDS BOUGHT"
+msgstr "购入卡牌"
+
+#: RunWidgetI.cpp
+msgid "MVP CARDS"
+msgstr "MVP 卡牌"
+
+#: RunWidgetI.cpp
+msgid "Thank You for Playing"
+msgstr "感谢游玩"
+
+#: RunWidgetI.cpp
+msgid "MORE TABLES ARE COMING TO CRIMSON VERA ACADEMY"
+msgstr "更多牌桌即将登陆绯红薇拉学院"
+
+#: RunWidgetI.cpp
+msgid "NEW RUN [ENTER]"
+msgstr "新征程 [ENTER]"
+
+#: RunWidgetI.cpp
+msgid "ONE PER CASHIER · %d CHIPS · DECK %d · YOU HAVE %d"
+msgstr "每个收银台限一次 · %d 筹码 · 卡组 %d · 你有 %d"
+
+#: RunWidgetI.cpp
+msgid "WEAKEST FIRST"
+msgstr "最弱的在前"
+
+#: RunWidgetI.cpp
+msgid "PAGE %d / %d"
+msgstr "第 %d / %d 页"
+
+#: RunWidgetI.cpp
+msgid "A thinner deck draws its best cards more often. Burned cards are gone for the rest of the run."
+msgstr "卡组越精简，越常抽到最强的牌。焚毁的卡牌在本次征程中不再出现。"
+
+#: RunWidgetI.cpp
+msgid "BACK TO THE CAGE"
+msgstr "返回兑换处"
+
+#: RunWidgetI.cpp
+msgid "BURNED %s"
+msgstr "已焚毁 %s"
+
+#: WarlokRunSubsystem.cpp
+msgid "%s · TABLE %d OF %d"
+msgstr "%s · 第 %d / %d 桌"
+
+#: WarlokRunSubsystem.cpp
+msgid "%s · A DUEL WAITING, TURN %d"
+msgstr "%s · 决斗进行中，第 %d 回合"
+
+#: WarlokRun.cpp
+msgid "\"No one sees Mira without passing the Rook. Draw.\""
+msgstr "「不过要塞之车这关，谁也见不到米拉。抽牌吧。」"
+
+#: WarlokRun.cpp
+msgid "\"A fresh deck and no scars? Let's change that.\""
+msgstr "「新卡组，一道伤疤都没有？我来给你添几道。」"
+
+#: WarlokRun.cpp
+msgid "\"The Duchess isn't receiving. Unless you can beat the house.\""
+msgstr "「女公爵不见客。除非你能赢过庄家。」"
+
+#: WarlokRun.cpp
+msgid "\"You tracked mud across my salon. How very... common.\""
+msgstr "「你把泥巴踩进了我的沙龙。真是...粗俗。」"
+
+#: WarlokRun.cpp
+msgid "\"The Tower's stair is long, darling. Let me make it longer.\""
+msgstr "「高塔的阶梯很长，亲爱的。让我把它变得更长。」"
+
+#: WarlokRun.cpp
+msgid "\"Every road on this board ends at my table.\""
+msgstr "「这棋盘上的每条路都通向我的牌桌。」"
+
+#: WarlokRun.cpp
+msgid "So you beat my court. They were only ever the ante."
+msgstr "原来你打败了我的宫廷。他们不过是底注罢了。"
+
+#: WarlokRun.cpp
+msgid "Deep Pocket"
+msgstr "深口袋"
+
+#: WarlokRun.cpp
+msgid "Lacquer Ward"
+msgstr "漆甲护盾"
+
+#: WarlokRun.cpp
+msgid "Lucky Thread"
+msgstr "幸运丝线"
+
+#: WarlokRun.cpp
+msgid "House Marker"
+msgstr "庄家借据"
+
+#: WarlokRun.cpp
+msgid "Croupier's Wink"
+msgstr "荷官的眼色"
+
+#: WarlokRun.cpp
+msgid "Gale Banner"
+msgstr "疾风旗"
+
+#: WarlokRun.cpp
+msgid "Tide Banner"
+msgstr "潮汐旗"
+
+#: WarlokRun.cpp
+msgid "Stone Banner"
+msgstr "岩石旗"
+
+#: WarlokRun.cpp
+msgid "Ember Banner"
+msgstr "余烬旗"
+
+#: WarlokRun.cpp
+msgid "Start every duel with 6 cards in your hand."
+msgstr "每场决斗开局手牌为 6 张。"
+
+#: WarlokRun.cpp
+msgid "Direct attacks on your leader take %d fewer chips."
+msgstr "对你领袖的直接攻击少扣 %d 筹码。"
+
+#: WarlokRun.cpp
+msgid "Once a duel, the hit that would end you leaves you on 1 chip."
+msgstr "每场决斗一次：致命一击会让你留下 1 筹码。"
+
+#: WarlokRun.cpp
+msgid "Every table you win pays %d more chips."
+msgstr "每赢一桌，多得 %d 筹码。"
+
+#: WarlokRun.cpp
+msgid "Cards, packs, rerolls and burns cost a quarter less."
+msgstr "卡牌、卡包、刷新和焚毁的价格降低四分之一。"
+
+#: WarlokRun.cpp
+msgid "Your Gale monsters (spades) get +%d ATK and DEF."
+msgstr "你的疾风怪兽（黑桃）ATK 和 DEF +%d。"
+
+#: WarlokRun.cpp
+msgid "Your Tide monsters (hearts) get +%d ATK and DEF."
+msgstr "你的潮汐怪兽（红桃）ATK 和 DEF +%d。"
+
+#: WarlokRun.cpp
+msgid "Your Stone monsters (diamonds) get +%d ATK and DEF."
+msgstr "你的岩石怪兽（方块）ATK 和 DEF +%d。"
+
+#: WarlokRun.cpp
+msgid "Your Ember monsters (clubs) get +%d ATK and DEF."
+msgstr "你的余烬怪兽（梅花）ATK 和 DEF +%d。"
+
+#: WarlokRun.cpp
+msgid "SUIT PACK"
+msgstr "花色卡包"
+
+#: WarlokRun.cpp
+msgid "Twin Suits"
+msgstr "双花色"
+
+#: WarlokRun.cpp
+msgid "Low Court"
+msgstr "小宫廷"
+
+#: WarlokRun.cpp
+msgid "Rook's Wall"
+msgstr "车之壁垒"
+
+#: WarlokRun.cpp
+msgid "Black Suits"
+msgstr "黑花色"
+
+#: WarlokRun.cpp
+msgid "House Edge"
+msgstr "庄家优势"
+
+#: WarlokRun.cpp
+msgid "House Standard"
+msgstr "庄家标准"
+
+#: WarlokRun.cpp
+msgid "Red suits, every card twice: easy flushes."
+msgstr "红色花色，每张牌两份：轻松凑同花。"
+
+#: WarlokRun.cpp
+msgid "Seven of each 2-8, three royals: easy pairs."
+msgstr "2 到 8 各七张，加三张花牌：轻松凑对子。"
+
+#: WarlokRun.cpp
+msgid "Black suits, every card twice: easy flushes."
+msgstr "黑色花色，每张牌两份：轻松凑同花。"
+
+#: WarlokRun.cpp
+msgid "Every number and sixteen traps: mind your step."
+msgstr "所有数字牌加十六张陷阱：小心脚下。"
+
+#: WarlokRun.cpp
+msgid "The full 52 as samurai, from Ashigaru Recruit to Crimson Warlord."
+msgstr "完整 52 张武士牌，从足轻新兵到绯红军阀。"
+
+#: WarlokRun.cpp
+msgid "The full 52 as dragons, from Dragon Hatchling to the Wyrm Emperors."
+msgstr "完整 52 张龙族牌，从破壳幼龙到龙帝。"
+
+#: WarlokRun.cpp
+msgid "The full 52 as spellcasters, from Apprentice Mage to Inferno Arch-Wizard."
+msgstr "完整 52 张魔法师牌，从见习法师到炼狱大巫师。"
+
+#: WarlokRun.cpp
+msgid "The full 52 as the undead, from Bone Sprite to Lich King of Storms."
+msgstr "完整 52 张亡灵牌，从白骨精灵到风暴巫妖王。"
+
+#: WarlokRun.cpp
+msgid "The full 52 as golems, from Pebble Sprite to Volcano Colossus."
+msgstr "完整 52 张魔像牌，从卵石精灵到火山巨像。"
+
+#: WarlokRun.cpp
+msgid "The full 52: every rank, every suit."
+msgstr "完整 52 张：所有点数，所有花色。"
+
+#: WarlokRun.cpp
+msgid "WARRIORS IN RED LACQUER"
+msgstr "红漆甲武士"
+
+#: WarlokRun.cpp
+msgid "SCALES AND FIRE"
+msgstr "龙鳞与烈焰"
+
+#: WarlokRun.cpp
+msgid "MAGES AND STARLIGHT"
+msgstr "法师与星光"
+
+#: WarlokRun.cpp
+msgid "BONE AND SHADOW"
+msgstr "白骨与暗影"
+
+#: WarlokRun.cpp
+msgid "STONE AND FORGE"
+msgstr "岩石与熔炉"
+
+#: WarlokRun.cpp
+msgid "%s OF ONE SUIT"
+msgstr "%s同花色"
+
+#: WarlokRun.cpp
+msgid "%s OF ONE RANK · A PAIR"
+msgstr "%s同点数 · 对子"
+
+msgid "TWO OF ONE SUIT"
+msgstr "两张同花色"
+
+msgid "THREE OF ONE SUIT"
+msgstr "三张同花色"
+
+msgid "SOME OF ONE SUIT"
+msgstr "数张同花色"
+
+msgid "TWO OF ONE RANK · A PAIR"
+msgstr "两张同点数 · 对子"
+
+msgid "THREE OF ONE RANK · A PAIR"
+msgstr "三张同点数 · 对子"
+
+#: WarlokRunSave.cpp
+msgid "NOT PLAYED YET"
+msgstr "尚未游玩"
+
+#: WarlokRunSave.cpp
+msgid "WON %d OF %d RUN%s"
+msgstr "%2$d 次征程中胜 %1$d 次"
+
+#: WarlokRunSave.cpp
+msgid "BEST: %d OF %d TABLES"
+msgstr "最佳：%d / %d 桌"
+
+# ============================================================================
+# The 2D duel screen and the pause menu (215)
+# ============================================================================
+
+#: DuelOverlayWidget.cpp
+msgid "COMMAND"
+msgstr "指令"
+
+#: DuelOverlayWidget.cpp
+msgid "MOVE      [M]"
+msgstr "移动      [M]"
+
+#: DuelOverlayWidget.cpp
+msgid "POSITION  [T]"
+msgstr "姿态      [T]"
+
+#: DuelOverlayWidget.cpp
+msgid "CANCEL    [X]"
+msgstr "取消      [X]"
+
+#: DuelOverlayWidget.cpp
+msgid "END TURN  [SPC]"
+msgstr "结束回合  [SPC]"
+
+#: DuelOverlayWidget.cpp
+msgid "TAB NEXT  ·  ENTER OK\nPAD: LB MOVE  X POS  B BACK"
+msgstr "TAB 下一个  ·  ENTER 确定\n手柄：LB 移动  X 姿态  B 返回"
+
+#: DuelOverlayWidget.cpp
+msgid "CAM WIDE  [C]"
+msgstr "广角视角  [C]"
+
+#: DuelOverlayWidget.cpp
+msgid "CAM CLOSE [C]"
+msgstr "近景视角 [C]"
+
+#: DuelOverlayWidget.cpp
+msgid "SPACE / ENTER / CLICK  SKIP   ·   [B] BATTLE SCENES ON/OFF"
+msgstr "SPACE / ENTER / 点击  跳过   ·   [B] 战斗演出 开/关"
+
+#: DuelOverlayWidget.cpp
+msgid "GOT IT  [H]"
+msgstr "知道了  [H]"
+
+#: DuelOverlayWidget.cpp WarlokDS.cpp
+msgid "ATK %d"
+msgstr "ATK %d"
+
+#: WarlokDS.cpp
+msgid "DEF %d"
+msgstr "DEF %d"
+
+#: DuelOverlayWidget.cpp
+msgid "DIRECT"
+msgstr "直接"
+
+#: DuelOverlayWidget.cpp
+msgid "TRAP!"
+msgstr "陷阱！"
+
+#: DuelOverlayWidgetI.cpp
+msgid "NO DAMAGE"
+msgstr "无伤害"
+
+#: DuelOverlayWidgetI.cpp
+msgid "DIRECT ATTACK"
+msgstr "直接攻击"
+
+#: DuelOverlayWidgetI.cpp
+msgid "Flush!"
+msgstr "同花！"
+
+msgid "Pair!"
+msgstr "对子！"
+
+msgid "Two Pair!"
+msgstr "两对！"
+
+msgid "Three Of A Kind!"
+msgstr "三条！"
+
+msgid "Straight!"
+msgstr "顺子！"
+
+msgid "Full House!"
+msgstr "葫芦！"
+
+msgid "Four Of A Kind!"
+msgstr "四条！"
+
+msgid "Straight Flush!"
+msgstr "同花顺！"
+
+msgid "Royal Flush!"
+msgstr "皇家同花顺！"
+
+msgid "High Card!"
+msgstr "高牌！"
+
+msgid "BOTH MONSTERS ARE DESTROYED · SENT TO THE GRAVE"
+msgstr "两只怪兽都被破坏 · 送入墓地"
+
+msgid "%s IS DESTROYED · SENT TO THE GRAVE"
+msgstr "%s被破坏 · 送入墓地"
+
+msgid "SENT TO THE GRAVE"
+msgstr "送入墓地"
+
+#: DuelOverlayWidgetI.cpp
+msgid "FUSION · %s · %s MOVES"
+msgstr "融合 · %s · %s走法"
+
+#: DuelOverlayWidgetI.cpp
+msgid "FUSION · %s"
+msgstr "融合 · %s"
+
+#: WarlokArtMap.cpp
+msgid "DESERT"
+msgstr "沙漠"
+
+#: MatchHUDWidget.cpp
+msgid "STEP"
+msgstr "单步"
+
+#: MatchHUDWidget.cpp
+msgid "UNIT"
+msgstr "单位"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "VOID"
+msgstr "虚空"
+
+#: MatchHUDWidget.cpp
+msgid "PLAYER"
+msgstr "玩家"
+
+#: MatchHUDWidget.cpp WarlokXRDuelControls.cpp
+msgid "YOUR TURN"
+msgstr "你的回合"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "MOVE"
+msgstr "移动"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "SUMMON"
+msgstr "召唤"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "POSITION"
+msgstr "姿态"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "NEXT UNIT"
+msgstr "下一单位"
+
+#: MatchHUDWidget.cpp MatchHUDWidgetI.cpp
+msgid "TAB"
+msgstr "TAB"
+
+#: MatchHUDWidget.cpp
+msgid "SPACE"
+msgstr "SPACE"
+
+#: MatchHUDWidgetI.cpp
+msgid "SPC"
+msgstr "SPC"
+
+#: MatchHUDWidget.cpp
+msgid "CAMERA  RMB DRAG / Q E / ARROWS\nZOOM WHEEL  [C] CLOSE  [V] RESET\n[B] BATTLES  [ESC] PAUSE"
+msgstr "视角  右键拖动 / Q E / 方向键\n缩放 滚轮  [C] 近景  [V] 重置\n[B] 战斗演出  [ESC] 暂停"
+
+#: MatchHUDWidget.cpp
+msgid "FUSE  [F]"
+msgstr "融合  [F]"
+
+#: MatchHUDWidget.cpp
+msgid "CAST  [F]"
+msgstr "发动  [F]"
+
+#: MatchHUDWidget.cpp
+msgid "DECK %d  HAND %d  GRV %d"
+msgstr "卡组 %d  手牌 %d  墓地 %d"
+
+#: MatchHUDWidget.cpp
+msgid "RIVAL TURN"
+msgstr "对手回合"
+
+msgid "SUMMONED"
+msgstr "已召唤"
+
+#: MatchHUDWidget.cpp
+msgid "[ SET · DEF ]"
+msgstr "[ 盖放 · 防守 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ SET · ATK ]"
+msgstr "[ 盖放 · 攻击 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ DEF MODE ]"
+msgstr "[ 防守姿态 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ ATK MODE ]"
+msgstr "[ 攻击姿态 ]"
+
+#: MatchHUDWidget.cpp
+msgid "CAST %s"
+msgstr "发动 %s"
+
+#: MatchHUDWidget.cpp
+msgid "[ TRAP · FACE-DOWN ]"
+msgstr "[ 陷阱 · 背面 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ SET FACE-DOWN ]"
+msgstr "[ 背面盖放 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ FACE-UP ]"
+msgstr "[ 正面 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ SET ]"
+msgstr "[ 盖放 ]"
+
+#: MatchHUDWidget.cpp
+msgid "PLAY %s"
+msgstr "打出 %s"
+
+#: MatchHUDWidget.cpp
+msgid "TRAP — SET ON A GREEN TILE  %c  %s"
+msgstr "陷阱 — 盖放在绿色格  %c  %s"
+
+#: MatchHUDWidget.cpp
+msgid "FACE-DOWN — HIDDEN FROM THE RIVAL  %c  %d / %d  %c  [T] FLIP"
+msgstr "背面 — 对手看不到  %c  %d / %d  %c  [T] 翻开"
+
+#: MatchHUDWidget.cpp
+msgid "FACE-DOWN — 1-TILE MOVE"
+msgstr "背面 — 移动 1 格"
+
+#: MatchHUDWidget.cpp
+msgid "[ CAPTAIN ]"
+msgstr "[ 领袖 ]"
+
+#: MatchHUDWidget.cpp
+msgid "SPELLBOUND %d"
+msgstr "被封印 %d"
+
+#: MatchHUDWidget.cpp
+msgid "WEAKENED %d"
+msgstr "削弱 %d"
+
+#: MatchHUDWidget.cpp
+msgid "EMPOWERED +%d"
+msgstr "强化 +%d"
+
+#: MatchHUDWidget.cpp
+msgid "LEADER — SUMMONS TO ADJACENT SQUARES  ·  CHECKMATE = DEFEAT"
+msgstr "领袖 — 在相邻格召唤  ·  被将死 = 落败"
+
+#: MatchHUDWidget.cpp
+msgid "MOVING BASE  %c  RANK %s"
+msgstr "移动基地  %c  等级 %s"
+
+#: MatchHUDWidget.cpp
+msgid "SWIFT"
+msgstr "迅捷"
+
+#: MatchHUDWidget.cpp
+msgid "MEND"
+msgstr "修复"
+
+#: MatchHUDWidget.cpp
+msgid "COST-1"
+msgstr "费用-1"
+
+#: MatchHUDWidget.cpp
+msgid "RALLY"
+msgstr "集结"
+
+#: MatchHUDWidget.cpp
+msgid "WARD"
+msgstr "守护"
+
+#: MatchHUDWidget.cpp
+msgid "REVEAL"
+msgstr "揭示"
+
+#: MatchHUDWidget.cpp
+msgid "BIND"
+msgstr "束缚"
+
+#: MatchHUDWidget.cpp
+msgid "MOVING BASE — SUMMONS TO ITS SURROUNDING SQUARES"
+msgstr "移动基地 — 在周围格召唤"
+
+#: MatchHUDWidget.cpp
+msgid "[ FACE-DOWN ]"
+msgstr "[ 背面 ]"
+
+#: MatchHUDWidget.cpp
+msgid "SET CARD  ·  ? / ?"
+msgstr "盖放的牌  ·  ? / ?"
+
+#: MatchHUDWidget.cpp
+msgid "[ LEADER ]"
+msgstr "[ 领袖 ]"
+
+#: MatchHUDWidget.cpp
+msgid "YOUR LEADER  ·  CHECKMATE = DEFEAT"
+msgstr "你的领袖  ·  被将死 = 落败"
+
+#: MatchHUDWidget.cpp
+msgid "RIVAL LEADER  ·  CHECKMATE = VICTORY"
+msgstr "对手领袖  ·  将死 = 胜利"
+
+#: MatchHUDWidget.cpp
+msgid "[ DEF ]"
+msgstr "[ 防守 ]"
+
+#: MatchHUDWidget.cpp
+msgid "[ ATK ]"
+msgstr "[ 攻击 ]"
+
+#: MatchHUDWidget.cpp
+msgid "%s  ·  ATK %d  /  DEF %d"
+msgstr "%s  ·  ATK %d  /  DEF %d"
+
+#: MatchHUDWidget.cpp
+msgid "YOURS"
+msgstr "己方"
+
+#: MatchHUDWidget.cpp
+msgid "HOVER A SQUARE  ·  CLICK A CARD OR UNIT"
+msgstr "悬停格子  ·  点击卡牌或单位"
+
+#: MatchHUDWidget.cpp
+msgid "LV 0"
+msgstr "等级 0"
+
+#: MatchHUDWidget.cpp
+msgid "SET"
+msgstr "盖放"
+
+#: MatchHUDWidget.cpp
+msgid "NEUTRAL"
+msgstr "无属性"
+
+#: MatchHUDWidget.cpp
+msgid "MOVE %d/%d"
+msgstr "移动 %d/%d"
+
+#: MatchHUDWidget.cpp
+msgid "FACE-UP"
+msgstr "正面"
+
+#: MatchHUDWidget.cpp
+msgid "LANDS ATK"
+msgstr "攻击姿态"
+
+#: MatchHUDWidget.cpp
+msgid "SET DEF"
+msgstr "盖放防守"
+
+#: MatchHUDWidget.cpp
+msgid "SET ATK"
+msgstr "盖放攻击"
+
+#: MatchHUDWidget.cpp
+msgid "THE RIVAL IS PLAYING"
+msgstr "对手行动中"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK ONE OF YOUR MONSTERS TO POWER IT UP   ·   [X] CANCEL"
+msgstr "点击你的一只怪兽为其强化   ·   [X] 取消"
+
+#: MatchHUDWidget.cpp
+msgid "[F] FUSE THE STACK   ·   [T] ATK / SET ATK / SET DEF   ·   CLICK CARDS TO RESTACK"
+msgstr "[F] 融合这叠牌   ·   [T] 攻击 / 盖放攻击 / 盖放防守   ·   点击卡牌重新叠放"
+
+#: MatchHUDWidget.cpp
+msgid "[F] FUSE THE STACK   ·   CLICK CARDS TO RESTACK"
+msgstr "[F] 融合这叠牌   ·   点击卡牌重新叠放"
+
+#: MatchHUDWidget.cpp
+msgid "[F] CAST THE ROYAL   ·   CLICK MORE CARDS TO FUSE"
+msgstr "[F] 发动花牌   ·   点击更多卡牌来融合"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO PLAY   ·   [T] ATK / DEF / SET"
+msgstr "点击亮起的格子出牌   ·   [T] 攻击 / 防守 / 盖放"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO SET THE TRAP FACE-DOWN"
+msgstr "点击亮起的格子背面盖放陷阱"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO SUMMON   ·   [T] ATK / SET ATK / SET DEF   ·   CLICK MORE CARDS TO FUSE"
+msgstr "点击亮起的格子召唤   ·   [T] 攻击 / 盖放攻击 / 盖放防守   ·   点击更多卡牌来融合"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT MONSTER TO POWER IT UP   ·   [T] FLIP IT TO CAST IT"
+msgstr "点击亮起的怪兽为其强化   ·   [T] 翻开发动"
+
+#: MatchHUDWidget.cpp
+msgid "[T] FLIP IT TO CAST IT"
+msgstr "[T] 翻开发动"
+
+#: MatchHUDWidget.cpp WarlokXRPlayerController.cpp
+msgid "A TRAP STAYS ON ITS SQUARE UNTIL A RIVAL SPRINGS IT"
+msgstr "陷阱留在原格，直到被对手触发"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO MOVE   ·   [T] FLIP FACE-UP"
+msgstr "点击亮起的格子移动   ·   [T] 翻为正面"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO MOVE OR ATTACK   ·   [T] ATTACK OR DEFENSE"
+msgstr "点击亮起的格子移动或攻击   ·   [T] 攻击或防守"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK IT AGAIN: YOUR LEADER STEPS ONTO YOUR UNIT AND IT IS DESTROYED   ·   CLICK ELSEWHERE TO CANCEL"
+msgstr "再点一次：你的领袖踏上己方单位，该单位被破坏   ·   点击别处取消"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO MOVE YOUR LEADER   ·   AMBER: ONTO YOUR OWN UNIT, WHICH IS DESTROYED"
+msgstr "点击亮起的格子移动领袖   ·   琥珀色：踏上己方单位，该单位被破坏"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A LIT SQUARE TO MOVE YOUR LEADER   ·   IT NEVER ATTACKS"
+msgstr "点击亮起的格子移动领袖   ·   领袖从不攻击"
+
+#: MatchHUDWidget.cpp
+msgid "CARD PLAYED   ·   CLICK A GOLD-MARKED MONSTER TO MOVE IT, OR [SPACE] END TURN"
+msgstr "已出牌   ·   点击一只金色标记的怪兽移动它，或按 [SPACE] 结束回合"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK A GOLD-MARKED MONSTER TO MOVE IT, OR [SPACE] END TURN"
+msgstr "点击一只金色标记的怪兽移动它，或按 [SPACE] 结束回合"
+
+#: MatchHUDWidget.cpp
+msgid "ALL DONE   ·   [SPACE] END TURN"
+msgstr "全部完成   ·   按 [SPACE] 结束回合"
+
+#: MatchHUDWidget.cpp
+msgid "[SPACE] END TURN"
+msgstr "按 [SPACE] 结束回合"
+
+#: MatchHUDWidget.cpp
+msgid "CLICK CARDS TO PICK THEM: TWO OR MORE TRY TO FUSE   ·   CLICK A UNIT TO COMMAND"
+msgstr "点击卡牌选取：两张以上即尝试融合   ·   点击单位下达指令"
+
+#: MatchHUDWidget.cpp
+msgid "BATTLE!   ·   [SPACE] / [ENTER] / CLICK  SKIP"
+msgstr "战斗！   ·   [SPACE] / [ENTER] / 点击  跳过"
+
+#: MatchHUDWidget.cpp
+msgid "[SPACE] END TURN   ·   [B] BATTLES %s   ·   [ESC] PAUSE"
+msgstr "[SPACE] 结束回合   ·   [B] 战斗演出 %s   ·   [ESC] 暂停"
+
+#: MatchHUDWidget.cpp
+msgid "[SPACE] END TURN   ·   [ESC] PAUSE"
+msgstr "[SPACE] 结束回合   ·   [ESC] 暂停"
+
+#: MatchHUDWidget.cpp
+msgid "ENEMY TURN"
+msgstr "对手回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "MOVES"
+msgstr "移动"
+
+#: MatchHUDWidgetI.cpp
+msgid "TALISMANS:"
+msgstr "护符："
+
+#: MatchHUDWidgetI.cpp PauseMenuWidgetI.cpp
+msgid "HAND"
+msgstr "手牌"
+
+msgid "HAND · %s"
+msgstr "手牌 · %s"
+
+msgid "BOARD · %s"
+msgstr "棋盘 · %s"
+
+#: MatchHUDWidgetI.cpp
+msgid "GRAVE"
+msgstr "墓地"
+
+#: MatchHUDWidgetI.cpp WarlokDS.cpp
+msgid "TURN"
+msgstr "回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "OF %d"
+msgstr "/ %d"
+
+#: MatchHUDWidgetI.cpp
+msgid "[>] YOUR TURN"
+msgstr "[>] 你的回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "[!] RIVAL TURN"
+msgstr "[!] 对手回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "UNDER THE CURSOR"
+msgstr "光标所指"
+
+#: MatchHUDWidgetI.cpp
+msgid "FACE-DOWN RIVAL CARD · A MONSTER, A SPELL OR A TRAP"
+msgstr "对手的背面卡牌 · 怪兽、魔法或陷阱"
+
+#: MatchHUDWidgetI.cpp
+msgid "I  CLOSE"
+msgstr "I  关闭"
+
+#: MatchHUDWidgetI.cpp
+msgid "SPADES · GALE · MOUNTAIN"
+msgstr "黑桃 · 疾风 · 山地"
+
+#: MatchHUDWidgetI.cpp
+msgid "HEARTS · TIDE · SEA"
+msgstr "红桃 · 潮汐 · 海洋"
+
+#: MatchHUDWidgetI.cpp
+msgid "DIAMONDS · STONE · WASTELAND"
+msgstr "方块 · 岩石 · 荒野"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLUBS · EMBER · VOLCANO"
+msgstr "梅花 · 余烬 · 火山"
+
+#: MatchHUDWidgetI.cpp
+msgid "YOUR CARDS · %s DECK"
+msgstr "你的卡牌 · %s卡组"
+
+#: MatchHUDWidgetI.cpp
+msgid "ALL %d  ·  DRAW PILE %d  ·  IN HAND %d  ·  ON BOARD %d  ·  GRAVE %d  ·  THE DRAW ORDER STAYS HIDDEN"
+msgstr "全部 %d  ·  牌库 %d  ·  手牌 %d  ·  棋盘上 %d  ·  墓地 %d  ·  抽牌顺序保密"
+
+#: MatchHUDWidgetI.cpp
+msgid "ROYAL"
+msgstr "花牌"
+
+msgid "%s MOVES · %s · %s"
+msgstr "%s走法 · %s · %s"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES 1, %d ON HOME TERRAIN"
+msgstr "移动 1 格，主场地形 %d 格"
+
+msgid "MOVES 1, %d ON HOME TERRAIN · %s · %s"
+msgstr "移动 1 格，主场地形 %d 格 · %s · %s"
+
+#: MatchHUDWidgetI.cpp
+msgid "RIVAL LEADER · SURROUND IT, OR RUN ITS OWNER OUT OF CHIPS"
+msgstr "对手领袖 · 包围它，或耗尽其主人的筹码"
+
+#: MatchHUDWidgetI.cpp
+msgid "YOUR LEADER · MOVES 1 · NEVER ATTACKS · KEEP IT SAFE"
+msgstr "你的领袖 · 移动 1 格 · 从不攻击 · 保护好它"
+
+#: MatchHUDWidgetI.cpp WarlokXRDuelControls.cpp
+msgid "CARD PLAYED"
+msgstr "已出牌"
+
+#: MatchHUDWidgetI.cpp WarlokXRDuelControls.cpp
+msgid "PLAY A CARD"
+msgstr "出一张牌"
+
+#: MatchHUDWidgetI.cpp
+msgid "LANDS"
+msgstr "落场"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK THE BOARD"
+msgstr "点击棋盘"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A LIT SQUARE TO FUSE"
+msgstr "点击亮起的格子融合"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A LIT SQUARE, OR PICK MORE TO FUSE"
+msgstr "点击亮起的格子，或多选几张来融合"
+
+#: MatchHUDWidgetI.cpp
+msgid "[F] OR CLICK THE BOARD"
+msgstr "[F] 或点击棋盘"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A LIT SQUARE TO SET IT"
+msgstr "点击亮起的格子盖放"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK ONE OF YOUR MONSTERS"
+msgstr "点击你的一只怪兽"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A LIT SQUARE"
+msgstr "点击亮起的格子"
+
+#: MatchHUDWidgetI.cpp
+msgid "STEP %d OF 3"
+msgstr "步骤 %d / 3"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A GOLD-MARKED MONSTER, THEN A LIT SQUARE   ·   OR [SPACE] END TURN"
+msgstr "点击带金色标记的怪兽，再点亮起的格子   ·   或按 [SPACE] 结束回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "PRESS [SPACE], OR CLICK END TURN"
+msgstr "按 [SPACE]，或点击结束回合"
+
+msgid "CLICK A CARD, THEN A LIT SQUARE NEXT TO YOUR LEADER"
+msgstr "点击一张牌，再点领袖旁亮起的格子"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A CARD, THEN A LIT SQUARE   ·   TAGGED CARDS FUSE"
+msgstr "点击一张牌，再点亮起的格子   ·   带标签的牌可融合"
+
+#: WarlokPlays.cpp (CoachLesson: the guided first duel's lessons, Playtest 10, Nov 27 2026)
+msgid "LESSON"
+msgstr "课程"
+
+msgid "GUARD YOUR LEADER"
+msgstr "守护你的首领"
+
+msgid "HIT HER LEADER"
+msgstr "攻击她的首领"
+
+msgid "FUSE YOUR %s"
+msgstr "融合你的%s"
+
+msgid "ANSWER HER STRONGEST"
+msgstr "应对她最强的怪兽"
+
+msgid "SPELLS ARE FREE: POWER UP"
+msgstr "魔法免费：强化"
+
+msgid "PRESS [G] FOR YOUR BEST HAND, THEN THE LIT SQUARE"
+msgstr "按 [G] 选出最佳牌型，再点击亮起的格子"
+
+msgid "SUMMON YOUR STRONGEST"
+msgstr "召唤你最强的怪兽"
+
+msgid "ON ITS HOME TERRAIN IT FIGHTS AT +%d AND WALKS %d"
+msgstr "在其主场地形上战斗力 +%d，可移动 %d 格"
+
+msgid "ONE MONSTER A TURN: YOUR STRONGEST, NEARER HER LEADER"
+msgstr "每回合一只怪兽：派最强的，靠近她的首领"
+
+msgid "CAST YOUR %s"
+msgstr "施放你的%s"
+
+msgid "SET YOUR TRAP"
+msgstr "设置你的陷阱"
+
+msgid "SHE CAN'T SEE IT: %s"
+msgstr "她看不见它：%s"
+
+msgid "ADVANCE YOUR LEADER"
+msgstr "推进你的首领"
+
+msgid "YOU SUMMON BESIDE IT: CLOSER, AND OUT OF HER REACH"
+msgstr "你在它旁边召唤：更靠近她，又在她攻击范围之外"
+
+msgid "ATTACK WHAT YOU BEAT"
+msgstr "攻击你能打赢的"
+
+msgid "CLICK YOUR %s, THEN HER %s"
+msgstr "点击你的%s，再点击她的%s"
+
+msgid "CLOSE IN ON HER LEADER"
+msgstr "逼近她的首领"
+
+msgid "OUT OF REACH OF HER STRONGER MONSTERS"
+msgstr "远离她更强的怪兽"
+
+msgid "CLICK YOUR %s, THEN [R]"
+msgstr "点击你的%s，再按 [R]"
+
+msgid "HER MONSTER NEXT TO IT WOULD BEAT IT IN ATTACK; IN DEFENSE IT HOLDS"
+msgstr "她旁边的怪兽会在攻击姿态下击败它；防守姿态它能守住"
+
+msgid "ITS SQUARE IS SAFE AGAIN: IN ATTACK IT CAN MOVE"
+msgstr "它的格子又安全了：攻击姿态下它才能移动"
+
+msgid "SWITCH TO DEFENSE"
+msgstr "切换为防守"
+
+msgid "SWITCH TO ATTACK"
+msgstr "切换为攻击"
+
+msgid "POWER UP"
+msgstr "强化"
+
+msgid "MIND HER FACE-DOWN CARD"
+msgstr "当心她的背面牌"
+
+msgid "IT'S A TRAP: DON'T ATTACK BESIDE IT"
+msgstr "那是陷阱：别在它旁边攻击"
+
+msgid "IT MAY BE A TRAP: DON'T ATTACK BESIDE IT"
+msgstr "那可能是陷阱：别在它旁边攻击"
+
+#: Rules/WarlokPlays.cpp (Playtest 11: what a rival's face-down card is, as the rules allow; both screens)
+msgid "A TRAP"
+msgstr "陷阱"
+
+msgid "A MONSTER, A SPELL OR A TRAP"
+msgstr "怪兽、魔法或陷阱"
+
+msgid "Only traps are set face-down. It springs when a monster steps on it or attacks beside it."
+msgstr "只有陷阱会背面盖放。怪兽踩上它或在它旁边攻击时，它就会发动。"
+
+#: MatchHUDWidgetI.cpp, WarlokXRCardHand.cpp
+msgid "RIVAL'S HIDDEN CARD"
+msgstr "对手的背面卡牌"
+
+msgid "YOUR HIDDEN CARD"
+msgstr "你的背面卡牌"
+
+#: WarlokXRDuelControls.cpp
+msgid "IT SPRINGS IF YOU STEP ON IT OR ATTACK BESIDE IT"
+msgstr "踩上它或在它旁边攻击，它就会发动"
+
+msgid "ATTACK IT TO FLIP IT"
+msgstr "攻击以翻开"
+
+msgid "PINCH IT TO LOOK"
+msgstr "捏合以查看"
+
+#: Rules/WarlokPlays.cpp (the lesson's why-line when she has no monsters)
+msgid "EVERY STEP IS A STEP NEARER HER CHIPS"
+msgstr "每走一步，就离她的筹码更近一步"
+
+msgid "A TRAP BESIDE HER MONSTER CAN DESTROY YOURS AND TAKE YOUR CHIPS"
+msgstr "她怪兽旁的陷阱能摧毁你的怪兽并夺走你的筹码"
+
+msgid "CLICK YOUR LEADER, THEN THE LIT SQUARE"
+msgstr "点击你的首领，再点击亮起的格子"
+
+msgid "CLICK YOUR K, THEN THE LIT SQUARE BESIDE YOUR LEADER"
+msgstr "点击你的 K，再点击首领旁亮起的格子"
+
+msgid "CLICK YOUR %s, THEN HER LEADER"
+msgstr "点击你的%s，再点击她的首领"
+
+msgid "CLICK THE CARD, THEN CAST [F]"
+msgstr "点击这张牌，再施放 [F]"
+
+msgid "CLICK YOUR J, THEN YOUR %s"
+msgstr "点击你的 J，再点击你的%s"
+
+msgid "HER %s (%d ATK) CAN HIT YOUR LEADER NEXT TURN"
+msgstr "她的%s（%d ATK）下回合能攻击你的首领"
+
+msgid "A HIT TAKES ITS ATK IN CHIPS: %s -%d"
+msgstr "每次命中扣除等同其 ATK 的筹码：%s -%d"
+
+msgid "%s MAKE A %s OF %d ATK: NOTHING OF HERS BEATS IT"
+msgstr "%1$s 组成 %3$d ATK 的%2$s：她没有怪兽能胜过它"
+
+msgid "YOUR A DESTROYS HER STRONGEST: HER %s (%d ATK)"
+msgstr "你的 A 摧毁她最强的怪兽：她的%s（%d ATK）"
+
+msgid "A J GIVES +%d ATK/DEF, +%d ON A %s MONSTER"
+msgstr "J 提供 +%1$d ATK/DEF，%3$s怪兽则 +%2$d"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLICK A CARD, THEN A LIT SQUARE"
+msgstr "点击一张牌，再点亮起的格子"
+
+#: MatchHUDWidgetI.cpp
+msgid "A FUSION HOLDS 5 CARDS"
+msgstr "融合最多 5 张牌"
+
+#: PauseMenuWidgetI.cpp
+msgid "RESUME"
+msgstr "继续"
+
+#: PauseMenuWidget.cpp PauseMenuWidgetI.cpp
+msgid "QUIT TO TITLE"
+msgstr "返回标题"
+
+#: PauseMenuWidget.cpp
+msgid "POKE AGAIN: QUIT THE RUN"
+msgstr "再点按一次：退出征程"
+
+#: PauseMenuWidgetI.cpp
+msgid "%s · TURN %d"
+msgstr "%s · 第 %d 回合"
+
+msgid "%s · TURN %d · TABLE %d"
+msgstr "%s · 第 %d 回合 · 第 %d 桌"
+
+msgid "TURN %d"
+msgstr "第 %d 回合"
+
+msgid "TABLE %d"
+msgstr "第 %d 桌"
+
+#: PauseMenuWidgetI.cpp
+msgid "TABLE %d OF %d · %s · %d CHIPS"
+msgstr "第 %d / %d 桌 · %s · %d 筹码"
+
+#: PauseMenuWidgetI.cpp
+msgid "Paused"
+msgstr "暂停"
+
+#: PauseMenuWidgetI.cpp
+msgid "VIEW MY DECK"
+msgstr "查看我的卡组"
+
+#: PauseMenuWidgetI.cpp
+msgid "RULES & HANDS"
+msgstr "规则与牌型"
+
+#: PauseMenuWidgetI.cpp
+msgid "FORFEIT DUEL"
+msgstr "认输"
+
+#: PauseMenuWidgetI.cpp
+msgid "THE MENU PLAQUE AGAIN  RESUME"
+msgstr "再按菜单铭牌  继续"
+
+#: PauseMenuWidgetI.cpp
+msgid "MENU BUTTON  RESUME"
+msgstr "菜单键  继续"
+
+#: PauseMenuWidgetI.cpp
+msgid "VIEW DECK"
+msgstr "查看卡组"
+
+#: PauseMenuWidgetI.cpp
+msgid "RESET: SURE?"
+msgstr "重置：确定？"
+
+#: PauseMenuWidgetI.cpp
+msgid "RECENTER"
+msgstr "重置视角"
+
+#: PauseMenuWidgetI.cpp
+msgid "YOUR DECK · %d LEFT"
+msgstr "你的卡组 · 剩余 %d"
+
+#: PauseMenuWidgetI.cpp
+msgid "IN YOUR HAND %d · IN THE GRAVE %d · PAGE %d / %d · SORTED, NOT THE DRAW ORDER"
+msgstr "手牌 %d · 墓地 %d · 第 %d / %d 页 · 已排序，非抽牌顺序"
+
+#: PauseMenuWidgetI.cpp
+msgid "THE RULES"
+msgstr "规则"
+
+#: PauseMenuWidgetI.cpp
+msgid "FUSION HANDS"
+msgstr "融合牌型"
+
+#: PauseMenuWidgetI.cpp
+msgid "THE CARDS"
+msgstr "卡牌"
+
+#: PauseMenuWidgetI.cpp
+msgid "2-10 ARE MONSTERS. SUMMON ONE ON THE 8 SQUARES AROUND YOUR LEADER; ALONE, IT'S ONLY A HIGH CARD."
+msgstr "2-10 是怪兽。在领袖周围的 8 格召唤；单独一张只算高牌。"
+
+#: PauseMenuWidgetI.cpp
+msgid "J POWERS UP A MONSTER, Q RECOVERS CHIPS, A STRIKES THE RIVAL. PLAY ONE FROM YOUR HAND, OR SET IT FACE-DOWN FOR LATER."
+msgstr "J 强化怪兽，Q 回复筹码，A 打击对手。从手牌打出，或背面盖放留待之后。"
+
+#: PauseMenuWidgetI.cpp
+msgid "K ARE TRAPS, SET NEXT TO YOUR LEADER. A SPADE OR DIAMOND KING CATCHES A RIVAL THAT STEPS ON IT; A HEART OR CLUB KING STOPS AN ATTACK BESIDE IT."
+msgstr "K 是陷阱，盖放在领袖旁。黑桃或方块 K 捕捉踏上它的对手；红桃或梅花 K 挡下身旁的攻击。"
+
+#: PauseMenuWidgetI.cpp
+msgid "THE BOARD"
+msgstr "棋盘"
+
+#: PauseMenuWidgetI.cpp
+msgid "EVERY UNIT STEPS ONE SQUARE: UP, DOWN, LEFT OR RIGHT. FACE-UP ON ITS HOME TERRAIN, UP TO %d."
+msgstr "每个单位走一格：上、下、左或右。正面朝上且在主场地形时，最多 %d 格。"
+
+#: PauseMenuWidgetI.cpp
+msgid "LEADERS NEVER ATTACK. YOURS MAY STEP ONTO ONE OF YOUR OWN UNITS, WHICH DESTROYS IT."
+msgstr "领袖从不攻击。你的领袖可踏上己方单位，该单位随之被破坏。"
+
+#: PauseMenuWidgetI.cpp
+msgid "MOVE ONTO A RIVAL TO ATTACK IT. BOTH CARDS TURN FACE-UP."
+msgstr "移动到对手所在格即发起攻击。双方卡牌都翻为正面。"
+
+#: PauseMenuWidgetI.cpp
+msgid "AGAINST ATK: THE LOWER ATK FALLS, AND ITS OWNER LOSES THE DIFFERENCE IN CHIPS."
+msgstr "对 ATK：ATK 较低者倒下，其主人失去差值的筹码。"
+
+#: PauseMenuWidgetI.cpp
+msgid "AGAINST DEF: BEAT ITS DEF AND IT FALLS. FALL SHORT AND YOU LOSE THE DIFFERENCE."
+msgstr "对 DEF：超过其 DEF 即可击倒。不足则你失去差值。"
+
+#: PauseMenuWidgetI.cpp
+msgid "A HIT ON A LEADER COSTS ITS OWNER THE ATTACKER'S ATK."
+msgstr "击中领袖时，其主人失去等同攻击者 ATK 的筹码。"
+
+#: PauseMenuWidgetI.cpp
+msgid "THE RIVAL RUNS OUT OF CHIPS;"
+msgstr "对手筹码耗尽；"
+
+#: PauseMenuWidgetI.cpp
+msgid "OR YOUR UNITS HOLD EVERY SQUARE AROUND THE RIVAL'S LEADER;"
+msgstr "或你的单位占满对手领袖周围的每一格；"
+
+#: PauseMenuWidgetI.cpp
+msgid "OR YOU HAVE MORE CHIPS WHEN THE %d TURNS RUN OUT."
+msgstr "或 %d 回合结束时你的筹码更多。"
+
+#: PauseMenuWidgetI.cpp
+msgid "STACK 2 TO 5 CARDS INTO A POKER HAND. THE HAND NAMES THE FUSION, AND THE BETTER HAND WINS, AS IN POKER: ANY PAIR BEATS A LONE CARD, ANY TWO PAIR BEATS ANY PAIR. WITHIN A HAND, BIGGER CARDS HIT HARDER."
+msgstr "将 2 到 5 张牌叠成一个牌型。牌型决定融合结果，大牌型胜，与扑克相同：任何对子胜过单张，任何两对胜过任何对子。同一牌型中，点数越大威力越强。"
+
+#: PauseMenuWidgetI.cpp
+msgid "ELEMENT"
+msgstr "属性"
+
+#: PauseMenuWidgetI.cpp
+msgid "%d TO %d"
+msgstr "%d 至 %d"
+
+#: PauseMenuWidgetI.cpp
+msgid "NO HAND (A HIGH CARD): THE FUSION FAILS. THE FIRST CARD IS PLAYED ALONE, THE REST GO TO THE GRAVE, AND YOU DRAW BACK TO FIVE."
+msgstr "无牌型（高牌）：融合失败。第一张牌单独打出，其余送入墓地，然后补满五张手牌。"
+
+#: PauseMenuWidgetI.cpp
+msgid "Forfeit?"
+msgstr "认输？"
+
+#: PauseMenuWidgetI.cpp
+msgid "YOU LOSE THIS DUEL, AND THE RUN WITH IT: LOSE ONCE AND THE HOUSE WINS."
+msgstr "你将输掉本场决斗，征程也随之结束：输一次，庄家就赢了。"
+
+#: PauseMenuWidgetI.cpp
+msgid "YOU LOSE THIS DUEL."
+msgstr "你将输掉本场决斗。"
+
+#: PauseMenuWidgetI.cpp
+msgid "KEEP PLAYING"
+msgstr "继续游戏"
+
+#: WarlokDS.cpp
+msgid "LP"
+msgstr "LP"
+
+msgid "Ashen %s"
+msgstr "灰烬%s"
+
+msgid "Gilded %s"
+msgstr "镀金%s"
+
+msgid "Feral %s"
+msgstr "野性%s"
+
+msgid "Umbral %s"
+msgstr "幽影%s"
+
+msgid "Blessed %s"
+msgstr "神佑%s"
+
+msgid "Vagrant %s"
+msgstr "流浪%s"
+
+msgid "Runed %s"
+msgstr "符文%s"
+
+msgid "Hollow %s"
+msgstr "空洞%s"
+
+#: WarlokPlayerController.cpp
+msgid "POWER-UP: NO MONSTER PICKED"
+msgstr "强化：未选择怪兽"
+
+#: WarlokPlayerController.cpp
+msgid "YOUR UNIT"
+msgstr "你的单位"
+
+#: WarlokPlayerController.cpp
+msgid "CLICK %s AGAIN: YOUR LEADER STEPS ONTO IT AND IT IS DESTROYED"
+msgstr "再次点击 %s：你的领袖踏上它，它被破坏"
+
+#: WarlokPlayerController.cpp
+msgid "NO LEGAL MOVES"
+msgstr "无可走的格子"
+
+# ============================================================================
+# XR: the table, the signs and the hands (94)
+# ============================================================================
+
+#: WarlokXRCardHand.cpp
+msgid "Not now."
+msgstr "现在不行"
+
+#: WarlokXRCardHand.cpp
+msgid "The drawer holds 5 cards."
+msgstr "抽屉最多放 5 张牌"
+
+#: WarlokXRCardHand.cpp
+msgid "THE DRAWER HOLDS 5"
+msgstr "抽屉最多 5 张"
+
+#: WarlokXRCardHand.cpp
+msgid "STAGE FOR A FUSION"
+msgstr "放入以融合"
+
+#: WarlokXRCardHand.cpp
+msgid "SLIDE THE DRAWER SHUT"
+msgstr "推上抽屉"
+
+#: WarlokXRCardHand.cpp
+msgid "PINCH THE FUSION TO PLAY IT"
+msgstr "捏合融合以出牌"
+
+#: WarlokXRCardHand.cpp
+msgid "DRAWER  ·  ADD CARDS FOR A FUSION"
+msgstr "抽屉  ·  再放牌来融合"
+
+#: WarlokXRCardHand.cpp
+msgid "PINCH THE CARD TO PLAY IT"
+msgstr "捏合卡牌以出牌"
+
+#: WarlokXRCardHand.cpp
+msgid "PINCH: TAKE YOUR CARDS BACK"
+msgstr "捏合：拿回手牌"
+
+#: WarlokXRCardHand.cpp
+msgid "LOWER YOUR HAND: SET YOUR CARDS DOWN"
+msgstr "放低手掌：放下手牌"
+
+#: WarlokXRCardHand.cpp
+msgid "RIVAL'S TURN: WAIT FOR YOURS"
+msgstr "对手回合：请等待"
+
+#: WarlokXRCardHand.cpp
+msgid "LET GO: BACK INTO YOUR HAND"
+msgstr "松开：放回手牌"
+
+#: WarlokXRCardHand.cpp
+msgid "ONE CARD A TURN: PLAYED"
+msgstr "每回合一张牌：已出"
+
+#: WarlokXRCardHand.cpp
+msgid "NO SQUARE TAKES IT  ·  LET GO"
+msgstr "无格可放  ·  松开"
+
+#: WarlokXRCardHand.cpp (the defense lesson's turn, one gesture at a time, Nov 19 2026)
+msgid "TURN YOUR HAND OVER: FACE-DOWN"
+msgstr "翻转手掌：背面"
+
+#: WarlokXRCardHand.cpp
+msgid "PINCH IT WITH YOUR OTHER HAND: DEFENSE"
+msgstr "用另一只手捏合：防守"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-DOWN DEFENSE: HOLDS ITS SQUARE"
+msgstr "背面防守：守住原格"
+
+#: WarlokPlays.cpp (XR's coach, the defense lesson, Nov 19 2026)
+msgid "FOR DEFENSE: TURN YOUR HAND OVER, THEN PINCH THE CARD WITH YOUR OTHER HAND"
+msgstr "防守：先翻转手掌，再用另一只手捏合这张牌"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-UP ATTACK  ·  TURN YOUR HAND OVER: FACE-DOWN"
+msgstr "正面攻击  ·  翻转手掌：背面"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-DOWN DEFENSE: HOLDS ITS SQUARE  ·  PINCH: ATTACK  ·  TURN HAND: FACE-UP"
+msgstr "背面防守：守住原格  ·  捏合：攻击  ·  翻掌：正面"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-DOWN ATTACK: MOVES THIS TURN  ·  PINCH: DEFENSE  ·  TURN HAND: FACE-UP"
+msgstr "背面攻击：本回合可移动  ·  捏合：防守  ·  翻掌：正面"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-DOWN: SET IT, FLIP IT LATER  ·  TURN YOUR HAND OVER: CAST NOW"
+msgstr "背面：先盖放，稍后翻开  ·  翻转手掌：立即发动"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-UP: CAST NOW  ·  TURN YOUR HAND OVER: SET IT"
+msgstr "正面：立即发动  ·  翻转手掌：盖放"
+
+#: WarlokXRCardHand.cpp
+msgid "TRAP: SET FACE-DOWN NEXT TO YOUR LEADER"
+msgstr "陷阱：盖放在领袖旁"
+
+#: WarlokXRCardHand.cpp
+msgid "BRING IT TO YOUR HAND TO KEEP IT"
+msgstr "放回牌扇即可保留"
+
+#: WarlokXRCardHand.cpp
+msgid "GOLD CARDS FUSE"
+msgstr "金边牌可融合"
+
+#: WarlokXRCardHand.cpp
+msgid "ATK %d   DEF %d"
+msgstr "ATK %d   DEF %d"
+
+#: WarlokXRCardHand.cpp
+msgid "%s MOVES"
+msgstr "%s走法"
+
+#: WarlokXRCardHand.cpp
+msgid "TRAP  ·  SET FACE-DOWN NEXT TO YOUR LEADER"
+msgstr "陷阱  ·  盖放在你的领袖旁"
+
+#: WarlokXRCardHand.cpp
+msgid "POWER-UP  ·  SET IT FACE-DOWN, OR FACE-UP ON YOUR MONSTER"
+msgstr "强化  ·  背面盖放，或正面用于你的怪兽"
+
+#: WarlokXRCardHand.cpp
+msgid "SPELL  ·  SET IT FACE-DOWN, OR FACE-UP TO CAST NOW"
+msgstr "魔法  ·  背面盖放，或正面立即发动"
+
+#: WarlokXRCardHand.cpp
+msgid "PAIRS WITH %s IN YOUR HAND"
+msgstr "可与手牌 %s 组合"
+
+#: WarlokXRCardHand.cpp
+msgid "FUSES INTO %d OF YOUR MONSTERS"
+msgstr "可融入你的 %d 只怪兽"
+
+#: WarlokXRCardHand.cpp
+msgid "NO FUSION IN YOUR HAND"
+msgstr "手牌中无可融合"
+
+#: WarlokXRCardHand.cpp
+msgid "FACE-DOWN CARD"
+msgstr "背面卡牌"
+
+#: WarlokXRCardHand.cpp
+msgid "%s HIDDEN CARD  ·  A MONSTER, A SPELL OR A TRAP"
+msgstr "%s背面卡牌  ·  怪兽、魔法或陷阱"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES LIKE A KING WHILE FACE-DOWN"
+msgstr "背面时走法同国王"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES 1 SQUARE"
+msgstr "移动 1 格"
+
+#: WarlokXRCardHand.cpp
+msgid "It stays hidden until it battles or its owner flips it. Attack it to see what it is."
+msgstr "它会一直隐藏，直到参与战斗或被主人翻开。攻击它就能看清它是什么。"
+
+#: WarlokXRCardHand.cpp
+msgid "IN DEF"
+msgstr "防守姿态"
+
+#: WarlokXRCardHand.cpp
+msgid "IN ATK"
+msgstr "攻击姿态"
+
+#: WarlokXRCardHand.cpp
+msgid "%s FUSION  ·  %s  ·  %s"
+msgstr "%s融合  ·  %s  ·  %s"
+
+msgid "YOUR %s  ·  %s  ·  %s"
+msgstr "你的%s  ·  %s  ·  %s"
+
+msgid "RIVAL'S %s  ·  %s  ·  %s"
+msgstr "对手的%s  ·  %s  ·  %s"
+
+#: WarlokXRCardHand.cpp
+msgid "ATK %d  DEF %d"
+msgstr "ATK %d  DEF %d"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES LIKE A KING WHILE FACE-DOWN (%s FACE-UP)"
+msgstr "背面时走法同国王（正面：%s）"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES 1 · FACE-DOWN"
+msgstr "移动 1 格 · 背面"
+
+#: WarlokXRCardHand.cpp
+msgid "MOVES 1 · NO DIAGONALS"
+msgstr "移动 1 格 · 不可斜走"
+
+#: WarlokXRCardHand.cpp
+msgid "%s: UP TO %d STEPS, NO DIAGONALS"
+msgstr "%s：最多 %d 步，不可斜走"
+
+#: WarlokXRCardHand.cpp
+msgid "ON ITS HOME TERRAIN NOW"
+msgstr "现位于主场地形"
+
+#: WarlokXRCardHand.cpp
+msgid "ON ITS HOME TERRAIN"
+msgstr "位于主场地形时"
+
+#: WarlokXRCardHand.cpp
+msgid "PRINTED ATK %d  DEF %d"
+msgstr "原始 ATK %d  DEF %d"
+
+#: WarlokXRCardHand.cpp
+msgid "SPELLBOUND %d MORE TURN%s"
+msgstr "被封印，还剩 %1$d 回合"
+
+#: WarlokXRCardHand.cpp
+msgid "POWERED %+d"
+msgstr "强化 %+d"
+
+#: WarlokXRCardHand.cpp
+msgid "%s LEADER  ·  CHIPS %d"
+msgstr "%s领袖  ·  筹码 %d"
+
+#: WarlokXRDuelControls.cpp
+msgid "PLAY OR RETURN THE CARD FIRST"
+msgstr "先打出或放回这张牌"
+
+#: WarlokXRDuelControls.cpp
+msgid "NOT YOUR TURN"
+msgstr "不是你的回合"
+
+#: WarlokXRDuelControls.cpp
+msgid "TURN %d OF %d\n%s"
+msgstr "第 %d / %d 回合\n%s"
+
+#: WarlokXRDuelControls.cpp
+msgid "PINCH: END TURN"
+msgstr "捏合：结束回合"
+
+#: WarlokXRDuelControls.cpp
+msgid "CHIPS  ·  DECK %d"
+msgstr "筹码  ·  卡组 %d"
+
+#: WarlokXRDuelControls.cpp
+msgid "RIVAL CHIPS  ·  HAND %d  ·  DECK %d"
+msgstr "对手筹码  ·  手牌 %d  ·  卡组 %d"
+
+#: WarlokXRDuelControls.cpp
+msgid "FACE-DOWN CARD  ·  A MONSTER, A SPELL OR A TRAP\nATTACK IT TO FLIP IT  ·  PINCH IT TO LOOK"
+msgstr "背面卡牌  ·  怪兽、魔法或陷阱\n攻击以翻开  ·  捏合以查看"
+
+#: WarlokXRDuelControls.cpp
+msgid "%s\n%s LEADER  ·  CHIPS %d"
+msgstr "%s\n%s领袖  ·  筹码 %d"
+
+#: WarlokXRDuelControls.cpp
+msgid "%s\n%s  ·  SET FACE-DOWN"
+msgstr "%s\n%s  ·  背面盖放"
+
+#: WarlokXRDuelControls.cpp
+msgid "%s\nATK %d  DEF %d  ·  %s"
+msgstr "%s\nATK %d  DEF %d  ·  %s"
+
+#: WarlokXRDuelControls.cpp
+msgid "PINCH IT TO READ ITS CARD"
+msgstr "捏合以查看卡牌"
+
+#: WarlokXRDuelControls.cpp
+msgid "RIVAL'S TURN  ·  TURN %d OF %d"
+msgstr "对手回合  ·  第 %d / %d 回合"
+
+#: WarlokXRDuelControls.cpp
+msgid "SET A CARD ON A LIT SQUARE"
+msgstr "把一张牌放到亮起的格子上"
+
+#: WarlokXRDuelControls.cpp
+msgid "MOVE A GOLD-MARKED MONSTER\nOR TURN THE HOURGLASS OVER"
+msgstr "移动金色标记的怪兽\n或翻转沙漏"
+
+#: WarlokXRDuelControls.cpp
+msgid "TURN THE HOURGLASS OVER"
+msgstr "翻转沙漏"
+
+#: WarlokXRDuelControls.cpp
+msgid "STEP %d OF 3  ·  %s\n%s"
+msgstr "步骤 %d/3  ·  %s\n%s"
+
+#: WarlokXRDuelControls.cpp
+msgid "YOUR TURN  ·  TURN %d OF %d\n%s  ·  %s%s"
+msgstr "你的回合  ·  第 %d / %d 回合\n%s  ·  %s%s"
+
+#: WarlokXRPlayerController.cpp
+msgid "MOVE YOUR LEADER ONTO %s AGAIN: IT IS DESTROYED"
+msgstr "再次把领袖移到%s上：该单位被破坏"
+
+#: WarlokXRPlayerController.cpp
+msgid "SET YOUR LEADER DOWN ON %s AGAIN: IT IS DESTROYED"
+msgstr "再次把领袖放到%s上：该单位被破坏"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s (LEADER)"
+msgstr "%s（领袖）"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s  ATK %d\nVS  %s"
+msgstr "%s  ATK %d\nVS  %s"
+
+msgid "%s: POINT AT YOUR MONSTER AND PINCH"
+msgstr "%s：指向你的怪兽并捏合"
+
+msgid "%s: PINCH YOUR MONSTER"
+msgstr "%s：捏合你的怪兽"
+
+#: WarlokXRPlayerController.cpp
+msgid "PINCH IT AGAIN: FLIP IT TO CAST IT"
+msgstr "再次捏合：翻开发动"
+
+#: WarlokXRPlayerController.cpp
+msgid "SET IT DOWN ON YOUR MONSTER, OR TURN YOUR HAND OVER: CAST IT"
+msgstr "放到你的怪兽上，或翻转手掌：发动"
+
+#: WarlokXRPlayerController.cpp
+msgid "PICK IT UP AND TURN YOUR HAND OVER: CAST IT"
+msgstr "拿起并翻转手掌：发动"
+
+#: WarlokXRPlayerController.cpp
+msgid "GREEN: MOVE YOUR LEADER\nAMBER: ONTO YOUR OWN UNIT, WHICH IS DESTROYED"
+msgstr "绿色：移动领袖\n琥珀色：移到己方单位上，该单位被破坏"
+
+#: WarlokXRPlayerController.cpp
+msgid "HOLD IT, PINCH WITH YOUR OTHER HAND"
+msgstr "拿住它，用另一只手捏合"
+
+#: WarlokXRPlayerController.cpp
+msgid "PINCH IT AGAIN"
+msgstr "再次捏合"
+
+#: WarlokXRPlayerController.cpp
+msgid "HOLD IT AND TURN YOUR HAND OVER: FLIP FACE-UP (FREE)"
+msgstr "拿住并翻转手掌：翻为正面（免费）"
+
+#: WarlokXRPlayerController.cpp
+msgid "PINCH IT AGAIN: FLIP FACE-UP (FREE)"
+msgstr "再次捏合：翻为正面（免费）"
+
+#: WarlokXRPlayerController.cpp
+msgid "IT MOVED: NO SWITCH THIS TURN"
+msgstr "已移动：本回合不能换姿态"
+
+msgid "%s: ATTACK (USES ITS MOVE)"
+msgstr "%s：攻击（消耗移动）"
+
+msgid "%s: ATTACK"
+msgstr "%s：攻击"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s: DEFENSE (THEN NO MOVE)"
+msgstr "%s：防守（之后不能移动）"
+
+#: WarlokXRPlayerController.cpp
+msgid "IN DEFENSE IT HOLDS ITS SQUARE"
+msgstr "防守时守住原格"
+
+#: WarlokXRPlayerController.cpp
+msgid "OR SET IT DOWN ON A GREEN SQUARE"
+msgstr "或放到绿色格子上"
+
+#: WarlokXRPlayerController.cpp
+msgid "OR POINT AT A GREEN SQUARE TO MOVE"
+msgstr "或指向绿色格子以移动"
+
+#: WarlokXRPlayerController.cpp
+msgid "NO MOVE LEFT THIS TURN"
+msgstr "本回合已无移动"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s STAYS ON ITS SQUARE UNTIL A RIVAL SPRINGS IT"
+msgstr "%s留在原格，直到对手触发"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s: SET IT DOWN ON YOUR MONSTER, OR TURN YOUR HAND OVER TO CAST IT"
+msgstr "%s：放到你的怪兽上，或翻转手掌发动"
+
+#: WarlokXRPlayerController.cpp
+msgid "%s STAYS ON ITS SQUARE: PICK IT UP AND TURN YOUR HAND OVER TO CAST IT"
+msgstr "%s留在原格：拿起并翻转手掌发动"
+
+#: WarlokXRTable.cpp
+msgid "MENU"
+msgstr "菜单"
+
+# ============================================================================
+# Added when the six parts were joined (14)
+# ============================================================================
+
+msgid "START"
+msgstr "开始"
+
+msgid "two cards of one rank"
+msgstr "两张同点数的牌"
+
+msgid "three cards of one suit"
+msgstr "三张同花色的牌"
+
+msgid "PINCH A CARD AND SET IT ON A LIT SQUARE"
+msgstr "捏起一张牌，放到亮起的格子上"
+
+msgid "PINCH A GOLD-MARKED MONSTER AND MOVE IT"
+msgstr "捏起一只金色标记的怪兽，移动它"
+
+msgid "TURN THE HOURGLASS OVER TO END YOUR TURN"
+msgstr "翻转沙漏，结束你的回合"
+
+msgid "CLICK A GOLD-MARKED MONSTER, THEN A LIT SQUARE"
+msgstr "点击一只金色标记的怪兽，再点亮起的格子"
+
+msgid "CLICK END TURN, OR PRESS [SPACE]"
+msgstr "点击「结束回合」，或按 [SPACE]"
+
+msgid "Mira"
+msgstr "米拉"
+
+msgid "Ottilie"
+msgstr "奥蒂莉"
+
+msgid "Celestine"
+msgstr "塞莱斯汀"
+
+msgid "Silas"
+msgstr "塞拉斯"
+
+msgid "Red Count"
+msgstr "赤红伯爵"
+
+msgid "Ronin"
+msgstr "浪人"
+
+# ============================================================================
+# Words with two meanings: the place that means the second one asks for it by name (3)
+# tab: a settings tab.  poker: a poker hand.  map: the next stop on the run's map.
+# ============================================================================
+
+msgctxt "tab"
+msgid "SOUND"
+msgstr "声音"
+
+msgctxt "poker"
+msgid "HAND"
+msgstr "牌型"
+
+msgctxt "map"
+msgid "NEXT"
+msgstr "下一站"
+
+#: WarlokXRPlacer.cpp
+msgid "MAKE A FIST TO MOVE THE TABLE\nHANDS FLAT: UP TO YOUR REAL TABLE"
+msgstr "握拳可以移动牌桌\n双手平放：升到你真实桌面的高度"
+
+#: WarlokXRPlacer.cpp
+msgid "HOLD STILL"
+msgstr "保持不动"
+
+#: WarlokXRPlacer.cpp
+msgid "TABLE SET"
+msgstr "桌面已设定"
+
+#: WarlokXRPlacer.cpp
+msgid "MOVING THE TABLE"
+msgstr "正在移动牌桌"
+
+#: WarlokXRPlacer.cpp
+msgid "KEEP"
+msgstr "保留"
+
+#: WarlokXRPlacer.cpp
+msgid "CENTER"
+msgstr "居中"
+
+# ============================================================================
+# Nov 19 2026: the 2D duel's top bar, END TURN by the hand, and the shorter line over the cards (the player journey goal)
+# ============================================================================
+
+#: MatchHUDWidgetI.cpp
+msgid "TURN %d OF %d"
+msgstr "第 %d / %d 回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "%s'S TURN"
+msgstr "%s的回合"
+
+#: MatchHUDWidgetI.cpp
+msgid "ALL DONE"
+msgstr "全部完成"
+
+#: MatchHUDWidgetI.cpp
+msgid "1 MONSTER CAN MOVE"
+msgstr "1 只怪兽可行动"
+
+#: MatchHUDWidgetI.cpp
+msgid "%d MONSTERS CAN MOVE"
+msgstr "%d 只怪兽可行动"
+
+#: MatchHUDWidget.cpp
+msgid "PICK A CARD TO PLAY IT"
+msgstr "选一张牌打出"
+
+#: MatchHUDWidget.cpp
+msgid "PICK TWO OR MORE TO FUSE"
+msgstr "选两张以上即可融合"
+
+#: MatchHUDWidget.cpp
+msgid "OR CLICK A MONSTER"
+msgstr "或点击一只怪兽"
+
+#: LidScreenWidget.cpp
+msgid "START HERE"
+msgstr "从这里开始"
+
+#: LidScreenWidget.cpp
+msgid "CLICK A DECK TO SEE ITS CARDS"
+msgstr "点击卡组查看其卡牌"
+
+#: LidScreenWidget.cpp
+msgid "POKE A DECK TO SEE ITS CARDS"
+msgstr "点按卡组查看其卡牌"
+
+#: LidScreenWidget.cpp
+msgid "POINT AT A DECK AND PULL THE TRIGGER"
+msgstr "指向卡组并扣动扳机"
+
+#: MatchHUDWidgetI.cpp, WarlokXRDuelControls.cpp (a summon's name plate)
+msgid "SET FACE-DOWN"
+msgstr "已盖放"
+
+#: MatchHUDWidgetI.cpp, WarlokXRDuelControls.cpp
+msgid "THE RIVAL CAN'T SEE IT"
+msgstr "对手看不到它"
+
+#: MatchHUDWidgetI.cpp, WarlokXRDuelControls.cpp
+msgid "A FACE-DOWN CARD"
+msgstr "一张盖放的牌"
+
+#: MatchHUDWidgetI.cpp, WarlokXRDuelControls.cpp
+msgid "WHAT IS IT?"
+msgstr "那是什么？"
+
+#: LidScreenWidget.cpp (the next table's stakes line, Nov 19 2026)
+msgid "STAKES  YOUR CHIPS LEFT + %d BOUNTY"
+msgstr "赌注  你剩下的筹码 + %d 赏金"
+
+#: LidScreenWidget.cpp
+msgid "STAKES  WIN THE RUN"
+msgstr "赌注  赢下征程"
+
+#: MatchHUDWidget.cpp (the line over the 2D hand, Nov 19 2026)
+msgid "TWO OR MORE FUSE"
+msgstr "两张以上即可融合"
+
+#: MatchHUDWidgetI.cpp
+msgid "HOVER HERE OR [G]: YOUR BEST FUSION"
+msgstr "在此停留或按 [G]：你的最佳融合"
+
+#: MatchHUDWidgetI.cpp (the fusion offer, after the hand it makes, Nov 19 2026)
+msgid "HOVER HERE OR [G] TO FUSE"
+msgstr "在此停留或按 [G] 融合"
+
+#: MatchHUDWidgetI.cpp (the idle line and the fusion offer together)
+msgid "PICK A CARD TO PLAY IT   ·   TWO OR MORE FUSE   ·   HOVER HERE OR [G]: YOUR BEST FUSION"
+msgstr "选一张牌打出   ·   两张以上即可融合   ·   在此停留或按 [G]：你的最佳融合"
+
+#: MatchHUDWidgetI.cpp (a terrain square under the 2D cursor, Nov 19 2026)
+msgid "SPADES +%d"
+msgstr "黑桃 +%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "HEARTS +%d"
+msgstr "红心 +%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "DIAMONDS +%d"
+msgstr "方块 +%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLUBS +%d"
+msgstr "梅花 +%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "SPADES -%d"
+msgstr "黑桃 -%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "HEARTS -%d"
+msgstr "红心 -%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "DIAMONDS -%d"
+msgstr "方块 -%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "CLUBS -%d"
+msgstr "梅花 -%d"
+
+#: WarlokRulesCore.cpp (TerrainBonusText: a terrain square names the element that gains and the one that loses, Playtest 9, Nov 26 2026)
+msgid "GALE +%d"
+msgstr "疾风 +%d"
+
+#: WarlokRulesCore.cpp
+msgid "TIDE +%d"
+msgstr "潮汐 +%d"
+
+#: WarlokRulesCore.cpp
+msgid "STONE +%d"
+msgstr "岩石 +%d"
+
+#: WarlokRulesCore.cpp
+msgid "EMBER +%d"
+msgstr "余烬 +%d"
+
+#: WarlokRulesCore.cpp
+msgid "GALE -%d"
+msgstr "疾风 -%d"
+
+#: WarlokRulesCore.cpp
+msgid "TIDE -%d"
+msgstr "潮汐 -%d"
+
+#: WarlokRulesCore.cpp
+msgid "STONE -%d"
+msgstr "岩石 -%d"
+
+#: WarlokRulesCore.cpp
+msgid "EMBER -%d"
+msgstr "余烬 -%d"
+
+#: MatchHUDWidgetI.cpp
+msgid "NO ONE CAN STEP HERE"
+msgstr "任何人都无法踏入"
+
+#: WarlokPlays.cpp (what a spell can't do right now, said before it's cast, Nov 19 2026)
+msgid "YOUR CHIPS ARE FULL: NOTHING TO RECOVER"
+msgstr "你的筹码已满：没有可恢复的筹码"
+
+msgid "NO MONSTER OF YOURS TO POWER UP YET"
+msgstr "你场上还没有可以强化的怪兽"
+
+#: MatchHUDWidgetI.cpp (a spell that can't do anything now: keep it, Nov 19 2026)
+msgid "[T] SET IT FOR LATER"
+msgstr "[T] 盖放留待以后"
+
+msgid "TURN YOUR HAND OVER: SET IT FOR LATER"
+msgstr "翻转手掌：盖放留待以后"
+
+#: MatchHUDWidgetI.cpp (the info bar over a rival's face-down card, Nov 19 2026)
+msgid "RIVAL'S HIDDEN CARD  ·  A MONSTER, A SPELL OR A TRAP"
+msgstr "对手的背面卡牌  ·  怪兽、魔法或陷阱"
+
+#: Rules/WarlokPlays.cpp (the coach: why, on the turn that teaches; both screens)
+msgid "A MONSTER ON THE BOARD FIGHTS FOR YOU"
+msgstr "棋盘上的怪兽替你作战"
+
+#: Rules/WarlokPlays.cpp
+msgid "REACH THEIR LEADER TO TAKE THEIR CHIPS"
+msgstr "攻到对手的首领，夺取对方的筹码"
+
+#: Rules/WarlokPlays.cpp
+msgid "THE RIVAL PLAYS, THEN YOU DRAW BACK TO 5"
+msgstr "对手出招后，你补满5张手牌"
+
+#: Rules/WarlokPlays.cpp (the second coached turn, 2D)
+msgid "FOR DEFENSE: PRESS [T] TWICE FIRST"
+msgstr "防守：先按两次 [T]"
+
+#: MatchHUDWidgetI.cpp (END TURN's tooltip)
+msgid "END YOUR TURN  [SPACE]"
+msgstr "结束回合  [SPACE]"
+
+#: (a key name on its own stays as it is)
+msgid "[SPACE]"
+msgstr "[SPACE]"
+
+#: WarlokChessXR/WarlokXRDuelControls.cpp (the rim sign beside the teacher's demonstration)
+msgid "PLAY THIS CARD HERE"
+msgstr "把这张牌打在这里"
+
+#: WarlokChessXR/WarlokXRDuelControls.cpp
+msgid "MOVE THE GOLD-MARKED MONSTER"
+msgstr "移动金色标记的怪兽"
+
+#: LidScreenWidget.cpp (playtest 26: any deck)
+msgid "ANY DECK IS A GOOD START: CLICK ONE"
+msgstr "任何一副牌都是好的开始：点一副"
+
+#: LidScreenWidget.cpp
+msgid "ANY DECK IS A GOOD START: POKE ONE"
+msgstr "任何一副牌都是好的开始：戳一副"
+
+#: LidScreenWidget.cpp
+msgid "ANY DECK IS A GOOD START: POINT AND PULL"
+msgstr "任何一副牌都是好的开始：指向并扣下"
+
+#: Rules/WarlokRails.cpp (playtest 26: the first match on rails)
+msgid "PLAY A MONSTER"
+msgstr "打出一只怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "FUSE A PAIR"
+msgstr "融合一对"
+
+#: Rules/WarlokRails.cpp
+msgid "NO HAND? BURN THE WEAK CARDS"
+msgstr "凑不成牌型？烧掉弱牌"
+
+#: Rules/WarlokRails.cpp
+msgid "POWER UP A MONSTER"
+msgstr "强化一只怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "MOVE TOWARD THEIR LEADER"
+msgstr "向对方首领前进"
+
+#: Rules/WarlokRails.cpp
+msgid "ATTACK A WEAKER MONSTER"
+msgstr "攻击一只较弱的怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK THE GLOWING CARD, THEN THE GLOWING SQUARE"
+msgstr "点击发光的牌，再点击发光的格子"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK BOTH GLOWING CARDS, THEN THE GLOWING SQUARE"
+msgstr "点击两张发光的牌，再点击发光的格子"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK THE STRONG CARD FIRST, THEN THE WEAK ONES, THEN THE GLOWING SQUARE"
+msgstr "先点击强牌，再点击弱牌，然后点击发光的格子"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK THE JACK, THEN YOUR GLOWING MONSTER"
+msgstr "点击J，再点击你发光的怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK YOUR GLOWING MONSTER, THEN THE GLOWING SQUARE"
+msgstr "点击你发光的怪兽，再点击发光的格子"
+
+#: Rules/WarlokRails.cpp
+msgid "CLICK YOUR GLOWING MONSTER, THEN THEIRS"
+msgstr "点击你发光的怪兽，再点击对方的怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "PINCH THE GLOWING CARD AND SET IT ON THE GLOWING SQUARE"
+msgstr "捏起发光的牌，放到发光的格子上"
+
+#: Rules/WarlokRails.cpp
+msgid "BOTH GLOWING CARDS IN THE DRAWER, SHUT IT, SET IT DOWN"
+msgstr "两张发光的牌放进抽屉，关上，放下"
+
+#: Rules/WarlokRails.cpp
+msgid "THE STRONG CARD IN THE DRAWER FIRST, THEN THE WEAK; SHUT IT, SET IT DOWN"
+msgstr "强牌先进抽屉，再放弱牌；关上，放下"
+
+#: Rules/WarlokRails.cpp
+msgid "PINCH THE JACK AND LAY IT ON YOUR GLOWING MONSTER"
+msgstr "捏起J，放到你发光的怪兽上"
+
+#: Rules/WarlokRails.cpp
+msgid "PINCH YOUR GLOWING MONSTER AND SET IT ON THE GLOWING SQUARE"
+msgstr "捏起你发光的怪兽，放到发光的格子上"
+
+#: Rules/WarlokRails.cpp
+msgid "PINCH YOUR GLOWING MONSTER AND SET IT ON THEIRS"
+msgstr "捏起你发光的怪兽，放到对方的怪兽上"
+
+#: Rules/WarlokRails.cpp
+msgid "TWO OF A KIND MAKE ONE STRONGER MONSTER"
+msgstr "两张同点数的牌融合成一只更强的怪兽"
+
+#: Rules/WarlokRails.cpp
+msgid "THE FIRST CARD LANDS, THE REST BURN, YOU DRAW BACK TO 5"
+msgstr "第一张牌登场，其余烧掉，补满5张"
+
+#: Rules/WarlokRails.cpp
+msgid "A JACK RAISES ITS ATK AND DEF"
+msgstr "J提升它的攻击和防御"
+
+#: Rules/WarlokRails.cpp
+msgid "IT FALLS, AND THEIR CHIPS DROP BY THE DIFFERENCE"
+msgstr "它倒下，对方筹码按差值减少"
+
+#: Rules/WarlokRails.cpp
+msgid "FIRST, %s"
+msgstr "请先：%s"
+
+#: Rules/WarlokRails.cpp
+msgid "FIRST, PICK THE OTHER GLOWING CARDS"
+msgstr "请先拿起其余发光的牌"
+
+#: Rules/WarlokRails.cpp
+msgid "THE GLOWING CARDS FOR THIS LESSON"
+msgstr "本课只用发光的牌"
+
+#: Rules/WarlokRails.cpp
+msgid "THE GLOWING CARD FOR THIS LESSON"
+msgstr "本课只用发光的那张牌"
+
+#: Rules/WarlokRails.cpp
+msgid "THE STRONG CARD FIRST: THE FIRST CARD IS THE ONE THAT LANDS"
+msgstr "先放强牌：第一张牌才会登场"
+
+#: WarlokDuelGameMode.cpp (playtest 26: a full hand every turn)
+msgid "YOU DRAW %d: BACK TO %d"
+msgstr "你抽了%d张：补满%d张"
+
+#: MatchHUDWidgetI.cpp (playtest 26: the hand line on rails)
+msgid "CLICK THE GLOWING SQUARE"
+msgstr "点击发光的格子"
+
+#: MatchHUDWidgetI.cpp
+msgid "NOW THE OTHER GLOWING CARD"
+msgstr "再点另一张发光的牌"
+
+#: MatchHUDWidgetI.cpp
+msgid "NOW THE WEAK GLOWING CARDS"
+msgstr "再点发光的弱牌"
+
+#: MatchHUDWidgetI.cpp
+msgid "NOW CLICK YOUR GLOWING MONSTER"
+msgstr "再点击你发光的怪兽"
+
+
+#: WarlokXRPlacer.cpp (one-hand flat palm placement)
+msgid "HOLD ONE HAND FLAT, PALM DOWN\nWHERE YOU WANT THE TABLE\nOR POKE KEEP"
+msgstr "将一只手掌心朝下平放\n在你想摆放牌桌的位置\n或轻点「保留」"
+
+msgid "MOVE YOUR HAND TO PLACE\nHOLD STILL TO LOCK"
+msgstr "移动手掌摆放位置\n保持不动即可锁定"
+
+msgid "HOLD STILL TO LOCK"
+msgstr "保持不动以锁定"
+
+#: WarlokXRCardHand.cpp (drop preview cue & face-down tutorial prompt)
+msgid "LET GO TO PLAY"
+msgstr "松手即可打出"
+
+msgid "TURN YOUR HAND OVER TO PLAY FACE-DOWN"
+msgstr "翻转手掌即可背面盖放"
+
+#: MatchHUDWidgetI.cpp (clickable 2D stance pill & face-down tutorial prompt)
+msgid "FLIP FACE-DOWN  [T]"
+msgstr "翻面盖放  [T]"
+
+msgid "FACE-UP ATK  [T]"
+msgstr "正面攻击  [T]"
+
+msgid "FACE-DOWN ATK  [T]"
+msgstr "背面攻击  [T]"
+
+msgid "FACE-DOWN DEF  [T]"
+msgstr "背面防守  [T]"
+
+msgid "CLICK FLIP FACE-DOWN [T], THEN THE GLOWING SQUARE"
+msgstr "点击「翻面盖放 [T]」，再点击发光的格子"
+
+msgid "FACE-DOWN READY  ·  CLICK THE GLOWING SQUARE"
+msgstr "已背面就绪  ·  点击发光的格子"
+
+#: LidScreenWidget.cpp (Dragons default deck & top-level language cue)
+msgid "DEFAULT DECK"
+msgstr "默认卡组"
+
+msgid "LANGUAGE"
+msgstr "语言"
+
+msgid "OR CLICK ANY DECK ABOVE TO PREVIEW AND PICK IT"
+msgstr "或点击上方任意卡组查看并选择"
+
+msgid "OR POKE ANY DECK ABOVE TO PREVIEW AND PICK IT"
+msgstr "或轻点上方任意卡组查看并选择"
+
+msgid "OR POINT AT ANY DECK ABOVE TO PICK IT"
+msgstr "或指向上方任意卡组并选择"
+
+#: WarlokRulesCore.cpp / WarlokDS.cpp / MatchHUDWidgetI.cpp / WarlokXRCardHand.cpp (terrain bonus labels)
+msgid "%s +%d"
+msgstr "%s +%d"
+
+msgid "%s -%d"
+msgstr "%s -%d"
+
+msgid "%s (%d STEPS)"
+msgstr "%1$s（可走%2$d格）"
+
+msgid "%s (%d STEPS) · %s"
+msgstr "%1$s（%2$d格）· %3$s"
+
+msgid "%s (%d STEPS)  ·  %s"
+msgstr "%1$s（%2$d格）  ·  %3$s"
+
+msgid "ON %s NOW: +%d ATK/DEF & %d STEPS"
+msgstr "当前位于%1$s：攻防+%2$d，可走%3$d格"
+
+msgid "ON %s NOW: %d ATK/DEF"
+msgstr "当前位于%1$s：攻防%2$d"
+
+msgid "HOME: %s (%d STEPS) · WEAK: %s"
+msgstr "主场：%1$s（%2$d格）· 劣势：%3$s"
+
+#: Rules/WarlokRails.cpp (5-turn scripted tutorial pass)
+msgid "PLAY A MONSTER FACE-UP"
+msgstr "正面打出一只怪兽"
+
+msgid "MOVE YOUR CAPTAIN"
+msgstr "移动你的首领"
+
+msgid "PLAY A CARD FACE-DOWN"
+msgstr "背面盖放一张牌"
+
+msgid "BURN WEAK CARDS TO DRAW MORE"
+msgstr "烧掉弱牌以抽取更多新牌"
+
+msgid "FUSE YOUR NEW PAIR"
+msgstr "融合你刚抽到的对子"
+
+msgid "FLIP IT FACE-DOWN FIRST"
+msgstr "请先将它翻至背面"
+
+msgid "PINCH THE GLOWING CARD AND SET IT ON THE +3 SQUARE"
+msgstr "捏起发光的牌，放到 +3 格子上"
+
+msgid "CLICK THE GLOWING CARD, THEN THE GLOWING +3 SQUARE"
+msgstr "点击发光的牌，再点击发光的 +3 格子"
+
+msgid "PINCH YOUR CAPTAIN AND SET IT ONE SQUARE FORWARD"
+msgstr "捏起你的首领，向前移动一格"
+
+msgid "CLICK YOUR CAPTAIN, THEN THE GLOWING SQUARE AHEAD"
+msgstr "点击你的首领，再点击前方发光的格子"
+
+msgid "PINCH THE GLOWING CARD, TURN YOUR HAND OVER, SET IT DOWN"
+msgstr "捏起发光的牌，翻转手掌，再放到格子里"
+
+msgid "CLICK THE GLOWING CARD, PRESS [T] FOR FACE-DOWN, THEN CLICK THE SQUARE"
+msgstr "点击发光的牌，按 [T] 翻面盖放，再点击发光的格子"
+
+msgid "STRONG CARD IN THE DRAWER FIRST, THEN WEAK ONES; SHUT IT, SET IT DOWN"
+msgstr "强牌先进抽屉，再放弱牌；关上抽屉再放下"
+
+msgid "BOTH GLOWING 8S IN THE DRAWER, SHUT IT, SET IT DOWN"
+msgstr "两张发光的 8 放进抽屉，关上抽屉再放下"
+
+msgid "FACE-UP ON HOME TERRAIN GAINS +3 ATK/DEF AND 3-STEP SPEED"
+msgstr "正面站在主场地形获得攻防 +3，并可移动 3 格"
+
+msgid "YOUR CAPTAIN MOVES YOUR SUMMON ZONE UP THE BOARD"
+msgstr "移动首领可将你的召唤区向前推进"
+
+msgid "FACE-DOWN HIDES YOUR CARD FROM THE RIVAL UNTIL IT FIGHTS"
+msgstr "背面盖放可隐藏你的卡牌，直到战斗才翻开"
+
+msgid "1ST CARD LANDS, WEAK CARDS BURN — YOU DRAW FRESH CARDS TO FIND FUSIONS"
+msgstr "第 1 张牌登场，其余弱牌烧掉——下回合补抽新牌寻找融合"
+
+msgid "BURNING DREW A PAIR — FUSE THEM INTO ONE STRONGER MONSTER"
+msgstr "烧牌抽到了对子——将它们融合成一只更强的怪兽"
+
+msgid "A JACK RAISES ITS ATK AND DEF BY +3"
+msgstr "J 可令其攻防各提升 +3"
+
+msgid "HOME TERRAIN LETS FACE-UP MONSTERS STEP UP TO 3 SQUARES"
+msgstr "主场地形可让正面怪兽一次移动最多 3 格"
+
+msgid "THE RIVAL PLAYS, THEN YOUR HAND REFILLS BACK TO 5"
+msgstr "对手行动后，你的手牌会补满至 5 张"
+
+
+#: Overnight DotR x Balatro Overhaul & Live Tutorial (Nov 22 2026)
+
+#: Rules/WarlokRulesCore.cpp (12 overhauled royal spells & traps)
+msgid "Gale Surge"
+msgstr "疾风涌动"
+
+msgid "Tide Surge"
+msgstr "潮汐涌动"
+
+msgid "Stone Surge"
+msgstr "岩土涌动"
+
+msgid "Ember Surge"
+msgstr "余烬涌动"
+
+msgid "Tempest Shift"
+msgstr "风暴变迁"
+
+msgid "High Tide"
+msgstr "涨潮涌流"
+
+msgid "Tectonic Wall"
+msgstr "地壳壁垒"
+
+msgid "Volcanic Surge"
+msgstr "火山涌动"
+
+msgid "Gale Strike"
+msgstr "疾风冲击"
+
+msgid "Maelstrom"
+msgstr "大漩涡"
+
+msgid "Rupture"
+msgstr "地裂崩碎"
+
+msgid "Inferno Nova"
+msgstr "炼狱新星"
+
+msgid "Ally +%d (+%d %s) & %s cross"
+msgstr "己方 +%1$d（%3$s +%2$d）并将十字化为%4$s"
+
+msgid "3x3 Mountain, reveal foes & draw 1"
+msgstr "中央 3×3 化为山地，翻开敌怪并抽 1 张牌"
+
+msgid "3x3 Sea, +%d chips & allies +%d ATK/DEF"
+msgstr "中央 3×3 化为海洋，+%1$d 筹码且己方攻防 +%2$d"
+
+msgid "3x3 Wasteland, allies +%d & clear traps"
+msgstr "中央 3×3 化为荒地，己方攻防 +%1$d 并清除陷阱"
+
+msgid "3x3 Volcano, ready 1 ally & -%d rival chips"
+msgstr "中央 3×3 化为火山，重置 1 名己方怪兽并削减对手 %1$d 筹码"
+
+msgid "TRAP: kill ATK <= %d, else -%d & bind 1"
+msgstr "破坏攻≤%1$d，否则-%2$d并束缚1回合"
+
+msgid "TRAP: intruder -%d ATK/DEF & bind 2"
+msgstr "闯入者攻防-%1$d并束缚2回合"
+
+msgid "TRAP: stop attack, bind 2 & -%d chips"
+msgstr "挡下攻击，束缚2回合且-%1$d筹码"
+
+msgid "TRAP: destroy attacker & -%d chips"
+msgstr "破坏攻击者并-%1$d筹码"
+
+msgid "Rival -%d chips & allies +%d ATK"
+msgstr "对手-%1$d筹码，己方攻击+%2$d"
+
+msgid "Strongest foe -%d, bind 1 & Sea cross"
+msgstr "最强敌怪-%1$d、束缚1回合并将十字化为海洋"
+
+msgid "Destroy strongest foe & Wasteland tile"
+msgstr "破坏最强敌怪并将该格化为荒地"
+
+msgid "-%d/foe (min %d), foes -%d & Volcano"
+msgstr "每只敌怪-%1$d（最少%2$d），敌怪-%3$d并化为火山"
+
+#: Rules/WarlokRulesCore.cpp (Fusion Bursts)
+msgid "Awakens plain tile to Mountain"
+msgstr "唤醒平地为山地"
+
+msgid "Wasteland cross on summon"
+msgstr "召唤时十字格化为荒地"
+
+msgid "Wasteland cross, breaks traps & -5 rival chips"
+msgstr "十字格化为荒地，破坏陷阱并使对手-5筹码"
+
+msgid "Mountain cross & -8 rival chips"
+msgstr "十字格化为山地并使对手-8筹码"
+
+msgid "3x3 Sea surge & draw 1 card"
+msgstr "3×3 化为海洋并抽 1 张牌"
+
+msgid "3x3 Volcano surge & allies +5 ATK/DEF"
+msgstr "3×3 化为火山，己方怪兽攻防 +5"
+
+msgid "3x3 Volcano surge & -12 rival chips"
+msgstr "3×3 化为火山并使对手 -12 筹码"
+
+msgid "3x3 Sea surge & -12 rival chips"
+msgstr "3×3 化为海洋并使对手 -12 筹码"
+
+msgid "3x3 Volcano cataclysm & -12 rival chips"
+msgstr "3×3 火山灾变并使对手 -12 筹码"
+
+#: Rules/WarlokRulesCore.cpp (Map descriptions, spell/battle/trap/crush logs)
+msgid "A central pillar surrounded by four surging elemental highways."
+msgstr "中央立柱四周环绕四条奔涌的元素大道。"
+
+msgid "Mountain ridges on the flanks, a surging sea channel down the middle."
+msgstr "两侧山脊高耸，中央海域奔流。"
+
+msgid "A roaring volcano spine with mountain and sea flanks."
+msgstr "炽热火山贯通中线，山海两翼夹护。"
+
+msgid "All four elements clash across wide diagonals."
+msgstr "四大元素在宽阔的对角线上交锋碰撞。"
+
+msgid "A wide sea basin ringed by volcanic vents and wasteland flanks."
+msgstr "辽阔海盆周围环绕火山裂口与荒地侧翼。"
+
+msgid "Pinwheel bastions with fast elemental corridors."
+msgstr "风车堡垒间纵横着迅捷的元素通道。"
+
+msgid "Mountain gates flank an open central battleground of all four elements."
+msgstr "山隘扼守两翼，中央开阔战场汇聚四元素。"
+
+msgid "Elemental lanes sweep around twin stone pillars."
+msgstr "元素通道环绕双石柱延伸交错。"
+
+msgid "Volcanic steps climb the diagonal with flanking sea and mountain lanes."
+msgstr "火山阶梯斜跨战场，山海通道分列两旁。"
+
+msgid "%s reshuffled the grave into the deck."
+msgstr "%s 将墓地洗回了卡组。"
+
+msgid "%s +%d ATK/DEF, %s shift (%d)"
+msgstr "%1$s 攻防 +%2$d，%3$s变换（%4$d 格）"
+
+msgid "Mountain surge (%d), revealed %d, drew %d"
+msgstr "山地涌动（%1$d 格），翻开 %2$d 只，抽 %3$d 张"
+
+msgid "Sea surge (%d), +%s, %d allies +%d ATK/DEF"
+msgstr "海洋涌动（%1$d 格），+%2$s，%3$d 名己方攻防 +%4$d"
+
+msgid "Wasteland surge (%d), %d allies +%d, cleared %d traps"
+msgstr "荒地涌动（%1$d 格），%2$d 名己方 +%3$d，清除 %4$d 个陷阱"
+
+msgid "Volcano surge (%d), %s ready again, deals %d"
+msgstr "火山涌动（%1$d 格），%2$s 再次就绪，造成 %3$d 伤害"
+
+msgid "Volcano surge (%d), %d allies +%d, deals %d"
+msgstr "火山涌动（%1$d 格），%2$d 名己方 +%3$d，造成 %4$d 伤害"
+
+msgid "deals %d damage, %d allies +%d ATK"
+msgstr "造成 %1$d 伤害，%2$d 名己方攻击 +%3$d"
+
+msgid "%s -%d ATK/DEF, bound 1 turn, Sea cross"
+msgstr "%1$s 攻防 -%2$d、束缚 1 回合，十字化为海洋"
+
+msgid "%s destroyed, Wasteland tile"
+msgstr "%s 被破坏，该格化为荒地"
+
+msgid "deals %d damage, %d foes -%d & Volcano"
+msgstr "造成 %1$d 伤害，%2$d 只敌怪 -%3$d 并化为火山"
+
+msgid "CRUSH! %s shattered on Crush terrain"
+msgstr "碾压！%s 在碾压地形上碎裂"
+
+msgid "TRAP! Tripwire: %s -%d ATK/DEF, bound 1 turn"
+msgstr "陷阱！绊索：%1$s 攻防 -%2$d，束缚 1 回合"
+
+msgid "TRAP! Mirror Ante destroys %s and deals %d chips"
+msgstr "陷阱！镜像底注破坏 %1$s 并造成 %2$d 筹码伤害"
+
+msgid "TRAP! Velvet Rope binds %s 2 turns and deals %d chips"
+msgstr "陷阱！天鹅绒绳索束缚 %1$s 2 回合，造成 %2$d 筹码伤害"
+
+msgid ", conquered %s (+%d)"
+msgstr "，占领%1$s（+%2$d）"
+
+msgid ", trophy +%d ATK/DEF"
+msgstr "，战利品攻防 +%d"
+
+#: Rules/WarlokRun.cpp & Rules/WarlokPlays.cpp & WarlokTips.cpp
+msgid "Start every duel with 1 extra card in your hand."
+msgstr "每场对决开局手牌额外 +1 张。"
+
+msgid "No enemy monster on the board yet"
+msgstr "场上还没有敌方怪兽"
+
+msgid "ATK %d · DEF %d · %s"
+msgstr "ATK %1$d · DEF %2$d · %3$s"
+
+msgid "THE RIVAL PLAYS, THEN YOUR HAND REFILLS"
+msgstr "对手行动后，你的手牌将自动补满"
+
+msgid "J SURGES A MONSTER & SHIFTS A TERRAIN CROSS. Q RESHAPES A 3X3 CENTER ZONE. A STRIKES HARD OR SHATTERS FOES. CAST NOW OR SET FACE-DOWN."
+msgstr "J 强化己方怪兽并将十字格变换地形。Q 重塑中央 3×3 区域地形。A 强力直击或摧毁强敌。可直接施放或盖放伏击。"
+
+msgid "HOME TERRAIN GIVES +%d ATK/DEF AND %d-STEP SPEED; RIVAL TERRAIN IS -%d. WINNING A BATTLE CONQUERS THAT SQUARE FOR YOUR ELEMENT (+2 ATK/DEF)!"
+msgstr "主场地形提供攻防 +%1$d 与 %2$d 格移动；克制地形则 -%3$d。赢得战斗可将该格征服为你的元素地形（攻防 +2）！"
+
+#: MatchHUDWidgetI.cpp & WarlokXRCardHand.cpp & WarlokDuelGameMode.cpp
+msgid "FUSE %s -> %s (%d ATK)  [G]"
+msgstr "融合 %1$s -> %2$s（%3$d 攻）  [G]"
+
+msgid "FUSE %s -> %s (%d ATK)"
+msgstr "融合 %1$s -> %2$s（%3$d 攻）"
+
+msgid "FUSION READY!"
+msgstr "融合就绪！"
+
+msgid "%s -> %s (%d ATK)"
+msgstr "%1$s -> %2$s（%3$d 攻）"
+
+msgid "%s SHIFT"
+msgstr "%s变换"
+
+msgid "%d TILES"
+msgstr "%d 格地形"
+
+msgid "HOME TERRAIN +%d!  3-STEP SPEED UNLOCKED"
+msgstr "主场地形 +%d！已解锁 3 格疾行"
+
+msgid "CAPTAIN ADVANCED  ·  SUMMON ZONE MOVED FORWARD"
+msgstr "首领推进  ·  召唤区已前移"
+
+msgid "WEAK CARDS BURNED  ·  FRESH HAND NEXT TURN!"
+msgstr "弱牌已烧毁  ·  下回合补满全新手牌！"
+
+msgid "TUTORIAL COMPLETE  ·  FINISH HANA TO WIN!"
+msgstr "教学完成  ·  击败哈娜赢下牌局！"
+
+#: Rules/WarlokRails.cpp (Live micro-step tutorial prompts — 2D & XR)
+msgid "TUTORIAL %d/%d  ·  %s"
+msgstr "教学 %1$d/%2$d  ·  %3$s"
+
+msgid "CAST GALE SURGE (TERRAIN SPELL)"
+msgstr "施放疾风涌动（地形法术）"
+
+msgid "ATTACK & CONQUER THE TILE"
+msgstr "攻击并征服该格地形"
+
+msgid "STEP 1/2: PINCH THE GLOWING %s"
+msgstr "第 1/2 步：捏起发光的 %s"
+
+msgid "STEP 1/2: CLICK THE GLOWING %s"
+msgstr "第 1/2 步：点击发光的 %s"
+
+msgid "STEP 2/2: DROP IT ON THE +%d SQUARE"
+msgstr "第 2/2 步：放到发光的 +%d 地形格上"
+
+msgid "STEP 2/2: CLICK THE GLOWING +%d SQUARE"
+msgstr "第 2/2 步：点击发光的 +%d 地形格"
+
+msgid "STEP 1/2: PINCH YOUR CAPTAIN"
+msgstr "第 1/2 步：捏起你的首领"
+
+msgid "STEP 1/2: CLICK YOUR CAPTAIN"
+msgstr "第 1/2 步：点击你的首领"
+
+msgid "STEP 2/2: SET YOUR CAPTAIN 1 STEP FORWARD"
+msgstr "第 2/2 步：将首领向前移动 1 格"
+
+msgid "STEP 2/2: CLICK THE GLOWING SQUARE AHEAD"
+msgstr "第 2/2 步：点击前方发光的格子"
+
+msgid "STEP 1/3: PINCH THE GLOWING %s"
+msgstr "第 1/3 步：捏起发光的 %s"
+
+msgid "STEP 1/3: CLICK THE GLOWING %s"
+msgstr "第 1/3 步：点击发光的 %s"
+
+msgid "STEP 2/3: TURN YOUR HAND PALM-DOWN TO FLIP IT"
+msgstr "第 2/3 步：手掌朝下翻转手腕即可翻面"
+
+msgid "STEP 2/3: CLICK [FLIP FACE-DOWN] BELOW (OR [T])"
+msgstr "第 2/3 步：点击下方「翻面盖放」（或按 [T]）"
+
+msgid "STEP 3/3: DROP IT FACE-DOWN ON THE GLOWING SQUARE"
+msgstr "第 3/3 步：背面放到发光的格子上"
+
+msgid "STEP 3/3: CLICK THE GLOWING SQUARE"
+msgstr "第 3/3 步：点击发光的格子"
+
+msgid "STEP 1/3: PUT STRONG %s IN THE DRAWER FIRST"
+msgstr "第 1/3 步：先将强牌 %s 放进融合抽屉"
+
+msgid "STEP 1/3: CLICK STRONG %s FIRST (IT STAYS)"
+msgstr "第 1/3 步：先点击强牌 %s（它会保留登场）"
+
+msgid "STEP 2/3: ADD WEAK GLOWING CARDS TO BURN"
+msgstr "第 2/3 步：再将发光的弱牌放入抽屉烧毁"
+
+msgid "STEP 2/3: CLICK A WEAK GLOWING CARD TO BURN"
+msgstr "第 2/3 步：点击发光的弱牌加入烧毁"
+
+msgid "STEP 3/3: CLOSE DRAWER & DROP ON THE GLOWING SQUARE"
+msgstr "第 3/3 步：关上抽屉并放到发光的格子上"
+
+msgid "STEP 3/3: CLICK THE GLOWING SQUARE TO BURN & DRAW"
+msgstr "第 3/3 步：点击发光的格子烧牌换新"
+
+msgid "STEP 1/3: PUT FIRST GLOWING %s IN THE DRAWER"
+msgstr "第 1/3 步：先将第一张发光的 %s 放进抽屉"
+
+msgid "STEP 1/3: CLICK THE FIRST GLOWING %s"
+msgstr "第 1/3 步：点击第一张发光的 %s"
+
+msgid "STEP 2/3: PUT %s IN THE DRAWER TO PAIR"
+msgstr "第 2/3 步：再将 %s 放进抽屉凑成对子"
+
+msgid "STEP 2/3: CLICK %s TO COMPLETE THE PAIR"
+msgstr "第 2/3 步：点击 %s 凑成对子"
+
+msgid "STEP 3/3: CLICK THE GLOWING SQUARE TO FUSE SQUIRE"
+msgstr "第 3/3 步：点击发光的格子融合召唤侍从"
+
+msgid "STEP 1/2: PINCH THE GLOWING %s SPELL"
+msgstr "第 1/2 步：捏起发光的 %s 法术牌"
+
+msgid "STEP 1/2: CLICK THE GLOWING %s SPELL"
+msgstr "第 1/2 步：点击发光的 %s 法术牌"
+
+msgid "STEP 2/2: LAY IT ON YOUR GLOWING MONSTER"
+msgstr "第 2/2 步：放到你发光的怪兽上施放"
+
+msgid "STEP 2/2: CLICK YOUR GLOWING MONSTER"
+msgstr "第 2/2 步：点击你发光的怪兽"
+
+msgid "STEP 1/2: PINCH YOUR GLOWING MONSTER"
+msgstr "第 1/2 步：捏起你发光的怪兽"
+
+msgid "STEP 1/2: CLICK YOUR GLOWING MONSTER"
+msgstr "第 1/2 步：点击你发光的怪兽"
+
+msgid "STEP 2/2: SET IT ON THE GLOWING SQUARE"
+msgstr "第 2/2 步：放到发光的格子上"
+
+msgid "STEP 2/2: CLICK THE GLOWING SQUARE"
+msgstr "第 2/2 步：点击发光的格子"
+
+msgid "STEP 2/2: DROP IT ON THE RIVAL MONSTER TO ATTACK"
+msgstr "第 2/2 步：放到敌方怪兽上发动攻击"
+
+msgid "STEP 2/2: CLICK THE RIVAL MONSTER TO ATTACK"
+msgstr "第 2/2 步：点击敌方怪兽发动攻击"
+
+msgid "CLICK END TURN (OR PRESS [SPACE])"
+msgstr "点击「结束回合」（或按 [SPACE]）"
+
+msgid "PINCH THE GLOWING CARD AND SET IT ON THE +5 SQUARE"
+msgstr "捏起发光的牌，放到 +5 格子上"
+
+msgid "CLICK THE GLOWING CARD, THEN THE GLOWING +5 SQUARE"
+msgstr "点击发光的牌，再点击发光的 +5 格子"
+
+msgid "CLICK THE GLOWING CARD, CLICK [FLIP FACE-DOWN], THEN CLICK THE SQUARE"
+msgstr "点击发光的牌，点击「翻面盖放」，再点击发光的格子"
+
+msgid "HOME TERRAIN GIVES +5 ATK/DEF AND 3-STEP SPEED"
+msgstr "主场地形提供攻防 +5 与 3 格移动速度"
+
+msgid "FIRST CARD LANDS, REST BURN SO YOUR HAND REFILLS FRESH"
+msgstr "第一张牌登场，其余烧毁以便下回合换满新手牌"
+
+msgid "POKER HANDS FUSE INTO HUGE MONSTERS WITH BONUS EFFECTS"
+msgstr "扑克牌型可融合为强力怪兽并触发专属特效"
+
+msgid "JACKS BOOST AN ALLY AND TRANSFORM NEARBY TILES TO THEIR TERRAIN"
+msgstr "J 强化己方并将周围地形化为对应元素地形"
+
+msgid "WINNING A CLASH DEALS CHIP DAMAGE & CONQUERS THE TILE"
+msgstr "赢得交锋造成筹码伤害并征服该格地形"
+
+msgid "THE RIVAL PLAYS, THEN YOUR HAND REFILLS BACK TO 7"
+msgstr "对手行动后，你的手牌将补满至 7 张"
+
+
+#: Batch 7: Live Combat Previews, Terrain Shift Previews, Conquest Payoffs & Updated Rules/Hands (Nov 23 2026)
+
+#: Rules/WarlokPlays.cpp (PreviewMove)
+msgid "STEP OVER"
+msgstr "踏过己方"
+
+msgid "DESTROYS %s"
+msgstr "破坏 %s"
+
+msgid "CLEARS ROOM AROUND YOUR CAPTAIN"
+msgstr "为你的首领腾出周围空间"
+
+msgid "MOVE CAPTAIN"
+msgstr "移动首领"
+
+msgid "MOVES YOUR SUMMON ZONE HERE"
+msgstr "将召唤区移动至此"
+
+msgid "LETHAL HIT!"
+msgstr "致命一击！"
+
+msgid "WINS THE DUEL!"
+msgstr "直接赢下对决！"
+
+msgid "STRIKES LEADER FOR %d CHIPS"
+msgstr "直击对手首领，造成 %d 筹码伤害"
+
+msgid "ATTACK HIDDEN FOE"
+msgstr "攻击背面敌怪"
+
+msgid "FLIPS FACE-UP ON CLASH"
+msgstr "交锋时自动翻开"
+
+msgid "CONQUER %s"
+msgstr "征服为%s"
+
+msgid "+2 ATK/DEF TROPHY"
+msgstr "攻防 +2 战利品"
+
+msgid "BATTLE TROPHY"
+msgstr "战斗战利品"
+
+msgid "+2 ATK/DEF"
+msgstr "攻防 +2"
+
+msgid "BREAK DEF (%d VS %d)"
+msgstr "击破防守（%1$d 对 %2$d）"
+
+msgid "WIN (%d VS %d)"
+msgstr "获胜（%1$d 对 %2$d）"
+
+msgid "CRUSH DANGER!"
+msgstr "碾压危险！"
+
+msgid "ATK >= 25 SHATTERS"
+msgstr "攻击≥25将碎裂"
+
+msgid "ATK >= 25 SHATTERS ON ENTRY"
+msgstr "攻击≥25踏入即碎裂"
+
+msgid "STALEMATE (%d VS %d)"
+msgstr "僵持（%1$d 对 %2$d）"
+
+msgid "NO LOSS"
+msgstr "无损"
+
+msgid "TRADE (%d VS %d)"
+msgstr "同归于尽（%1$d 对 %2$d）"
+
+msgid "BOTH FALL"
+msgstr "双方破坏"
+
+msgid "BOUNCE (%d VS %d)"
+msgstr "弹回（%1$d 对 %2$d）"
+
+msgid "LOSE (%d VS %d)"
+msgstr "落败（%1$d 对 %2$d）"
+
+msgid "ATTACKER REPELLED"
+msgstr "攻击被弹回"
+
+msgid "YOUR MONSTER FALLS"
+msgstr "你的怪兽将被破坏"
+
+msgid "%d-STEP SPEED"
+msgstr "%d 格疾行"
+
+msgid "%s %d ATK/DEF"
+msgstr "%1$s 攻防 %2$d"
+
+msgid "DEF %d HERE"
+msgstr "此格 DEF %d"
+
+#: WarlokDuelGameMode.cpp (Fusion Burst & Battle Conquest callouts)
+msgid "FUSION BURST!  %s"
+msgstr "融合爆发！  %s"
+
+msgid "CONQUERED %s"
+msgstr "已征服%s"
+
+#: PauseMenuWidgetI.cpp (Updated Rules & Fusion Hands table)
+msgid "YOU HOLD %d CARDS AND REFILL EVERY TURN. 2-10 ARE MONSTERS; STACK POKER HANDS TO FUSE HUGE MONSTERS WITH BONUS BURSTS."
+msgstr "手牌上限 %d 张，每回合自动补满。2–10 为怪兽；叠出扑克牌型可融合出强力怪兽并触发专属爆发特效。"
+
+msgid "J SURGES AN ALLY (+%d/+%d) & SHIFTS A TERRAIN CROSS. Q RESHAPES THE 3X3 CENTER. A STRIKES HARD OR SHATTERS FOES. CAST NOW OR SET FACE-DOWN."
+msgstr "J 强化己方(+%d/+%d)并将十字格变换地形。Q 重塑中央 3×3 地形。A 强力直击或破坏敌怪。可直接施放或背面盖放。"
+
+#: PauseMenuWidgetI.cpp (run v2: face-up only, Playtest 10, Nov 27 2026)
+msgid "J SURGES AN ALLY (+%d/+%d) & SHIFTS A TERRAIN CROSS. Q RESHAPES THE 3X3 CENTER. A STRIKES HARD OR SHATTERS FOES. CAST WHEN PLAYED."
+msgstr "J 强化己方(+%d/+%d)并将十字格变换地形。Q 重塑中央 3×3 地形。A 强力直击或破坏敌怪。打出即施放。"
+
+msgid "K ARE TRAPS, SET NEXT TO YOUR LEADER. SPADE/DIAMOND KINGS CATCH INTRUDERS; HEART/CLUB KINGS STOP ADJACENT ATTACKS & BURN %d CHIPS."
+msgstr "K 为陷阱，盖放于首领旁。黑桃/方块 K 拦截闯入者；红桃/梅花 K 阻挡邻格攻击并削减 %d 筹码。"
+
+msgid "ONE CARD PLAY A TURN: A SUMMON, A FUSION, A SPELL OR A TRAP."
+msgstr "每回合可打出一张牌：召唤、融合、法术或陷阱。"
+
+msgid "EVERY UNIT STEPS ONE SQUARE: UP, DOWN, LEFT OR RIGHT. FACE-UP ON ITS HOME TERRAIN, UP TO %d STEPS."
+msgstr "所有单位沿上下左右移动 1 格；正面站在主场地形上最多移动 %d 格。"
+
+msgid "HOME TERRAIN GIVES +%d ATK/DEF; RIVAL TERRAIN IS -%d. CRUSH SHATTERS MONSTERS WITH 25+ ATK."
+msgstr "主场地形攻防 +%1$d；克制地形 -%2$d。碾压地形会粉碎攻击 ≥25 的怪兽。"
+
+msgid "BATTLE & CONQUEST"
+msgstr "战斗与征服"
+
+msgid "AGAINST ATK: THE LOWER ATK FALLS, AND ITS OWNER LOSES THE DIFFERENCE IN CHIPS. AGAINST DEF: BEAT ITS DEF TO DESTROY IT."
+msgstr "对阵攻击态：攻击较低者被破坏，差值扣减筹码。对阵防守态：攻击高于防守即可将其破坏。"
+
+msgid "BATTLE CONQUEST: WINNING A CLASH CONVERTS THAT SQUARE TO YOUR ELEMENT'S HOME TERRAIN AND GRANTS A PERMANENT +2 ATK/DEF TROPHY."
+msgstr "战斗征服：赢得交锋会将该格化为你的元素主场地形，并永久获得攻防 +2 战利品。"
+
+msgid "STACK 2 TO 5 CARDS INTO A POKER HAND. HIGHER HANDS HIT HARDER AND UNLEASH SIGNATURE TERRAIN & CHIP BURSTS WHEN SUMMONED FACE-UP."
+msgstr "叠放 2 至 5 张牌组成扑克牌型。越大牌型攻击越高，正面召唤时还将触发专属地形与筹码爆发特效。"
+
+msgid "FUSION BURST"
+msgstr "融合爆发"
+
+msgid "NO HAND (HIGH CARD): THE FIRST CARD IS PLAYED, THE REST BURN TO THE GRAVE, AND YOUR HAND REFILLS BACK TO %d."
+msgstr "不成牌型（高牌）：第一张牌照常打出，其余烧入墓地，下回合手牌自动补满至 %d 张。"
+
+#: WarlokPlays.cpp / MatchHUDWidgetI.cpp / WarlokXRCardHand.cpp / WarlokXRDuelControls.cpp (Batch 8 burst badges, XR drawer prompts, piece status)
+msgid "WASTELAND +"
+msgstr "荒原十字"
+
+msgid "WASTELAND + & -5 CHIPS"
+msgstr "荒原十字且敌筹码-5"
+
+msgid "MOUNTAIN + & -8 CHIPS"
+msgstr "山地十字且敌筹码-8"
+
+msgid "3X3 SEA & DRAW 1"
+msgstr "3×3海域且抽1牌"
+
+msgid "3X3 VOLCANO & ALLIES +5"
+msgstr "3×3火山且全军+5"
+
+msgid "3X3 VOLCANO & -12 CHIPS"
+msgstr "3×3火山且敌筹码-12"
+
+msgid "3X3 SEA & -12 CHIPS"
+msgstr "3×3海域且敌筹码-12"
+
+msgid "FUSE %s -> %s (%d ATK · %s)  [G]"
+msgstr "融合 %1$s -> %2$s（攻击 %3$d · %4$s） [G]"
+
+msgid "%s -> %s (%d ATK · %s)"
+msgstr "%1$s -> %2$s（攻击 %3$d · %4$s）"
+
+msgid "PULL DRAWER & HOVER TO FUSE"
+msgstr "拉开融合抽屉并悬停即可自动填入"
+
+msgid "DROP STRONG CARD IN BED 1, THEN WEAK CARDS"
+msgstr "先将强牌放入 1 号槽，再放弱牌"
+
+msgid "HOVER HAND: AUTO-FILL %s"
+msgstr "悬停此处：自动填入 %s"
+
+msgid "OR DROP CARDS IN BEDS"
+msgstr "或直接放入卡槽融合 / 烧牌"
+
+msgid "DROP STRONG CARD IN BED 1 + WEAK CARDS TO BURN"
+msgstr "1 号槽放强牌 + 弱牌烧入墓地"
+
+msgid "REFILLS BACK TO %d NEXT TURN"
+msgstr "下回合自动补满至 %d 张"
+
+msgid "BOOST +%d"
+msgstr "强化 +%d"
+
+msgid "DEF +%d"
+msgstr "防御 +%d"
+
+msgid "BOUND %dT"
+msgstr "禁锢 %d 回合"
+
+msgid "CRUSH RISK 25+"
+msgstr "碾压风险 25+"
+
+msgid "ATTACK STANCE"
+msgstr "攻击姿态"
+
+msgid "DEFENSE STANCE"
+msgstr "防守姿态"
+
+msgid "+%d HOME!"
+msgstr "+%d 主场！"
+
+#: MatchHUDWidgetI.cpp / WarlokXRCardHand.cpp / WarlokRails.cpp (Batch 9 Field Fusion discovery & XR tutorial 4-phase drawer)
+msgid "FIELD FUSE -> %s (%d ATK)  [G]"
+msgstr "场上融合 -> %1$s（攻击 %2$d） [G]"
+
+msgid "FIELD FUSE -> %s (%d ATK · %s)  [G]"
+msgstr "场上融合 -> %1$s（攻击 %2$d · %3$s） [G]"
+
+msgid "FIELD FUSE -> %s (%d ATK)"
+msgstr "场上融合 -> %1$s（攻击 %2$d）"
+
+msgid "FIELD FUSE -> %s (%d ATK · %s)"
+msgstr "场上融合 -> %1$s（攻击 %2$d · %3$s）"
+
+msgid "DROP %s ON %s"
+msgstr "将 %1$s 放到 %2$s 上"
+
+msgid "FUSE IN DRAWER -> %s"
+msgstr "放入抽屉融合 -> %s"
+
+msgid "CLICK CYAN FUSE! MONSTER, OR A LIT SQUARE"
+msgstr "点击青色 FUSE! 怪兽直接融合，或点击高亮格"
+
+msgid "PULL THE FUSION DRAWER OPEN FIRST"
+msgstr "请先拉开融合抽屉"
+
+msgid "STEP 1/4: PUT STRONG %s IN THE DRAWER FIRST"
+msgstr "第 1/4 步：先把强牌 %s 放入抽屉"
+
+msgid "STEP 2/4: ADD WEAK GLOWING CARDS TO BURN"
+msgstr "第 2/4 步：再放入发光的弱牌烧毁"
+
+msgid "STEP 3/4: SLIDE THE DRAWER SHUT TO BURN"
+msgstr "第 3/4 步：推上抽屉完成烧牌"
+
+msgid "STEP 4/4: DROP THE STACK ON THE GLOWING SQUARE"
+msgstr "第 4/4 步：把牌堆放到发光格上"
+
+msgid "STEP 1/4: PUT FIRST GLOWING %s IN THE DRAWER"
+msgstr "第 1/4 步：先把第一张发光牌 %s 放入抽屉"
+
+msgid "STEP 2/4: PUT %s IN THE DRAWER TO PAIR"
+msgstr "第 2/4 步：再把 %s 放入抽屉配成对子"
+
+msgid "STEP 3/4: SLIDE THE DRAWER SHUT TO FUSE"
+msgstr "第 3/4 步：推上抽屉完成融合"
+
+msgid "STEP 4/4: DROP THE FUSED STACK ON THE GLOWING SQUARE"
+msgstr "第 4/4 步：把融合牌堆放到发光格上"
+
+msgid "%s -> %s"
+msgstr "%1$s -> %2$s"
+
+#: Rules/WarlokRails.cpp, MatchHUDWidgetI.cpp (Playtest 12, 2026-11-27: the rails for run v2; both screens)
+msgid "FUSE A POKER HAND"
+msgstr "融合一手扑克牌型"
+
+msgid "CAST A SPELL"
+msgstr "施放一张魔法"
+
+msgid "MOVE TOWARD HER LEADER"
+msgstr "向她的首领前进"
+
+msgid "ATTACK"
+msgstr "攻击"
+
+msgid "STEP %d/%d: CLICK THE GLOWING %s"
+msgstr "第 %1$d/%2$d 步：点击发光的 %3$s"
+
+msgid "STEP %d/%d: CLICK THE GLOWING SQUARE"
+msgstr "第 %1$d/%2$d 步：点击发光的格子"
+
+msgid "STEP 1/2: CLICK YOUR GLOWING %s"
+msgstr "第 1/2 步：点击你发光的%s"
+
+msgid "STEP 2/2: CLICK HER LEADER"
+msgstr "第 2/2 步：点击她的首领"
+
+msgid "STEP 2/2: CLICK HER GLOWING MONSTER"
+msgstr "第 2/2 步：点击她发光的怪兽"
+
+msgid "STEP 2/2: DROP IT ON THE GLOWING +%d SQUARE"
+msgstr "第 2/2 步：放到发光的 +%d 格子上"
+
+msgid "STEP 2/2: DROP IT ON THE GLOWING SQUARE"
+msgstr "第 2/2 步：放到发光的格子上"
+
+msgid "STEP %d/%d: PINCH THE GLOWING %s"
+msgstr "第 %1$d/%2$d 步：捏起发光的 %3$s"
+
+msgid "STEP %d/%d: DROP THEM ON THE GLOWING SQUARE"
+msgstr "第 %1$d/%2$d 步：把它们放到发光的格子上"
+
+msgid "STEP 1/2: PINCH YOUR GLOWING %s"
+msgstr "第 1/2 步：捏起你发光的%s"
+
+msgid "STEP 2/2: DROP IT ON HER LEADER"
+msgstr "第 2/2 步：放到她的首领上"
+
+msgid "STEP 2/2: DROP IT ON HER GLOWING MONSTER"
+msgstr "第 2/2 步：放到她发光的怪兽上"
+
+msgid "YOUR %s FIGHTS AT %d ATK HERE: %d, +%d ON ITS HOME TERRAIN"
+msgstr "你的 %1$s 在这里以 %2$d ATK 作战：%3$d，主场地形 +%4$d"
+
+msgid "A MONSTER FIGHTS WITH ITS ATK: YOUR %s HAS %d"
+msgstr "怪兽以 ATK 作战：你的 %1$s 有 %2$d"
+
+msgid "MONSTERS LAND BESIDE YOUR LEADER. NO HOME SQUARE THERE NOW: YOUR %s FIGHTS AT %d"
+msgstr "怪兽只能落在首领身旁。那里现在没有主场格：你的 %1$s 以 %2$d 作战"
+
+msgid "%s IS A %s: THEY FUSE INTO ONE %s OF %d ATK, +%d ON THIS SQUARE"
+msgstr "%1$s 是%2$s：它们融合成一只 %4$d ATK 的%3$s，在这一格再 +%5$d"
+
+msgid "%s IS A %s: THEY FUSE INTO ONE %s OF %d ATK"
+msgstr "%1$s 是%2$s：它们融合成一只 %4$d ATK 的%3$s"
+
+msgid "SPELLS ARE FREE: THIS JACK TAKES YOUR %s FROM %d TO %d ATK"
+msgstr "魔法不限次数：这张 J 让你的%1$s从 %2$d 升到 %3$d ATK"
+
+msgid "HER LEADER HOLDS HER CHIPS: BRING YOUR MONSTERS TO IT"
+msgstr "她的筹码都在首领身上：把你的怪兽带过去"
+
+msgid "A HIT TAKES ITS ATK IN CHIPS: THIS ONE TAKES HER LAST %d. YOU WIN"
+msgstr "每次命中扣除等同其 ATK 的筹码：这一击拿走她最后的 %d。你赢了"
+
+msgid "A HIT TAKES ITS ATK IN CHIPS: %s -%d. AT 0 CHIPS YOU WIN"
+msgstr "每次命中扣除等同其 ATK 的筹码：%1$s -%2$d。筹码归零你就获胜"
+
+msgid "THE HIGHER ATK WINS: %d VS %d. THE DIFFERENCE COMES OFF HER CHIPS: %s -%d"
+msgstr "ATK 高的一方获胜：%1$d 对 %2$d。差值从她的筹码中扣除：%3$s -%4$d"
+
+msgid "THE HIGHER ATK WINS: %d VS %d"
+msgstr "ATK 高的一方获胜：%1$d 对 %2$d"
+
+msgid "ONE MONSTER A TURN. %s PLAYS, THEN %s"
+msgstr "每回合一只怪兽。%1$s行动后，%2$s"
+
+msgid "%s PLAYS, THEN %s"
+msgstr "%1$s行动后，%2$s"
+
+msgid "YOU DRAW %d CARDS"
+msgstr "你抽 %d 张牌"
+
+msgid "YOU DRAW 1 CARD"
+msgstr "你抽 1 张牌"
+
+msgid "YOU DRAW BACK UP TO %d CARDS"
+msgstr "你把手牌补到 %d 张"
+
+msgid "%d OF %d CARDS"
+msgstr "%1$d / %2$d 张"
+
+msgid "NOW THE NEXT GLOWING CARD"
+msgstr "再点下一张发光的牌"
+
+msgid "CLICK EACH GLOWING CARD, THEN THE GLOWING SQUARE"
+msgstr "依次点击每张发光的牌，再点发光的格子"
+
+msgid "THE GLOWING CARDS IN THE DRAWER, SHUT IT, SET IT DOWN"
+msgstr "把发光的牌放进抽屉，推上抽屉，再放到棋盘上"
+
+msgid "CLICK YOUR GLOWING MONSTER, THEN THE GLOWING ONE OF HERS"
+msgstr "点击你发光的怪兽，再点她发光的那只"
+
+msgid "PINCH YOUR GLOWING MONSTER AND SET IT ON THE GLOWING ONE OF HERS"
+msgstr "捏起你发光的怪兽，放到她发光的那只上"
+
+msgid "A MONSTER FIGHTS WITH ITS ATK, AND GETS MORE ON ITS HOME TERRAIN"
+msgstr "怪兽以 ATK 作战，在主场地形上更强"
+
+msgid "A POKER HAND FUSES INTO ONE STRONGER MONSTER"
+msgstr "一手扑克牌型可融合成一只更强的怪兽"
+
+msgid "SPELLS ARE FREE: A JACK POWERS UP A MONSTER"
+msgstr "魔法不限次数：J 可以强化一只怪兽"
+
+msgid "THE HIGHER ATK WINS, AND THE DIFFERENCE COMES OFF HER CHIPS"
+msgstr "ATK 高的一方获胜，差值从她的筹码中扣除"
+
+msgid "THE RIVAL PLAYS, THEN YOU DRAW BACK UP"
+msgstr "对手行动后，你补充手牌"
+
+# Playtest 13 (2026-11-28): the result as a payout slip (warlok.UI.ResultV2), the whole deck on one page (warlok.UI.DeckGrid).
+msgid "%s IS OUT  ·  %d TURNS  ·  BEST HAND %s"
+msgstr "%1$s 出局  ·  %2$d 回合  ·  最佳牌型 %3$s"
+
+msgid "%s IS OUT  ·  %d TURNS"
+msgstr "%1$s 出局  ·  %2$d 回合"
+
+msgid "%s TAKES THE TABLE  ·  %d TURNS"
+msgstr "%1$s 拿下这一桌  ·  %2$d 回合"
+
+msgid "NO ONE TAKES THE TABLE  ·  %d TURNS"
+msgstr "无人拿下这一桌  ·  %d 回合"
+
+msgid "CHIPS YOU KEPT"
+msgstr "你保住的筹码"
+
+msgid "TABLE %d BOUNTY"
+msgstr "第 %d 桌赏金"
+
+msgid "%s'S CHIPS"
+msgstr "%s的筹码"
+
+msgid "COLLECT %d CHIPS"
+msgstr "收下 %d 筹码"
+
+msgid "SEE THE RUN"
+msgstr "查看这次征程"
+
+msgid "NEXT: YOUR FREE CARD, THEN THE CASHIER"
+msgstr "接下来：免费选一张牌，然后去收银台"
+
+msgid "NEXT: THE CASHIER"
+msgstr "接下来：收银台"
+
+msgid "[ENTER]  ·  %s"
+msgstr "[ENTER]  ·  %s"
+
+msgid "%d CARDS  ·  %d MONSTERS  ·  %d ROYALS AND ACES"
+msgstr "%1$d 张牌  ·  %2$d 只怪兽  ·  %3$d 张人头牌和 A"
+
+msgid "YOUR DECK  ·  %d CARDS"
+msgstr "你的卡组  ·  %d 张牌"
+
+msgid "EVERY CARD YOU HOLD, BY SUIT AND RANK  ·  A CARD LEAVES ONLY BY THE CASHIER'S BURN  ·  [ESC] BACK"
+msgstr "你的每一张牌，按花色和点数排列  ·  只有收银台的焚毁能移除卡牌  ·  [ESC] 返回"
+
+msgid "EVERY CARD YOU HOLD  ·  PINCH ONE TO READ IT UP CLOSE"
+msgstr "你的每一张牌  ·  捏住一张可拿近细看"
+
+msgid "EVERY CARD YOU HOLD  ·  TRIGGER ONE TO READ IT UP CLOSE"
+msgstr "你的每一张牌  ·  扣扳机可拿近细看"
+
+msgid "CLICK OR [1]-[6] PICK    [ENTER] BUY    [R] REROLL    [B] BURN A CARD    [C] YOUR DECK    [N] NEXT TABLE"
+msgstr "点击或 [1]-[6] 选择    [ENTER] 购买    [R] 刷新    [B] 焚毁一张牌    [C] 你的卡组    [N] 下一桌"
+
+msgid "REST THE MOUSE ON A CARD TO READ IT    [ESC] BACK"
+msgstr "把鼠标停在卡牌上即可细看    [ESC] 返回"
+
+msgid "%s TAKES THE TABLE  ·  1 TURN"
+msgstr "%s 拿下这一桌  ·  1 回合"
+
+# Playtest 13 (2026-11-28): the shop in the case (warlok.UI.Shop3D) and the cage's six goods (warlok.Balance.ShopGoods).
+msgid "WHAT YOU SPEND COMES OFF THE CHIPS YOU DUEL ON. YOU KEEP AT LEAST 1."
+msgstr "你花掉的筹码会从决斗筹码中扣除。至少保留 1 枚。"
+
+msgid "POINT AT WHAT YOU WANT"
+msgstr "指向你想要的东西"
+
+msgid "THE GOODS ARE ON THE RIGHT  ·  YOUR DECK AND CHIPS ON THE LEFT"
+msgstr "商品在右边  ·  你的卡组和筹码在左边"
+
+msgid "Click a good to pick it up, then click it again to buy it. The lit table on the floor is the way on."
+msgstr "点击商品把它拿起，再点一次即可购买。地图上亮起的牌桌就是下一站。"
+
+msgid "CLICK A GOOD TO PICK IT UP, AGAIN TO BUY IT    [1]-[4] PICK    [ENTER] BUY    [R] REROLL    [B] BURN A CARD    [C] YOUR DECK    [N] NEXT TABLE"
+msgstr "点击商品拿起，再点一次购买    [1]-[4] 选择    [ENTER] 购买    [R] 刷新    [B] 焚毁一张牌    [C] 你的卡组    [N] 下一桌"
+
+msgid "TALISMAN · LASTS THE RUN"
+msgstr "护符 · 整场征程有效"
+
+msgid "Sealed until you buy it. Its cards go into your deck for the rest of the run."
+msgstr "购买前保持密封。里面的牌会加入你的卡组，直到征程结束。"
+
+msgid "NEW GOODS"
+msgstr "新商品"
+
+msgid "New talismans and new sealed packs in place of the ones still on the counter."
+msgstr "用新的护符和新的密封卡包替换柜台上尚未售出的那些。"
+
+msgid "BURN 1"
+msgstr "焚毁 1 张"
+
+msgid "THE ONLY WAY A CARD LEAVES YOUR DECK"
+msgstr "卡牌离开卡组的唯一方式"
+
+msgid "Pick one card of your deck and burn it for the rest of the run. Once a cashier, while your deck holds more than %d cards."
+msgstr "从卡组中选一张牌焚毁，本次征程不再出现。每个收银台一次，且卡组须多于 %d 张。"
+
+msgid "Click to see every card you hold, by suit and rank."
+msgstr "点击查看你的每一张牌，按花色和点数排列。"
+
+msgid "NEXT TABLE"
+msgstr "下一桌"
+
+msgid "Click when you are done here. You duel on the chips you keep."
+msgstr "买完后点击这里。你将带着剩下的筹码决斗。"
+
+msgid "%s LEFT AFTER"
+msgstr "之后剩 %s"
+
+msgid "NOT ENOUGH: YOU KEEP 1 CHIP"
+msgstr "筹码不足：至少保留 1 枚"
+
+msgid "YOU HOLD %d: THE MOST YOU CAN"
+msgstr "你已持有 %d 个：已达上限"
+
+msgid "GO ON"
+msgstr "继续"
+
+msgid "INTO YOUR DECK FOR THE REST OF THE RUN"
+msgstr "加入你的卡组，直到征程结束"
+
+msgid "[ENTER] OR CLICK TO PUT THEM IN YOUR DECK"
+msgstr "[ENTER] 或点击，把它们放进卡组"
+
+msgid "PICK UP A PACK OR A TALISMAN FIRST"
+msgstr "请先拿起一个卡包或护符"
+
+msgid "NEW GOODS · %s LEFT"
+msgstr "新商品 · 剩 %s"
+
+msgid "SECOND TALISMAN"
+msgstr "第二个护符"
+
+msgid "No second talisman at this cashier."
+msgstr "这个收银台没有第二个护符。"

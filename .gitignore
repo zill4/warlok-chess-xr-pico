@@ -1,0 +1,24 @@
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.apk
+*.aab
+*.obb
+# Build output and cooked art
+/engine/build/
+/engine/build-*/
+/engine/build_*/
+/engine/assets_raw/
+/engine/assets_cooked/
+/engine/android/.gradle/
+/engine/android/build/
+/engine/android/app/build/
+/engine/android/app/.cxx/
+/engine/android/app/src/main/assets/
+/engine/android/local.properties
+/engine/third_party/_downloads/
+# Signing keys
+/engine/android/keystore.properties
+*.jks
+*.keystore

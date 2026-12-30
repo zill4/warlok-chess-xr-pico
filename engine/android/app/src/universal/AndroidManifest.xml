@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Unified dev APK targeting BOTH Samsung Galaxy XR (Android XR) and PICO 4 Ultra -->
+    <uses-permission android:name="android.permission.HAND_TRACKING" />
+    <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
+    <uses-permission android:name="org.khronos.openxr.permission.OPENXR" />
+    <uses-permission android:name="org.khronos.openxr.permission.OPENXR_SYSTEM" />
+
+    <uses-feature android:name="android.software.xr.api.openxr" android:required="false" />
+
+    <application>
+        <!-- PICO VR / OpenXR + Hand Tracking + Passthrough -->
+        <meta-data android:name="pvr.app.type" android:value="vr" />
+        <meta-data android:name="pvr.sdk.version" android:value="OpenXR" />
+        <!-- Required for an app on the OpenXR loader: the lowest PICO OS it runs on. Without it the system can't check it
+             (runtime errors on OS 5.8.0 and lower) and the PICO Store refuses the upload (developer.picoxr.com, native,
+             "Metadata"). 5800 is what PICO's own OpenXR plug-in writes (agent vault, unity-openxr_faqs.md). -->
+        <meta-data android:name="pxr.sdk.version_code" android:value="5800" />
+        <!-- Hands and controllers both, and hand tracking at its high rate: the keys PICO's own OpenXR plug-in writes, as
+             Heavenly Hollow's manifest has them (its hands are the known-good reference on this headset). Without the
+             last one the headset tracks hands at its low rate. -->
+        <meta-data android:name="handtracking" android:value="1" />
+        <meta-data android:name="controller" android:value="1" />
+        <meta-data android:name="Hand_Tracking_HighFrequency" android:value="1" />
+        <meta-data android:name="enable_cpt" android:value="1" />
+        <!-- The cameras' view of the room (video see-through), for the table placement step and IN ROOM: Heavenly Hollow's key. -->
+        <meta-data android:name="enable_vst" android:value="1" />
+
+        <!-- Android XR Full Space Unmanaged + Boundary Recommended -->
+        <property
+            android:name="android.window.PROPERTY_XR_ACTIVITY_START_MODE"
+            android:value="XR_ACTIVITY_START_MODE_FULL_SPACE_UNMANAGED" />
+        <property
+            android:name="android.window.PROPERTY_XR_BOUNDARY_TYPE_RECOMMENDED"
+            android:value="XR_BOUNDARY_TYPE_LARGE" />
+    </application>
+</manifest>
