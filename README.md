@@ -6,15 +6,15 @@ This repository holds the native PICO build: a C++20 engine on OpenXR and Vulkan
 
 ## Install
 
-1. Download `WarlokChessXR-PICO-1.0.3.apk` from [Releases](../../releases/tag/v1.0.3).
+1. Download `WarlokChessXR-PICO-1.0.4.apk` from [Releases](../../releases/tag/v1.0.4).
 2. Turn on developer mode on the headset and connect it over USB.
-3. Install it: `pico-cli app install WarlokChessXR-PICO-1.0.3.apk --replace`
+3. Install it: `pico-cli app install WarlokChessXR-PICO-1.0.4.apk --replace`
 
 The APK holds the game's art, audio and fonts, so there is nothing else to download.
 
 - Package: `com.crispcode.warlokchessxr.pico`
-- Version: 1.0.3 (3)
-- Tested on: PICO OS 6.2.0
+- Version: 1.0.4 (4)
+- Tested on: PICO Emulator 6.3.0 (1.0.3 was also tested on a headset with PICO OS 6.2.0)
 
 ## What is here
 

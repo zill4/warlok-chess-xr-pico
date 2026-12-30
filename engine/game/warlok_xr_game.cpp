@@ -2014,7 +2014,9 @@ void WarlokXrGame::handle_input(const xr::XrFrameInput& input) {
         ui::UiCanvas* over = pk.over ? canvas_of(pk.slot) : nullptr;
         if (over) {
             const std::string bid = over->hit_test(pk.u, pk.v);
-            if (!bid.empty()) { new_hover = bid; new_hover_slot = pk.slot; new_hover_hand = h; }
+            // The main menu lights a line only from 5 cm: START does the lit line, and a hand on its way down to START passes QUIT.
+            const bool lights = screen_ != XrScreen::Title || pk.depth < 0.05f;
+            if (!bid.empty() && lights) { new_hover = bid; new_hover_slot = pk.slot; new_hover_hand = h; }
         }
         const bool pick_touch_read = !input.pointer_rays && !bot_.active && !handsim_mode_ &&
                                      (screen_ == XrScreen::Draft || screen_ == XrScreen::Reward);
